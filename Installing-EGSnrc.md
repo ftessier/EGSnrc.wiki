@@ -1,5 +1,5 @@
-## Installing on Linux
+### Installing on Linux
 
-## Installing on Windows
+### Installing on Windows
 
-## Installing on Mac OSX
+### Installing on Mac OSX
