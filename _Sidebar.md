@@ -8,4 +8,6 @@
 * [[Install on OS X]]
 * [[Install on Windows]]
 
+**Documentation**
+
 **Getting started**
