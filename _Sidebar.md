@@ -3,6 +3,7 @@
 * [[Licence]]
 
 **Installation**
+* Installing EGSnrc
 * [[Install on Linux]]
 * [[Install on OS X]]
 * [[Install on Windows]]
