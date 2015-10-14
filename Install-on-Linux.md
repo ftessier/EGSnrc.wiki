@@ -37,7 +37,7 @@ grace -version                                      # (optional) should report G
 ```
 
 
-### 2. Download EGSnrc
+## 2. Download EGSnrc
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation). We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
@@ -56,7 +56,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 4. If you want, you can rename the inflated `EGSnrc-master` directory to `EGSnrc` 
 
 
-### 3. Configure EGSnrc
+## 3. Configure EGSnrc
 
 Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using either a configuration GUI or a configuration shell script that prompts you for configuration options on the command-line.
 
