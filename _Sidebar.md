@@ -8,4 +8,4 @@
 * [[Install on OS X]]
 * [[Install on Windows]]
 
-
+**Getting started**
