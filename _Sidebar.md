@@ -1,5 +1,5 @@
 **Introduction**
-[[What is EGSnrc?]]
-[[Lincence]]
+* [[What is EGSnrc?]]
+* [[Lincence]]
 
 **Installation**
