@@ -1,4 +1,4 @@
-### 1. Install prerequisite software
+## 1. Install prerequisite software
 
 Before installing EGSnrc on Linux please ensure the following software is installed. These are very common and widely available software packages, often installed by default on many Linux distributions. Otherwise you can easily find and install them through your package manager, or else ask your system administrator to install them:
 
