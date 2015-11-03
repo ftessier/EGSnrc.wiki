@@ -19,7 +19,7 @@ Open the Terminal application in OS X and issue the following command to install
 xcode-select --install
 ```
 
-The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download `gfortran-5.2-bin.tar.gz` from [http://hpc.sourceforge.net/](http://hpc.sourceforge.net/). Then open the Terminal application, go to the directory where you downloaded the file and extract the files to `/usr/local/`:
+The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download `gfortran-5.2-bin.tar.gz` from http://hpc.sourceforge.net/. Then open the Terminal application, go to the directory where you downloaded the file and extract the files to `/usr/local/`:
 ```bash
 cd /path/to/download/directory/
 sudo tar -xzvf gfortran-5.2-bin.tar.gz -C /.
@@ -37,7 +37,7 @@ make --version              # should report "GNU Make" on first line
 
 Tcl/Tk is installed by default on OS X El Capitan, which you can check with the following command in the Terminal application:
 ```bash
-echo 'puts [info patchlevel]; exit 0' | wish        # (optional) should report version 8.0 or newer
+echo 'puts [info patchlevel]; exit 0' | wish        # should report version 8.0 or newer
 ```
 
 #### Grace
