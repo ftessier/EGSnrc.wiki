@@ -3,7 +3,7 @@
 * [[Licence]]
 
 **Installation**
-* [[Installation Overview]]
+* [[Installation overview]]
 * [[Install on Linux]]
 * [[Install on OS X]]
 * [[Install on Windows]]
