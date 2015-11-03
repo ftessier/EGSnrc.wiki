@@ -10,14 +10,16 @@ Before installing EGSnrc on Linux, ensure the following software is installed. F
 6. the Grace plotting tool
 
 
-#### Compilers and GNU make utility
+#### C compilers and GNU make utility
 
 Open the Terminal application in OS X and issue the following command to install the C and C++ compilers, and the `make` utlity:
 ```
 xcode-select --install
 ```
 
-The GNU Fortran compiler is not available within OS X, so you need to install it manually:
+#### Fortran compiler
+
+The GNU Fortran compiler is not available within OS X, hence you need to download and install it manually, as follows:
 
 1. Download the `gfortran-5.2-bin.tar.gz` archive from [http://hpc.sourceforge.net/](http://hpc.sourceforge.net/)
 
