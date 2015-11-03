@@ -22,7 +22,11 @@ xcode-select --install
 The GNU Fortran compiler is not available within OS X, hence you need to download and install it manually, as follows:
 
 1. Download the `gfortran-5.2-bin.tar.gz` archive from [http://hpc.sourceforge.net/](http://hpc.sourceforge.net/)
-
+2. Open the Terminal application and go to the directory where you saved the `gfortran-5.2-bin.tar.gz` file. Issue the following command to extract the downloaded gfortran binaries to the /usr/local/
+```bash
+cd /path/to/download/directory
+tar -xzvf gfortran-5.2-bin.tar.gz -C /.
+```
 
 You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the GNU compilers `gfortran`, `gcc` and `g++`, so these are recommended. If you use other compilers, you may have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected with your compilers. To check that you have working Fortran, C and C++ compilers, open a terminal shell and issue the following commands (or equivalent ones if you are using other compilers):
 ```bash
