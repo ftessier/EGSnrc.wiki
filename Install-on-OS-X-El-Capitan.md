@@ -22,11 +22,8 @@ xcode-select --install
 The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download and install it manually, as follows:
 
 1. Download the `gfortran-5.2-bin.tar.gz` archive from [http://hpc.sourceforge.net/](http://hpc.sourceforge.net/)
-2. Open the Terminal application and go to the directory where you downloaded the file. Issue the following command to extract the downloaded gfortran binaries to the /usr/local/
-```bash
-cd /path/to/download/directory/
-tar -xzvf gfortran-5.2-bin.tar.gz -C /.
-```
+2. Open the Terminal application and go to the directory where you downloaded the file: `cd /path/to/download/directory/`
+3. Issue this command to extract the downloaded gfortran binaries to the /usr/local/:`tar -xzvf gfortran-5.2-bin.tar.gz -C /.`
 
 To check that you have working Fortran, C and C++ compilers, open a terminal shell and issue the following commands (or equivalent ones if you are using other compilers):
 ```bash
