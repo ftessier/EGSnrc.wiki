@@ -35,7 +35,7 @@ make --version              # should report "GNU Make" on first line
 
 #### Tcl/Tk
 
-While Tcl/Tk is not crucial to run EGSnrc simulations, it proves useful if you want to use EGSnrc graphical user interfaces. Note that Tcl/Tk is installed by default on OS X El Capitan, which you can confirm with the following command in the Terminal application:
+The Tcl/Tk toolkit proves useful if you want to use EGSnrc graphical user interfaces. Conveniently, Tcl/Tk is included in OS X El Capitan, which you can confirm with the following command in the Terminal application:
 ```bash
 echo 'puts [info patchlevel]; exit 0' | wish        # should report version 8.0 or newer
 ```
