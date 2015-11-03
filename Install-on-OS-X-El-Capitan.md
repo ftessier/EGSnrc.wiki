@@ -1,6 +1,6 @@
 ## 1. Install prerequisite software
 
-Before installing EGSnrc on Linux, ensure the following software is installed. Fortran, C and C++ Compilers are not installed on OS X by default. These instructions are valid for a pristine copy of OS X El Capitan. If you already have development tools installed, such as XCode for example, you may have to adjust the installation procedure to prevent interfering your existing software build chain.
+Before installing EGSnrc on Linux, ensure the following software is installed. Fortran, C and C++ Compilers are not installed on OS X by default. These instructions are valid for a pristine copy of OS X El Capitan. If you already have development tools installed, such as Xcode for example, you may have to adjust the installation procedure to prevent interfering your existing software build chain.
 
 1. a Fortran compiler (preferably `gfortran`)
 2. a C compiler (preferably `gcc`)
@@ -12,7 +12,14 @@ Before installing EGSnrc on Linux, ensure the following software is installed. F
 
 #### Compilers and GNU make utility
 
-Open the Terminal application in OS X and issue the following command to install `gcc`, `g++` and the `make` utlity:
+Open the Terminal application in OS X and issue the following command to install `gcc`, `g++` and the `make` utlity (you do not need to install Xcode to be able to run this command):
+```bash
+xcode-select --install
+```
+
+The GNU Fortran compiler is not available within OS X, so you need to install it manually:
+
+1. Download the `gfortran-5.2-bin.tar.gz` archive from [http://hpc.sourceforge.net/](http://hpc.sourceforge.net/)
 
 
 You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the GNU compilers `gfortran`, `gcc` and `g++`, so these are recommended. If you use other compilers, you may have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected with your compilers. To check that you have working Fortran, C and C++ compilers, open a terminal shell and issue the following commands (or equivalent ones if you are using other compilers):
