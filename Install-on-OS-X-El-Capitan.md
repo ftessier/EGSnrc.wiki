@@ -46,7 +46,7 @@ The Grace plotting tool is not required to run EGSnrc simulations, but it proves
 
 ##### Native version of Grace (optional)
 
-If you prefer to use the native X11 implementation of Grace (the same that is available on Linux), you can use the Homebrew package manager to install the necessary components. Follow the steps below, entering your password when required:
+If you prefer to use the native X11 implementation of Grace (the same that is available on Linux), you can use the Homebrew package manager to install the necessary components. Enter the following commands in the Terminal application, supplying your password when needed:
 ```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install Caskroom/cask/xquartz
