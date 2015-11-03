@@ -66,12 +66,11 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 2. Turn on the execute permission for this file: `chmod +x EGSnrc-configure-linux`
 3. Launch the installer: `./EGSnrc-configure-linux`
 4. Read the first page and click `Next`
-5. Enter the required information:
-* Choose a name for your configuration
-* Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
-* Choose your personal EGSnrc user directory; we recommend you call it `egs_home`, inside your `EGSnrc` top-level directory
-6. Click `Next`, review the Licence notice, and click `Next`
-7. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Next` to proceed
+5. Choose a name for your configuration
+6. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
+7. Choose your personal EGSnrc user directory; we recommend you call it `egs_home`, inside your `EGSnrc` top-level directory
+8. Click `Next`, review the Licence notice, and click `Next`
+9. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Next` to proceed
 
 ##### Configure using the shell script (most flexible method)
 
