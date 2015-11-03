@@ -10,16 +10,16 @@ Before installing EGSnrc on Linux, ensure the following software is installed. F
 6. the Grace plotting tool
 
 
-#### C compilers and GNU make utility
+#### Compilers and GNU make utility
 
-Open the Terminal application in OS X and issue the following command to install the C and C++ compilers, and the `make` utlity:
+You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the GNU compilers `gfortran`, `gcc` and `g++`, so these are recommended. If you use other compilers, you may have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected with your compilers. 
+
+Open the Terminal application in OS X and issue the following command to install `gcc`, `g++`, and the GNU `make` utlity:
 ```
 xcode-select --install
 ```
 
-#### Fortran compiler
-
-The GNU Fortran compiler is not available within OS X, hence you need to download and install it manually, as follows:
+The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download and install it manually, as follows:
 
 1. Download the `gfortran-5.2-bin.tar.gz` archive from [http://hpc.sourceforge.net/](http://hpc.sourceforge.net/)
 2. Open the Terminal application and go to the directory where you downloaded the file. Issue the following command to extract the downloaded gfortran binaries to the /usr/local/
@@ -28,7 +28,7 @@ cd /path/to/download/directory/
 tar -xzvf gfortran-5.2-bin.tar.gz -C /.
 ```
 
-You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the GNU compilers `gfortran`, `gcc` and `g++`, so these are recommended. If you use other compilers, you may have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected with your compilers. To check that you have working Fortran, C and C++ compilers, open a terminal shell and issue the following commands (or equivalent ones if you are using other compilers):
+To check that you have working Fortran, C and C++ compilers, open a terminal shell and issue the following commands (or equivalent ones if you are using other compilers):
 ```bash
 gfortran --version          # should report your Fortran compiler version       
 gcc --version               # should report your C compiler version
