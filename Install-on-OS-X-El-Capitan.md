@@ -19,13 +19,13 @@ Open the Terminal application in OS X and issue the following command to install
 xcode-select --install
 ```
 
-The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download `gfortran-5.2-bin.tar.gz` from http://hpc.sourceforge.net/. Then open the Terminal application, go to the directory where you downloaded the file and extract the files to `/usr/local/`:
+The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download `gfortran-5.2-bin.tar.gz` from http://hpc.sourceforge.net/. Open the Terminal application, go to the directory where you downloaded the file and extract the pre-compiled binary files to `/usr/local/`:
 ```bash
 cd /path/to/download/directory/
 sudo tar -xzvf gfortran-5.2-bin.tar.gz -C /.
 ```
 
-To check that you have working Fortran, C, C++ compilers and the GNU `make` tool, issue the following commands (or equivalent ones if you are using other compilers) inside the Terminal application:
+To check that you have working Fortran, C, C++ compilers and the GNU `make` tool, issue the following commands (or equivalent ones if you are using other compilers) in the Terminal application:
 ```bash
 gfortran --version          # should report your Fortran compiler version       
 gcc --version               # should report your C compiler version
