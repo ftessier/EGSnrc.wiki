@@ -64,18 +64,19 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 
 1. Download the `EGSnrc-configure-linux` executable from the [releases](https://github.com/nrc-cnrc/EGSnrc/releases) page
 2. Turn on the execute permission for this file: `chmod +x EGSnrc-configure-linux`
-3. Launch the installer: `./EGSnrc-configure-linux`
-4. Read the first page and click `Next`
-5. Choose a name for your configuration
-6. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
-7. Choose your personal EGSnrc user directory; we recommend you call it `egs_home`, inside your `EGSnrc` top-level directory
-8. Click `Next`, review the Licence notice, and click `Next`
-9. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Next` to proceed
+3. Clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
+4. Launch the installer: `./EGSnrc-configure-linux`
+5. Read the first page and click `Next`
+6. Choose a name for your configuration
+7. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
+8. Choose your personal EGSnrc user directory; we recommend you call it `egs_home`, inside your `EGSnrc` top-level directory
+9. Click `Next`, review the Licence notice, and click `Next`
+10. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Next` to proceed
 
 ##### Configure using the shell script (most flexible method)
 
 1. Open a terminal bash shell
-3. For a fresh install, clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
+3. Clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
 2. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
 5. Answer prompts and follow instructions rigorously
