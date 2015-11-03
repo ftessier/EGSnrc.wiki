@@ -47,7 +47,7 @@ If you prefer to use the native X11 implementation of Grace (the same that is av
 ```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install Caskroom/cask/xquartz
-brew install grace
+brew install homebrew/x11/grace
 ```
 
 ## 2. Download EGSnrc
