@@ -2,4 +2,4 @@ As a general-purpose Monte Carlo software toolkit, EGSnrc is not a stand-alone s
 
 EGSnrc provides source code and utilities to help you write, compile and run your own radiation transport simulations. Some standard applications are provided as part of EGSnrc (e.g., the dosxyznrc application to calculate radiation dose in a voxel grid) but you still have to compile such applications from source code using common software development tools, which must be installed on your system **before** you install EGSnrc. 
 
-EGSnrc can be installed on [Linux](install-on-linux), [OS X](install-on-os-x) and [Windows](install-on-windows). See the corresponding wiki pages for more detailed instruction for each platform.
+EGSnrc can be installed on [Linux](install-on-linux), [OS X](install-on-os-x) and [Windows](install-on-windows). See the corresponding wiki pages for instructions specific to each platform.
