@@ -1,6 +1,6 @@
 ## 1. Install prerequisite software
 
-Before installing EGSnrc on OS X El Capitan, ensure the following software is available:
+Before installing EGSnrc on OS X El Capitan, ensure the software listed below is available on your system. By default, Fortran, C and C++ Compilers are not installed on OS X. The following instructions are valid for a pristine copy of OS X El Capitan. If you already have development tools installed, such as Xcode for example, you should adjust the installation procedure to prevent interfering with your existing software build chain.
 
 1. a Fortran compiler (preferably `gfortran`)
 2. a C compiler (preferably `gcc`)
@@ -9,7 +9,6 @@ Before installing EGSnrc on OS X El Capitan, ensure the following software is av
 5. the Tcl/Tk interpreter and widget toolkit
 6. the Grace plotting tool
 
-Note that Fortran, C and C++ Compilers are not installed on OS X by default. The following instructions are valid for a pristine copy of OS X El Capitan. If you already have development tools installed, such as Xcode for example, you should adjust the installation procedure to prevent interfering with your existing software build chain.
 
 #### Compilers and GNU make utility
 
