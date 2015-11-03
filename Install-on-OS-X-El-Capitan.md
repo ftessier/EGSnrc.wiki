@@ -59,7 +59,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 ##### Clone the git repository (preferred method)
 
-1. Open a terminal shell
+1. Open the Terminal application
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
 4. Clone the EGSnrc repository: `git clone git@github.com:nrc-cnrc/EGSnrc.git`
@@ -74,11 +74,9 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 ## 3. Configure EGSnrc
 
-Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using either a configuration GUI or a configuration shell script that prompts you for configuration options on the command-line.
+Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using a configuration shell script that prompts you for configuration options on the command-line.
 
-##### Configure using the shell script (most flexible method)
-
-1. Open a terminal bash shell
+1. Open the Terminal application
 3. For a fresh install, clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
 2. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
