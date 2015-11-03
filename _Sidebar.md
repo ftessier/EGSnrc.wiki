@@ -5,7 +5,7 @@
 **Installation**
 * [[Installation overview]]
 * [[Install on Linux]]
-* [[Install on OS X]]
+* [[Install on OS X El Captain (10.11)]]
 * [[Install on Windows]]
 
 **Documentation**
