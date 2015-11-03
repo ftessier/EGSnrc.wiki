@@ -64,7 +64,7 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 
 1. Download the `EGSnrc-configure-linux` executable from the [releases](https://github.com/nrc-cnrc/EGSnrc/releases) page
 2. Turn on the execute permission for this file: `chmod +x EGSnrc-configure-linux`
-3. Clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
+3. Clear EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
 4. Launch the installer: `./EGSnrc-configure-linux`
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
@@ -76,7 +76,7 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 ##### Configure using the shell script (most flexible method)
 
 1. Open a terminal bash shell
-3. Clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
+3. Clear EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
 2. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
 5. Answer prompts and follow instructions rigorously
