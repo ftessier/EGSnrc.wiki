@@ -4,7 +4,7 @@
 
 **Installation**
 * [[Installation overview]]
-* [[Install on Linux]]
+- [[Install on Linux]]
 * [[Install on OS X El Capitan]]
 * [[Install on OS X Yosemite]]
 * [[Install on OS X Mavericks]]
