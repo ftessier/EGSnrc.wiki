@@ -1,6 +1,6 @@
 ## 1. Install prerequisite software
 
-Before installing EGSnrc on OS X El Capitan, ensure the software listed below is available on your system. By default, Fortran, C and C++ Compilers are not installed on OS X. The following instructions are valid for a pristine copy of OS X El Capitan. If you already have development tools installed, such as Xcode for example, you should adjust the installation procedure to prevent interfering with your existing software build chain. To use EGSnrc you need:
+Before installing EGSnrc on OS X, ensure the software listed below is available on your system. By default, Fortran, C and C++ Compilers are not installed on OS X. The following instructions are valid for a pristine copy of OS X. If you already have development tools installed, such as Xcode for example, you should adjust the installation procedure to prevent interfering with your existing software build chain. To use EGSnrc you need:
 
 1. a Fortran compiler (preferably `gfortran`)
 2. a C compiler (preferably `gcc`)
@@ -35,7 +35,7 @@ make --version              # should report "GNU Make" on first line
 
 #### Tcl/Tk
 
-The Tcl/Tk toolkit proves useful if you want to use EGSnrc graphical user interfaces. Conveniently, Tcl/Tk is included in OS X El Capitan, which you can confirm with the following command in the Terminal application:
+The Tcl/Tk toolkit proves useful if you want to use EGSnrc graphical user interfaces. Conveniently, Tcl/Tk is included in OS X, which you can confirm with the following command in the Terminal application:
 ```bash
 echo 'puts [info patchlevel]; exit 0' | wish        # should report version 8.0 or newer
 ```
