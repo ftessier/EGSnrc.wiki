@@ -27,7 +27,7 @@ sudo tar -xzvf gfortran-5.2-bin.tar.gz -C /.
 
 To check that you have working Fortran, C, C++ compilers and the GNU `make` tool, issue the following commands (or equivalent ones if you are using other compilers) in the Terminal application:
 ```bash
-gfortran --version          # should report your Fortran compiler version       
+gfortran --version          # should report your Fortran compiler version
 gcc --version               # should report your C compiler version
 g++ --version               # should report your C++ compiler version
 make --version              # should report "GNU Make" on first line
