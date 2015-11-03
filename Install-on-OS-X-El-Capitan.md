@@ -10,7 +10,10 @@ Before installing EGSnrc on Linux, ensure the following software is installed. F
 6. the Grace plotting tool
 
 
-#### Compilers
+#### Compilers and GNU make utility
+
+Open the Terminal application in OS X and issue the following command to install `gcc`, `g++` and the `make` utlity:
+
 
 You may use any working Fortran, C and C++ compilers on your system. We develop and use EGSnrc with the GNU compilers `gfortran`, `gcc` and `g++`, so these are recommended. If you use other compilers, you may have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected with your compilers. To check that you have working Fortran, C and C++ compilers, open a terminal shell and issue the following commands (or equivalent ones if you are using other compilers):
 ```bash
