@@ -4,10 +4,10 @@
 
 **Installation**
 * [[Installation overview]]
-  * [[Install on Linux]]
-* [[Install on OS X El Capitan]]
-* [[Install on OS X Yosemite]]
-* [[Install on OS X Mavericks]]
+* [[Install on Linux]]
+  * [[Install on OS X El Capitan]]asd
+  * [[Install on OS X Yosemite]]
+  * [[Install on OS X Mavericks]]
 * [[Install on OS X Mountain Lion]]
 * [[Install on Windows]]
 
