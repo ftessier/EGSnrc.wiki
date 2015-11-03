@@ -12,8 +12,8 @@ Before installing EGSnrc on Linux, ensure the following software is installed. F
 
 #### Compilers and GNU make utility
 
-Open the Terminal application in OS X and issue the following command to install `gcc`, `g++` and the `make` utlity (you do not need to install Xcode to be able to run this command):
-```bash
+Open the Terminal application in OS X and issue the following command to install the C and C++ compilers, and the `make` utlity:
+```
 xcode-select --install
 ```
 
