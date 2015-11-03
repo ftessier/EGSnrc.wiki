@@ -38,7 +38,7 @@ make --version              # should report "GNU Make" on first line
 Tcl/Tk is installed by default on OS X El Capitan, which you can check with the following command in the Terminal application:
 ```bash
 echo 'puts [info patchlevel]; exit 0' | wish        # (optional) should report version 8.0 or newer
-'''
+```
 
 #### Grace
 
