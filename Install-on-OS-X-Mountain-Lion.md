@@ -16,7 +16,7 @@ You may use any working Fortran, C and C++ compilers on your system. We develop 
 
 Apple provides a **Command Line Tools (CLT)** package which include `gcc`, `g++`, and the GNU `make` utlity. You can get this package from Apple's developer website, which requires an account (free). Create an Apple developer account, login and visit https://developer.apple.com/downloads/. Download the package named *"Command Line Tools (OS X Mountain Lion) for Xcode - April 2014"* released on April 10, 2014, and run the installer.
 
-The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download `gfortran-4.8-bin.tar.gz` from http://hpc.sourceforge.net/. Open the Terminal application, go to the directory where you downloaded the file and extract the pre-compiled binary files to `/usr/local/`:
+The GNU Fortran compiler `gfortran` is not available within OS X, hence you need to download `gfortran-4.8-bin.tar.gz` from http://hpc.sourceforge.net/. Open the Terminal application, go to the directory where you downloaded the file and extrac the pre-compiled binary files with the `-C /.` flag to install under `/usr/local/`:
 ```bash
 cd /path/to/download/directory/
 sudo tar -xzvf gfortran-4.8-bin.tar.gz -C /.
