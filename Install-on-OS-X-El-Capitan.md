@@ -66,10 +66,9 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 ##### Download as a zipped archive (alternative method)
 
-1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
-2. Move the `EGSnrc-master.zip` file to the desired install location
+1. Download the compressed image [EGSnrc.zip](https://github.com/nrc-cnrc/EGSnrc/zipball/master.zip)
+2. Move the `EGSnrc.zip` file to the desired install location
 3. Uncompress the archive using the `unzip` command-line tool, or your favorite utility
-4. If you want, you can rename the inflated `EGSnrc-master` directory to `EGSnrc` 
 
 
 ## 3. Configure EGSnrc
