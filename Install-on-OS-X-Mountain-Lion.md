@@ -59,7 +59,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 1. Open the Terminal application
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
-4. Clone the EGSnrc repository: `git clone git@github.com:nrc-cnrc/EGSnrc.git`
+4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
 ##### Download as a zipped archive (alternative method)
 
