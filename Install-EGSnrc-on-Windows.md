@@ -64,9 +64,7 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 
 
 1. Download the `EGSnrc-configure-windows.exe` executable from the [releases](https://github.com/nrc-cnrc/EGSnrc/releases) page
-2. Turn on the execute permission for this file: `chmod +x EGSnrc-configure-linux`
-3. Clear EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
-4. Launch the installer: `./EGSnrc-configure-linux`
+2. Launch the installer: `./EGSnrc-configure-windows.exe`
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
 7. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
