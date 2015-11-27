@@ -1,8 +1,8 @@
-**Introduction**
+### **Introduction**
 * [[What is EGSnrc ?]]
 * [[Licence]]
 
-**Installation**
+### **Ins### tallation**
 * [[Installation overview]]
 * [[Install on Linux|Install EGSnrc on Linux]]
 * [[Install on OS X|Install EGSnrc on OS X El Capitan]]
@@ -12,6 +12,6 @@
   * [[OS X Mountain Lion|Install EGSnrc on OS X Mountain Lion]]
 * [[Install on Windows|Install EGSnrc on Windows]]
 
-**Documentation**
+### **Documentation**
 
-**Getting started**
+### **Getting started**
