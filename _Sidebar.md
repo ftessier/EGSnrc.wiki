@@ -1,6 +1,6 @@
 ### **Introduction**
 * [[What is EGSnrc ?]]
-* [Licence]
+* [Licence](Licence)
 
 ### **Installation**
 * [[Overview|Installation overview]]
