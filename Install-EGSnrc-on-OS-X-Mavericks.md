@@ -77,7 +77,8 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using a configuration shell script that prompts you for configuration options on the command-line.
 
 1. Open the Terminal application
-3. For a fresh install, clear existing EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
+3. For a fresh install, clear existing EGSnrc environment variables with the command: <br/>
+`export HEN_HOUSE="" EGS_HOME="" EGS_CONFIG=""`
 2. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
 5. Answer prompts and follow instructions rigorously
