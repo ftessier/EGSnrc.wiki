@@ -21,14 +21,20 @@ g++ --version               # should report your C++ compiler version
 
 ###### Obtaining and setting up the GNU compilers
 
-On SourceForge, the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support) offers binary executables of these compilers. Links to builds of the most recent version and previous ones can be found [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) for 64 bit and from [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) for 32 bit architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture. To make use of the compilers the only requirement is to update the PATH environment variable with the absolute path to the bin directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has administrator privileges.
+On SourceForge, the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support) offers binary executables among several options. Links to builds of the most recent version and previous ones can be found [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) for 64 bit and from [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) for 32 bit architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture. To make use of the compilers the only requirement is to update the PATH environment variable with the absolute path to the bin directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has administrator privileges. Alternatively one can set the PATH variable from the command prompt by typing
+
+```cmd
+set PATH=C:\mingw64\bin;%PATH%     # If folder for 64 bit located in C:
+```
+
+this can be set permanently for a cmd prompt session using a shortcut on the Desktop that invokes a batch cmd file containing the above command.
 
 #### GNU make
 
 EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation (also called `gmake` on some systems). To check that `make` invokes GNU make on your system, open a terminal shell and issue the following command:
 
-```bash
-make --version              # should report "GNU Make" on first line
+```cmd
+mingw32-make --version              # should report "GNU Make" on first line
 ```
 
 #### Tcl/Tk and Grace
