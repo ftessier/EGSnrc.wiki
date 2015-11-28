@@ -31,7 +31,7 @@ this can be set permanently for a cmd prompt session using a shortcut on the Des
 
 #### GNU make
 
-EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation. The MinGW-w64 software development environment also provides GNU make under the name `mingw32-make`. To check that `mingw32-make` 
+EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation. The MinGW-w64 software development environment also includes GNU make under the name `mingw32-make`. To check that `mingw32-make` 
 invokes GNU make on your system, open a command prompt and issue the following command:
 
 ```cmd
