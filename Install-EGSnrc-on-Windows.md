@@ -12,14 +12,16 @@ Before installing EGSnrc on Windows, ensure the following software is installed 
 
 #### Compilers
 
-You may use any working Fortran, C and C++ compilers on your system. The open source GNU compilers `gfortran`, `gcc` and `g++` are an excellent option. These compilers generate executables that are comparably fast to commercial compilers. The configuration GUI recognizes common compilers. However, if this is not the case, one might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a command prompt and issue the following commands (or equivalent ones if you are using other compilers):
+You may use any working Fortran, C and C++ compilers on your system. The open source suite of GNU compilers `gfortran`, `gcc` and `g++` is an excellent choice. These compilers generate executables that are comparably fast to commercial compilers. The configuration GUI recognizes most common compilers. However, if this is not the case, one might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a command prompt and issue the following commands (or equivalent ones if you are using other compilers):
 ```cmd
 gfortran --version          # should report your Fortran compiler version
 gcc --version               # should report your C compiler version
 g++ --version               # should report your C++ compiler version
 ```
 
-On SourceForge the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support) offers binary executables [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) for 64 bit and from [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) for 32 bit architectures.
+###### Obtaining and setting up the GNU compilers
+
+On SourceForge, the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support) offers binary executables of these compilers. Links to builds of the most recent version and previous ones can be found [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) for 64 bit and from [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) for 32 bit architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture.
 
 #### GNU make
 
