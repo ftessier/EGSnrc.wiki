@@ -12,7 +12,7 @@ Before installing EGSnrc on Windows, ensure the following software is installed 
 
 #### Compilers
 
-You may use any working Fortran, C and C++ compilers on your system. The open source GNU compilers `gfortran`, `gcc` and `g++` are an excellent option generating executables that are comparably fast to commercial compilers. The configuration GUI recognizes common compilers. However, if this is not the case, one might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a command prompt and issue the following commands (or equivalent ones if you are using other compilers):
+You may use any working Fortran, C and C++ compilers on your system. The open source GNU compilers `gfortran`, `gcc` and `g++` are an excellent option. These compilers generate executables that are comparably fast to commercial compilers. The configuration GUI recognizes common compilers. However, if this is not the case, one might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a command prompt and issue the following commands (or equivalent ones if you are using other compilers):
 ```cmd
 gfortran --version          # should report your Fortran compiler version
 gcc --version               # should report your C compiler version
