@@ -27,7 +27,7 @@ On SourceForge.net, the software development environment MinGW-w64 (Minimalist G
 set PATH=C:\mingw64\bin;%PATH%     # If folder for 64 bit located in C:
 ```
 
-This can be set permanently by creating a command prompt session shortcut on the Desktop that invokes a batch cmd file containing the above command.
+This can be set permanently by creating a command prompt session shortcut on the Desktop that invokes a batch (`*.bat`) or cmd (`*.cmd`) script file containing the above command.
 
 #### GNU make
 
