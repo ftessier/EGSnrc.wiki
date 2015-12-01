@@ -19,7 +19,7 @@ gcc --version               # should report your C compiler version
 g++ --version               # should report your C++ compiler version
 ```
 
-###### Obtaining and setting up the GNU compilers
+##### Obtaining and setting up the GNU compilers
 
 On SourceForge.net, the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support) offers binary executables among several options. Links to builds of the most recent version and previous ones can be found [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) for 64 bit and [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) for 32 bit architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture. 
 
