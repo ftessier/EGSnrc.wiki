@@ -1,5 +1,5 @@
-[[What does the EGSnrc acronym mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-the-egsnrc-acronym-mean-how-is-it-pronounced]]
-[[Where is BEAMnrc?|#where-is-beamnrc]]
+[[What does the EGSnrc acronym mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-the-egsnrc-acronym-mean-how-is-it-pronounced]]<br/>
+[[Where is BEAMnrc?|EGSnrc-frequently-asked-questions#where-is-beamnrc]]
 
 #### What does the EGSnrc acronym mean? How is it pronounced?
 
