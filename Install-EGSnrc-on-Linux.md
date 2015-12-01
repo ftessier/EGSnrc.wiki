@@ -41,14 +41,14 @@ grace -version                                  # should report Grace-5.0 or new
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation). We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
-##### Clone the git repository (preferred method)
+##### Clone the git repository
 
 1. Open a terminal shell
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
-##### Download as a zipped archive (alternative method)
+##### Download as a zipped archive
 
 1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
 2. Move the `EGSnrc-master.zip` file to the desired install location
@@ -60,9 +60,9 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using either a configuration GUI or a configuration shell script that prompts you for configuration options on the command-line.
 
-##### Configure using the GUI (easiest method)
+##### Configure using the GUI
 
-1. Download the `EGSnrc-configure-linux` executable from the [releases](https://github.com/nrc-cnrc/EGSnrc/releases) page
+1. Download the `EGSnrc-configure-linux` executable from the [EGSnrc web page](http://nrc-cnrc.github.io/EGSnrc/)
 2. Turn on the execute permission for this file: `chmod +x EGSnrc-configure-linux`
 3. Clear EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
 4. Launch the installer: `./EGSnrc-configure-linux`
@@ -73,7 +73,7 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 9. Click `Next`, review the Licence notice, and click `Next`
 10. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Next` to proceed
 
-##### Configure using the shell script (most flexible method)
+##### Configure using the shell script
 
 1. Open a terminal bash shell
 3. Clear EGSnrc environment variables: `export HEN_HOUSE= EGS_HOME= EGS_CONFIG=`
