@@ -1,3 +1,7 @@
-#### 1. Where is BEAMnrc?
+#### What does the EGSnrc acronym stand for? How is it pronounced?
+
+`EGSnrc` is an acronym of "Electron Gamma Shower National Research Council", because this sofware models the passage of electrons and photons (and positrons) in materials, and the current version has been developed at the National Research Council of Canada. We pronounce it "eggs-N-R-C", but others prefer to pronounce it spelled out as "E-G-S-N-R-C". 
+
+#### Where is BEAMnrc?
 
 The linear accelerator modelling tool BEAMnrc is now integrated and installed with EGSnrc, so you no longer need to download and install it separately. 
