@@ -2,28 +2,28 @@
 
 Before installing EGSnrc on Windows, ensure the following software is installed :
 
-1. a Fortran compiler (mandatory)
-2. a C compiler (mandatory)
-3. a C++ compiler (mandatory)
-4. the GNU `make` utility (mandatory)
+1. a Fortran compiler
+2. a C compiler
+3. a C++ compiler
+4. the GNU `make` utility
 5. the Tcl/Tk interpreter and widget toolkit, version 8.0 or later (optional)
 6. the Grace plotting tool (optional)
 
 
 #### Compilers
 
-You may use any working Fortran, C and C++ compilers on your system. The open source suite of GNU compilers `gfortran`, `gcc` and `g++` is an excellent choice. These compilers generate executables that are comparably fast to commercial compilers. The configuration GUI recognizes most common compilers. However, if this is not the case, one might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a [command prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq#1TC=windows-7) and issue the following commands (or equivalent ones if you are using other compilers):
+You may use any working Fortran, C and C++ compilers on your system. The open source suite of GNU compilers `gfortran`, `gcc` and `g++` is an excellent choice. These compilers generate executables that are comparably fast to commercial compilers. The configuration GUI recognizes most common compilers. However, if this is not the case, you might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a [command prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq#1TC=windows-7) and issue the following commands (or equivalent ones if you are using other compilers):
 ```cmd
-gfortran --version          # should report your Fortran compiler version
-gcc --version               # should report your C compiler version
-g++ --version               # should report your C++ compiler version
+gfortran --version                 # should report your Fortran compiler version
+gcc --version                      # should report your C compiler version
+g++ --version                      # should report your C++ compiler version
 ```
 
-##### Obtaining and setting up the GNU compilers
+###### Obtaining and setting up the GNU compilers
 
-On SourceForge.net, the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support) offers binary executables among several options. Links to builds of the most recent version and previous ones can be found [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) for 64 bit and [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) for 32 bit architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture. 
+SourceForge.net hosts binary executables of the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support), for [64 bits](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) and [32 bits](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture. 
 
-To make use of the compilers the only requirement is to update the PATH environment variable with the absolute path to the `bin` directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has the required privileges. 
+To use these compilers the only requirement is to update the PATH environment variable with the absolute path to the `bin` directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has the required privileges. 
 
 Alternatively, one can set the PATH variable temporarily in a command prompt session by typing:
 
@@ -37,12 +37,11 @@ This can be set permanently by creating a command prompt session shortcut on the
 %COMPSPEC% /k "set PATH=C:\mingw64\bin;%PATH%"
 ```
 
-Note that if one chooses to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
+Note that if you choose to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
 
 #### GNU make
 
-EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation. The MinGW-w64 software development environment also includes GNU make under the name `mingw32-make`. To check that `mingw32-make` 
-is available, open a command prompt and issue the following command:
+EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation. The MinGW-w64 software development environment also includes GNU make under the name `mingw32-make`. To check that `mingw32-make` is available, open a command prompt and issue the following command:
 
 ```cmd
 mingw32-make --version              # should report "GNU Make" on first line
@@ -50,25 +49,25 @@ mingw32-make --version              # should report "GNU Make" on first line
 
 #### Tcl/Tk
 
-While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. One can download an installer for Tcl/Tk from the ActiveState [website](http://www.activestate.com/activetcl/downloads).
+While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. You can download an installer for Tcl/Tk from http://www.activestate.com/activetcl/downloads.
 
-#### Grace natively on Windows, Mac OS X and Linux: QtGrace
+#### Grace on Windows, OS X and Linux: QtGrace
 
-While Grace is not essential to run EGSnrc simulations, it proves useful if you want to display data plots generated by EGSnrc applications. QtGrace is based on grace-5.1.22 but uses the Qt-framework as a graphical user interface instead. It can be downloaded from SourceForge.net [here](http://sourceforge.net/projects/qtgrace/files/?source=navbar).
+While Grace is not essential to run EGSnrc simulations, it proves useful if you want to display data plots generated by EGSnrc applications. The easiest way to get the Grace plotting tool on Windows is to install QtGrace, which is a port of the original Grace software to the Qt toolkit and which can run under Linux, OS&nbsp;X and Windows. You can download QtGrace from http://sourceforge.net/projects/qtgrace/.
 
 
 ## 2. Download EGSnrc
 
-To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains no folder name with blank spaces. This limitation is imposed by GNU make's assumption that blank spaces separate tokens during parsing. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
+To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains no folder name with blank spaces. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
-##### Clone the git repository (preferred method)
+##### Clone the git repository
 
 1. Open a terminal shell
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
-##### Download as a zipped archive (alternative method)
+##### Download as a zipped archive
 
 1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
 2. Move the `EGSnrc-master.zip` file to the desired install location
@@ -81,7 +80,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using the configuration GUI:
 
 
-1. Download the `EGSnrc-configure-windows.exe` executable from the [releases](https://github.com/nrc-cnrc/EGSnrc/releases) page
+1. Download the `EGSnrc-configure-windows.exe` executable from the [EGSnrc web page](http://nrc-cnrc.github.io/EGSnrc/)
 2. Launch the installer: `./EGSnrc-configure-windows.exe`
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
