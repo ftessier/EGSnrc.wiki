@@ -2,8 +2,6 @@
 * [[What is EGSnrc ?]]
 * [[Licence]]
 
-### **[[FAQ|EGSnrc frequently asked questions]]**
-
 ### **Installation**
 * [[Overview|Installation overview]]
 * [[Install on Linux|Install EGSnrc on Linux]]
@@ -15,5 +13,6 @@
 * [[Install on Windows|Install EGSnrc on Windows]]
 
 ### **Documentation**
+* [[FAQ|EGSnrc frequently asked questions]]
 
 ### **Getting started**
