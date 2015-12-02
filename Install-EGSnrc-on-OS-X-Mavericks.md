@@ -82,3 +82,4 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 3. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
 5. Answer prompts and follow instructions rigorously
+6. In your `~/.profile` file, insert commands to define `$EGS_HOME`, `$EGS_CONFIG` and source EGSnrc additions, as prescribed at the end of the user configuration script
