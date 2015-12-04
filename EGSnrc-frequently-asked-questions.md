@@ -1,10 +1,10 @@
-1. [[What does the EGSnrc acronym mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-the-egsnrc-acronym-mean-how-is-it-pronounced]]<br/>
+1. [[What does "EGSnrc" mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-egsnrc-mean-how-is-it-pronounced]]<br/>
 2. [[Where is BEAMnrc?|EGSnrc-frequently-asked-questions#where-is-beamnrc]]
 3. [[How do I cite the EGSnrc software?|EGSnrc-frequently-asked-questions#how-do-i-cite-the-egsnrc-software]]
 
 -----------------------
 
-#### What does the EGSnrc acronym mean? How is it pronounced?
+#### What does "EGSnrc" mean? How is it pronounced?
 
 EGSnrc is an acronym of "Electron Gamma Shower, National Research Council", because this sofware models particule "showers" induced by the passage of electrons and photons (and positrons) in materials. The current version has been developed at the National Research Council of Canada, in Ottawa, Canada. We pronounce it "eggs-N-R-C", but others prefer to spell out all the letters as "E-G-S-N-R-C". 
 
