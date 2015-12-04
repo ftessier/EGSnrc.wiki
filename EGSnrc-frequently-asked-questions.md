@@ -17,13 +17,14 @@ In your publications you should cite the [EGSnrc user manual](http://nrc-cnrc.gi
 ```
 I Kawrakow, E Mainegra-Hing, DWO Rogers, F Tessier, BRB Walters. 
 The EGSnrc Code System: Monte Carlo Simulation of Electron and Photon Transport. 
-NRCC report PIRS-701 (2013).
+NRCC report PIRS-701 (2015).
 ```
 The BibTeX entry for this citation is:
 ```bibtex
 @article{egsnrc,
     title={The EGSnrc code system: Monte Carlo simulation of electron and photon transport NRCC report PIRS-701, 2013},
     author={Kawrakov, I and Mainegra-Hing, E and Rogers, DWO and Tessier, F and Walters, BRB},
-    url={http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf}
+    url={http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf},
+    year={2015}
 }
 ```
