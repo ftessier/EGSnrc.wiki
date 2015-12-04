@@ -10,7 +10,7 @@ EGSnrc is an acronym of "Electron Gamma Shower, National Research Council", beca
 
 #### Where is BEAMnrc?
 
-The linear accelerator modelling tool BEAMnrc is now integrated and installed with EGSnrc, so you no longer need to download and install it separately.
+The linear accelerator modelling tool BEAMnrc is now integrated and installed as part of EGSnrc, so you no longer need to download and install it as a separate package.
 
 #### How do I cite the EGSnrc software?
 
