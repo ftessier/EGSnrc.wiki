@@ -1,5 +1,6 @@
 1. [[What does the EGSnrc acronym mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-the-egsnrc-acronym-mean-how-is-it-pronounced]]<br/>
 2. [[Where is BEAMnrc?|EGSnrc-frequently-asked-questions#where-is-beamnrc]]
+3. [[How do I cite the EGSnrc software?|EGSnrc-frequently-asked-questions#how-do-i-cite-the-egsnrc-software]]
 
 -----------------------
 
