@@ -13,7 +13,13 @@ The linear accelerator modelling tool BEAMnrc is now integrated and installed wi
 
 #### How do I cite the EGSnrc software?
 
-In your publications you should cite the EGSnrc user manual as `I Kawrakow, E Mainegra-Hing, DWO Rogers, F Tessier, BRB Walters. The EGSnrc Code System: Monte Carlo Simulation of Electron and Photon Transport. NRCC report PIRS-701 (2013).` The BibTeX entry for this citation is:
+In your publications you should cite the [EGSnrc user manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf), or eventually references therein for specific aspects of the code:
+```
+I Kawrakow, E Mainegra-Hing, DWO Rogers, F Tessier, BRB Walters. 
+The EGSnrc Code System: Monte Carlo Simulation of Electron and Photon Transport. 
+NRCC report PIRS-701 (2013).
+```
+The BibTeX entry for this citation is:
 ```bibtex
 @article{egsnrc,
     title={The EGSnrc code system: Monte Carlo simulation of electron and photon transport NRCC report PIRS-701, 2013},
