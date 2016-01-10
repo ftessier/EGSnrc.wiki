@@ -8,7 +8,3 @@
 * [[Install on Linux|Install EGSnrc on Linux]]
 * [[Install on OS X|Install EGSnrc on OS X]]
 * [[Install on Windows|Install EGSnrc on Windows]]
-
-### **Documentation**
-
-### **Getting started**
