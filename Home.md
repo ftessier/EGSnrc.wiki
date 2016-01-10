@@ -1,7 +1,7 @@
 ### **Introduction**
 * [[What is EGSnrc ?]]
 * [[Licence]]
-* [[FAQ|EGSnrc frequently asked questions]]
+* [[FAQ]]
 
 ### **Installation**
 * [[Overview|Installation overview]]
