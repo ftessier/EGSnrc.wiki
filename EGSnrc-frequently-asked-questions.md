@@ -1,7 +1,7 @@
 - [[What does "EGSnrc" mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-egsnrc-mean-how-is-it-pronounced]]<br/>
 - [[Where is BEAMnrc?|EGSnrc-frequently-asked-questions#where-is-beamnrc]]
 - [[How do I cite the EGSnrc software?|EGSnrc-frequently-asked-questions#how-do-i-cite-the-egsnrc-software]]
-- [[Where is the EGSnrc software documentation?]]
+- [[Where is the EGSnrc software documentation?|#where-is-the-egsnrc-software-documentation]]
 
 -----------------------
 
