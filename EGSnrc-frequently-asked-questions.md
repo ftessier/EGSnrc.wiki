@@ -1,6 +1,7 @@
 1. [[What does "EGSnrc" mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-egsnrc-mean-how-is-it-pronounced]]<br/>
 2. [[Where is BEAMnrc?|EGSnrc-frequently-asked-questions#where-is-beamnrc]]
 3. [[How do I cite the EGSnrc software?|EGSnrc-frequently-asked-questions#how-do-i-cite-the-egsnrc-software]]
+4. [[Where is the EGSnrc software documentation?]]
 
 -----------------------
 
@@ -31,3 +32,7 @@ The BibTeX entry for this citation is:
     year={2015}
 }
 ```
+
+#### Where is the EGSnrc software documentation?
+
+The EGSnrc user manuals are available online in PDF or HTML format from http://nrc-cnrc.github.io/EGSnrc.
