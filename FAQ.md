@@ -1,17 +1,25 @@
-- [[What does "EGSnrc" mean? How is it pronounced?|EGSnrc-frequently-asked-questions#what-does-egsnrc-mean-how-is-it-pronounced]]<br/>
-- [[Where is BEAMnrc?|EGSnrc-frequently-asked-questions#where-is-beamnrc]]
-- [[How do I cite the EGSnrc software?|EGSnrc-frequently-asked-questions#how-do-i-cite-the-egsnrc-software]]
-- [[Where is the EGSnrc software documentation?|EGSnrc-frequently-asked-questions#where-is-the-egsnrc-software-documentation]]
+- [[What does "EGSnrc" mean? How is it pronounced?|faq#what-does-egsnrc-mean-how-is-it-pronounced]]<br/>
+- [[Where is BEAMnrc?|faq#where-is-beamnrc]]
+- [[Where is the EGSnrc software documentation?|faq#where-is-the-egsnrc-software-documentation]]
+- [[How do I cite the EGSnrc software?|faq#how-do-i-cite-the-egsnrc-software]]
 
 -----------------------
+
 
 #### What does "EGSnrc" mean? How is it pronounced?
 
 EGSnrc is an acronym of "Electron Gamma Shower, National Research Council", because this sofware models particule "showers" induced by the passage of electrons and photons (and positrons) in materials. The current version has been developed at the National Research Council of Canada, in Ottawa, Canada. We pronounce it "eggs-N-R-C", but others prefer to spell out all the letters as "E-G-S-N-R-C". 
 
+
 #### Where is BEAMnrc?
 
 The linear accelerator modelling tool BEAMnrc is now integrated and installed as part of EGSnrc, so you no longer need to download and install it as a separate package.
+
+
+#### Where is the EGSnrc software documentation?
+
+The EGSnrc user manuals are available online in PDF or HTML format from http://nrc-cnrc.github.io/EGSnrc.
+
 
 #### How do I cite the EGSnrc software?
 
@@ -32,7 +40,3 @@ The BibTeX entry for this citation is:
     year={2015}
 }
 ```
-
-#### Where is the EGSnrc software documentation?
-
-The EGSnrc user manuals are available online in PDF or HTML format from http://nrc-cnrc.github.io/EGSnrc.
