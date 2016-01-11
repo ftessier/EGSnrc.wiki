@@ -24,7 +24,9 @@ The EGSnrc user manuals are available online in PDF or HTML format from http://n
 
 #### How is EGSnrc versioned?
 
-Every change in a git repository is uniquely identified with a 160-bit (40 hexadecimal digits) hash value, which provides the possibility to refer to a very specific point in the project, for example discuss a particular issue or refer to a specific change in the code, for example, commit [98c008213fef79506e6d9e87a444a139b0f79cc5](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5); tt is usually sufficient to quote the first 7 characters of the commit number, such as [98c0082](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5).
+Every change in a git repository is uniquely identified with a 160-bit (40 hexadecimal digits) hash value. This is very convenient to refer to a very specific point or change in the code development, for example, commit [98c008213fef79506e6d9e87a444a139b0f79cc5](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5). It usually proves sufficient to quote the first 7 characters of the commit number, such as [98c0082](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5) to identify a particular commit.
+
+However, in practice these hash values are unsorted and rather cryptic, so for convenience we tag the repository every year with the 4-digit year number, for example `2016`. This tag point is called a release, and is accessible via the [Releases](https://github.com/nrc-cnrc/EGSnrc/releases) page. Significant features will only be added to EGSnrc on new releases. When we need to release more than once every calendar year, for example if an important bug is uncovered and fixed, we will add a letter to the release number, such as `2016a`, `2016b`, etc.
 
 
 #### How do I cite the EGSnrc software?
