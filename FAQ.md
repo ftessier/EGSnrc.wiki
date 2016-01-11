@@ -22,6 +22,11 @@ The linear accelerator modelling tool BEAMnrc is now integrated and installed as
 The EGSnrc user manuals are available online in PDF or HTML format from http://nrc-cnrc.github.io/EGSnrc.
 
 
+#### How is EGSnrc versioned?
+
+Every change in a git repository is uniquely identified with a 160-bit (40 hexadecimal digits) hash value, which provides the possibility to refer to a very specific point in the project, for example discuss a particular issue or refer to a specific change in the code, for example, commit 98c008213fef79506e6d9e87a444a139b0f79cc5; tt is usually sufficient to quote the first 7 characters of the commit number, such as 98c0082.
+
+
 #### How do I cite the EGSnrc software?
 
 In publications you should cite the software via the [EGSnrc user manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf):
