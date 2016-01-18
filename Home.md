@@ -10,4 +10,4 @@
 * [[Install on Windows|Install EGSnrc on Windows]]
 
 ### **Developers**
-* [[Building EGSnrc GUIs on OS X]]
+* [[Building GUIs on OS X]]
