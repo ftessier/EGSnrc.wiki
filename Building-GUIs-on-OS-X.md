@@ -6,8 +6,8 @@ To compile the EGSnrc Qt graphical user interfaces on OS X, follow these steps:
 2. Configure EGSnrc as usual, using `HEN_HOUSE/scripts/configure` with configuration file name `osx.conf`
 3. Install homebrew: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 4. Use homebrew to install qt with qt3support: `brew install --with-qt3support qt`
-5. Find out the path to the Qt installation directory: `brew info qt | grep Cellar`
-6. Define environment variable for the Qt path: `export QTDIR=/path/to/qt/`
+5. Find out the path to the Qt installation directory: `brew info qt | grep ^/.*/qt/ | awk '{print $1}'`
+6. Define a corresponding `QTDIR` environment variable: `export QTDIR=/path/to/qt/`
 7. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
 8. Go to `$HEN_HOUSE/bin/osx/` and issue the command `macdeployqt egs_gui.app` to create a portable bundle (with self-contained Qt run time libraries).
 9. Repeat steps 6-8 for GUIs `$HEN_HOUSE/gui/egs_inprz` and `$HEN_HOUSE/egs++/view`
