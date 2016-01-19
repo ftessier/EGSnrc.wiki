@@ -9,6 +9,6 @@ To compile the EGSnrc Qt graphical user interfaces on OS X, follow these steps:
 5. Find out the path to the Qt installation directory: `brew info qt | grep Cellar`
 6. Define environment variable for the Qt path: `export QTDIR=/path/to/qt/`
 7. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
-8. Go to `$HEN_HOUSE/bin/osx/` and issue the command `macdeployqt egs_gui.app` to create a self-contained bundle which comprise the Qt run time libraries
+8. Go to `$HEN_HOUSE/bin/osx/` and issue the command `macdeployqt egs_gui.app` to create a self-contained bundle (containing the Qt run time libraries).
 9. Repeat steps 6-8 for GUIs `$HEN_HOUSE/gui/egs_inprz` and `$HEN_HOUSE/egs++/view`
 10. Update the library path for the libegspp library: `install_name_tool -change /whatever/is/there/libegspp.dylib libegspp.dylib $HEN_HOUSE/bin/osx/egs_view.app/Contents/MacOS/egs_view`
