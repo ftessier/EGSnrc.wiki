@@ -1,6 +1,6 @@
 #### Building Qt GUIs
 
-To compile the EGSnrc Qt graphical user interfaces on OS X, follow these steps:
+To compile standalone versions of the EGSnrc Qt graphical user interfaces on OS X for the release page:
 
 1. Clone a copy of EGSnrc, preferably on a fresh OS X install
 2. Configure EGSnrc as usual, using `HEN_HOUSE/scripts/configure` with configuration file name `osx.conf`
