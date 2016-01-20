@@ -11,3 +11,4 @@
 
 ### **Developers**
 * [[Building GUIs on OS X]]
+* [[Building GUIs on Linux]]
