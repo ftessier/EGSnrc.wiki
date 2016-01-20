@@ -1,5 +1,3 @@
-#### Building Qt GUIs
-
 To compile standalone versions of EGSnrc Qt graphical user interfaces on OS X for a release:
 
 1. Clone a copy of EGSnrc, preferably on a fresh OS X install
