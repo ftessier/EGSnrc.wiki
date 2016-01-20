@@ -10,5 +10,5 @@
 * [[Install on Windows|Install EGSnrc on Windows]]
 
 ### **Developers**
-* [[Building GUIs on OS X]]
 * [[Building GUIs on Linux]]
+* [[Building GUIs on OS X]]
