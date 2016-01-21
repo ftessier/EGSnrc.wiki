@@ -31,4 +31,4 @@ For convenience these options are saved in `$HEN_HOUSE/scripts/egs_coding_style`
 astyle --options=$HEN_HOUSE/scripts/egs_coding_standard filename.cpp filename.h
 ```
 
-This default style is not always ideal, e.g., it will split lines and add braces in for all conditional blocks, which can make consecutive `if` one-liners more difficult to read. In cases where `astyle` makes a code section *less* readable, you can [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting).
+This default style is not always ideal, e.g., it will split lines and add braces in for all conditional blocks, which can make consecutive `if` one-liners more difficult to read. You can [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting) for code sections that become *less* readable after processing through `astyle`.
