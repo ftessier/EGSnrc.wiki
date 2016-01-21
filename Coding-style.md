@@ -5,9 +5,9 @@ Programmers all have their preference when it comes to coding style: indentation
 The most important style aspects to adhere to when editing EGSnrc C++ files are:
 
 1. Use `.cpp` and a `.h` extensions for source and header files, respectively.
-2. Remove trailing end of line white space (set your editor to remove trailing spaces upon saving)
+2. Avoid end-of-line white space (set your editor to remove trailing spaces upon saving)
 3. Indent with 4 spaces; no tab characters (except when required, such as in Makefiles)
-4. Don't modify the file heading block, except to add contributor names.
+4. Don't modify the file heading, except to add contributor names.
 5. Leave the first line blank if possible (e.g., bash scripts require a leading `#!/bin/bash` line)
 6. Limit line width to 80 characters, discounting end of line comments
 7. Comment the code in the source file, but explain *changes* in the commit message
