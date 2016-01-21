@@ -1,0 +1,31 @@
+Programmers all have their preference when it comes to coding style: indentation levels, where to put delimiters, how to align code blocks, white space usage, etc. In a collaborative development environment, a minimal style standard prevents polluting the commit history with ongoing format changes that are irrelevant to the logic of the code.
+
+The most important style prescriptions to adhere to when editing EGSnrc C++ files are:
+
+1. Source and header files names have a `.cpp` and a `.h` extension, respectively.
+2. No trailing end of line spaces (set your editor to remove trailing spaces upon saving)
+3. Indent set at 4 spaces; no tab characters (except when required, such as in Makefiles)
+4. No modification of the header, except to add contributor names.
+5. Leave the first line blank if possible (e.g., bash scripts require a leading `#!/bin/bash` line)
+6. Limit width to 80 characters as much as possible, discounting end of line comments
+
+The C++ style of the egs++ source files has been standardized in commit `574f13e` with the [Artistic Style](http://astyle.sourceforge.net/) utility (invoked with the `astyle` command), using the following options:
+```
+--convert-tabs              # convert all tabs to spaces
+--indent=spaces=4           # indent is 4 spaces
+--style=attach              # attach opening bracket at end of line
+--unpad-paren               # remove extra space padding around parenthesis on the inside and outside
+--pad-header                # space padding between a header and the following parenthesis
+--align-pointer=name        # attach pointer or reference to variable name
+--break-closing-brackets    # breaks closing headers from their immediately preceding closing brackets
+--add-brackets              # add brackets to unbracketed one line conditional statements
+--indent-preproc-block      # indent preprocessor blocks
+```
+
+For convenience these options are saved in `$HEN_HOUSE/scripts/egs_coding_style`, so after creating or modifying source file `filename.cpp` and its header file `filename.h`, you can normalize their style with the command:
+
+```
+astyle --options=$HEN_HOUSE/scripts/egs_coding_standard filename.cpp filename.h
+```
+
+This default style is not always ideal, e.g., it will split lines and add braces in `if` statements, which makes blocks of similar conditional one-liners more difficult to read. In cases where `astyle` makes a code section *less* readable, you can [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting).
