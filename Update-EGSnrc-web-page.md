@@ -33,9 +33,7 @@ git commit
 git push --force
 ```
 
-
-
-Ideally, in the future the documents URLs on the EGSnrc web page would simply link to PDFs added to the release page (like the installers), but unfortunately for the moment github forces a download-only mime-type for anything on the release page, including PDFs, which is inconvenient as it prevents browsing the PDF files on line. 
+Ideally, in the future the documents URLs on the EGSnrc web page would simply link to PDFs added to the release page (like the installers), but unfortunately for the moment github forces a download-only mime-type for anything on the release page, including PDFs, which is inconvenient as it prevents browsing the PDF files online. 
 
 #### Update the installers
 
