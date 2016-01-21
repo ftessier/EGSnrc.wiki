@@ -13,7 +13,7 @@ The most important style aspects to adhere to when editing EGSnrc C++ files are:
 7. Comment the code in the source file, but explain *changes* in the commit message
 8. Prune obsolete code blocks instead of commenting them out: they remain in the git history
 
-We standardized the C++ style of the egs++ source files in commit `574f13e` with the [Artistic Style](http://astyle.sourceforge.net/) utility (invoked with the `astyle` command), using the following options:
+We standardized the C++ style of the egs++ source files in commit `574f13e` with the [Artistic Style](http://astyle.sourceforge.net/) utility (invoked with the `astyle` command), using the following options, which are saved in `$HEN_HOUSE/scripts/egs_coding_style` for convenience:
 ```
 --convert-tabs              # convert all tabs to spaces
 --indent=spaces=4           # indent is 4 spaces
@@ -26,7 +26,7 @@ We standardized the C++ style of the egs++ source files in commit `574f13e` with
 --indent-preproc-block      # indent preprocessor blocks
 ```
 
-For convenience these options are saved in `$HEN_HOUSE/scripts/egs_coding_style`, so after creating or modifying source file `filename.cpp` and its header file `filename.h`, you can normalize their style with the command:
+Hence after creating or modifying a source file `filename.cpp` and its header file `filename.h`, for example, you can normalize their style with the command:
 
 ```
 astyle --options=$HEN_HOUSE/scripts/egs_coding_standard filename.cpp filename.h
