@@ -11,6 +11,6 @@
 
 ### **Developers**
 * [[Coding style]]
-* [[Updating EGSnrc web page]]
+* [[Updating the EGSnrc web page]]
 * [[Building GUIs on Linux]]
 * [[Building GUIs on OS X]]
