@@ -1,6 +1,6 @@
 #### C++
 
-Programmers all have their preference when it comes to coding style: indentation levels, where to put delimiters, how to align code blocks, white space usage, etc. In a collaborative development environment, a minimal style standard prevents polluting the commit history with ongoing format changes that are irrelevant to the logic of the code.
+Programmers all have their preference when it comes to coding style: indentation levels, where to put delimiters, how to align code blocks, white space usage, etc. In a collaborative environment, a style standard prevents polluting the commit history with ongoing format changes that are irrelevant to the logic of the code.
 
 The most important style prescriptions to adhere to when editing EGSnrc C++ files are:
 
