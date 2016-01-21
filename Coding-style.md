@@ -4,14 +4,15 @@ Programmers all have their preference when it comes to coding style: indentation
 
 The most important style aspects to adhere to when editing EGSnrc C++ files are:
 
-1. Source and header files names have a `.cpp` and a `.h` extension, respectively.
-2. No trailing end of line spaces (set your editor to remove trailing spaces upon saving)
-3. Indent set at 4 spaces; no tab characters (except when required, such as in Makefiles)
-4. No modification of the header, except to add contributor names.
+1. Use `.cpp` and a `.h` extensions for source and header files, respectively.
+2. Remove trailing end of line white space (set your editor to remove trailing spaces upon saving)
+3. Indent with 4 spaces; no tab characters (except when required, such as in Makefiles)
+4. Don't modify the file heading block, except to add contributor names.
 5. Leave the first line blank if possible (e.g., bash scripts require a leading `#!/bin/bash` line)
-6. Limit width to 80 characters as much as possible, discounting end of line comments
+6. Limit line width to 80 characters, discounting end of line comments
+7. Comment the code in the source file, but explain *changes* in the commit message
 
-The C++ style of the egs++ source files has been standardized in commit `574f13e` with the [Artistic Style](http://astyle.sourceforge.net/) utility (invoked with the `astyle` command), using the following options:
+We standardized the C++ style of the egs++ source files in commit `574f13e` with the [Artistic Style](http://astyle.sourceforge.net/) utility (invoked with the `astyle` command), using the following options:
 ```
 --convert-tabs              # convert all tabs to spaces
 --indent=spaces=4           # indent is 4 spaces
@@ -30,4 +31,4 @@ For convenience these options are saved in `$HEN_HOUSE/scripts/egs_coding_style`
 astyle --options=$HEN_HOUSE/scripts/egs_coding_standard filename.cpp filename.h
 ```
 
-This default style is not always ideal, e.g., it will split lines and add braces in `if` statements, which makes blocks of similar conditional one-liners more difficult to read. In cases where `astyle` makes a code section *less* readable, you can [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting).
+This default style is not always ideal, e.g., it will split lines and add braces in for all conditional blocks, which can make consecutive `if` one-liners more difficult to read. In cases where `astyle` makes a code section *less* readable, you can [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting).
