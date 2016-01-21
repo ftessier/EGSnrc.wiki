@@ -11,6 +11,7 @@ The most important style aspects to adhere to when editing EGSnrc C++ files are:
 5. Leave the first line blank if possible (e.g., bash scripts require a leading `#!/bin/bash` line)
 6. Limit line width to 80 characters, discounting end of line comments
 7. Comment the code in the source file, but explain *changes* in the commit message
+8. Remove obsolete code blocks instead of commenting out, since they are preserved in the git history
 
 We standardized the C++ style of the egs++ source files in commit `574f13e` with the [Artistic Style](http://astyle.sourceforge.net/) utility (invoked with the `astyle` command), using the following options:
 ```
