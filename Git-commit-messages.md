@@ -10,7 +10,7 @@ Here are a few recommendations to ensure commit messages in the public EGSnrc re
 
 #### Acknowledgements
  
-When the commit follows from someone else's report, suggestion or comment (which was not submitted via a pull request), acknowledge the source in parenthesis at the end of the message, for example "(Error reported by John Smith)". Do not use the term "contributed by", which is reserved for people who modified files.
+When the commit follows from someone else's report, suggestion or comment (which was not submitted via a pull request), acknowledge the source in parenthesis at the end of the message, for example "(Error reported by John Smith)". Do not use the term "contributed by", which is reserved for people who modify files themselves.
 
 #### Fix errors (immediately) with `git commit --amend` 
  
