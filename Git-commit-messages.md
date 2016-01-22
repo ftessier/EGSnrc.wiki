@@ -1,4 +1,4 @@
-Listed below are a few recommendations to ensure commit messages in the public EGSnrc repository are consistent and compatible with a variety of git tools. For a more detailed explanation of why these things matter, read http://chris.beams.io/posts/git-commit/.
+Listed below are a few recommendations to ensure commit messages in the EGSnrc repository are consistent and compatible with a variety of git tools. For a more detailed explanation of why these things matter, read http://chris.beams.io/posts/git-commit/.
 
 1. **Spell check** commit messages: they are public permanent
 2. Avoid private information, derogatory comments, etc., for the same reason
