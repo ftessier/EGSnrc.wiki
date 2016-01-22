@@ -6,7 +6,7 @@ Here are a few recommendations to ensure commit messages in the public EGSnrc re
 4. Leave the second line blank, start body of commit if any on line 3
 5. Favor an imperative mood (e.g., "Add new feature x" instead of "Added feature x")
 6. Justify the body of the commit message to a width of 72 characters
-7. Spell check commit messages: they are permanent and cannot be edited later
+7. **Spell check** commit messages: they are permanent and cannot be edited later
 
 #### Acknowledgements
  
