@@ -14,4 +14,4 @@ When the commit follows from someone else's report, suggestion or comment (which
 
 #### Fix errors (immediately) with `git commit --amend` 
  
-If you notice any problem in your latest commit, such as a typo or a file added by mistake, correct it immediately using `git commit --amend`. This only works for the most recent commit, and only until it is pushed upstream to the origin of your local branch.
+If you notice any problem in your latest commit, such as a typo or a file added by mistake, fix it immediately using `git commit --amend`. This only works for the most recent commit, and only until it is pushed upstream to the origin of your local branch.
