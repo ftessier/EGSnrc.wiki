@@ -8,7 +8,7 @@ Here are a few recommendations to ensure commit messages in the public EGSnrc re
 6. Leave the second line blank, and start the body of the message on line 3
 7. Justify the body of the message to a width of 72 characters
 
-#### Acknowledgements
+#### Acknowledge sources
  
 When the commit follows from someone else's report, suggestion or comment (which was not submitted via a pull request), acknowledge the source in parenthesis at the end of the message, for example "(Error reported by John Smith)". Do not use the term "contributed by", which is reserved for people who modify files themselves.
 
