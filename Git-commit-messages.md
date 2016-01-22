@@ -1,4 +1,4 @@
-Here are a few recommendations to ensure commit messages in the public EGSnrc repository consistent and compatible with a variety of git tools. For a more detailed explanation of why these things matter, read http://chris.beams.io/posts/git-commit/.
+Here are a few recommendations to ensure commit messages in the public EGSnrc repository are consistent and compatible with a variety of git tools. For a more detailed explanation of why these things matter, read http://chris.beams.io/posts/git-commit/.
 
 1. Avoid private information derogatory comments: commit message are public and permanent
 2. Limit the first line (title) of your commit message to 50 characters
