@@ -1,6 +1,6 @@
 Listed below are a few recommendations to ensure commit messages in the EGSnrc repository are consistent and compatible with a variety of git tools. For a more detailed explanation of why these things matter, read http://chris.beams.io/posts/git-commit/.
 
-1. **Spell check** commit messages: they are public permanent
+1. **Spell check** commit messages: they are public and permanent
 2. Avoid private information, derogatory comments, etc., for the same reason
 3. Limit the title (first line) of your commit message to 50 characters
 4. Capitalize the title, and don't put a period `.` at the end of the line
