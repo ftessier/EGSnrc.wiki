@@ -15,7 +15,7 @@ Here are notable changes introduced in EGSnrc 2016 (since the 2013 release V4-2.
 | Add parallel processing to `sprrznrc` | Commit [bddd5de](https://github.com/nrc-cnrc/EGSnrc/commit/bddd5de)
 | Allow scientific notation for `ncase` in egs++ input files | Commit [962f2b5](https://github.com/nrc-cnrc/EGSnrc/commit/962f2b5)
 | Implement a style standard for egs++ source code | Commit [574f13e](https://github.com/nrc-cnrc/EGSnrc/commit/574f13e)
-| Improve egs_view rendering speed | Commit [e954105](https://github.com/nrc-cnrc/EGSnrc/commit/e954105)
+| Improve `egs_view` rendering speed | Commit [e954105](https://github.com/nrc-cnrc/EGSnrc/commit/e954105)
 | Update Qt GUIs to Qt4 |
 | Simplify the configuration GUI |
 | Update the configuration scripts |
