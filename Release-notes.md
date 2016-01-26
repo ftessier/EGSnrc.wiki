@@ -13,7 +13,7 @@ Here are notable changes introduced in EGSnrc 2016 (since the 2013 release V4-2.
 | Add *pegsless* mode to define materials by input | Chapter 7 in the [EGSnrc manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf)
 | Allow electromagnetic field definition by input | Section 3.14.1 in the [EGSnrc manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf)
 | Add parallel processing to `sprrznrc` | Commit [bddd5de](https://github.com/nrc-cnrc/EGSnrc/commit/bddd5de)
-| Allow scientific notation for `ncase` in egs++ input files | Commit [962f2b5](https://github.com/nrc-cnrc/EGSnrc/commit/962f2b5)
+| Allow scientific notation for `ncase` in egs++ input | Commit [962f2b5](https://github.com/nrc-cnrc/EGSnrc/commit/962f2b5)
 | Implement a style standard for egs++ source code | Commit [574f13e](https://github.com/nrc-cnrc/EGSnrc/commit/574f13e)
 | Improve `egs_view` rendering speed | Commit [e954105](https://github.com/nrc-cnrc/EGSnrc/commit/e954105)
 | Update Qt GUIs to Qt4 |
