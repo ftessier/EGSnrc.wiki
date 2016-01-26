@@ -1,6 +1,6 @@
 #### EGSnrc 2016
 
-Here are notable changes introduced in EGSnrc 2016 (since the 2013 release V4-2.4.0). For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. To find out about bugs that were fixed in this release, you may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed), or filter the commit history: `git log | grep Fix`.
+Here are notable changes introduced in EGSnrc 2016 (since the 2013 release V4-2.4.0). For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. To find out about bugs that were fixed in this release, you may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) (or filter the commit history in a shell, for example  `git log | grep Fix`).
 
 
 | Change                   | More information                  
