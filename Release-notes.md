@@ -9,7 +9,7 @@ Here are notable changes introduced in EGSnrc 2016 (since the 2013 release V4-2.
 |:-------------------------|:-----------------------------------
 | Licence EGSnrc under AGPL 3.0 | [AGPL licence](https://github.com/nrc-cnrc/EGSnrc/blob/master/LICENCE.md) 
 | Port to `git` revision control system, and github | http://nrc-cnrc.github.io/EGSnrc/
-| Integrate of BEAMnrc into EGSnrc | no separate BEAMnrc installer
+| Integrate BEAMnrc into EGSnrc | no separate BEAMnrc installer
 | Add *pegsless* mode to define materials by input | Chapter 7 in the [EGSnrc manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf)
 | Allow electromagnetic field definition by input | Section 3.14.1 in the [EGSnrc manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf)
 | Add parallel processing to `sprrznrc` | Commit [bddd5de](https://github.com/nrc-cnrc/EGSnrc/commit/bddd5de)
