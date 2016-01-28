@@ -18,6 +18,7 @@ Note that any URL can be used instead of `~alice/EGSnrc` in this example (for ex
 At this point you will be on a local branch `newfeature` which tracks alice's remote `newfeature` branch. When you are done you can remove this branch and the remote with:
 
 ```
+git checkout master
 git branch -d newfeature
 git remote rm alice
 ```
