@@ -14,7 +14,7 @@ git chechout -b newfeature alice/newfeature
     Switched to a new branch 'newfeature'
 ```
 
-Note that any URL can be used instead of `~alice/EGSnrc` in this example, for example `https://github.com/egsalice/EGSnrc` if she maintains a clone of EGSnrc under an `egsalice` github account.
+Note that any URL can be used instead of `~alice/EGSnrc` in this example (for example `https://github.com/egsalice/EGSnrc` if she maintains a clone of EGSnrc under an `egsalice` github account).
 At this point you will be on a local branch `newfeature` which tracks alice's remote `newfeature` branch. When you are done you can remove this branch and the remote with:
 
 ```
