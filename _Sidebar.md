@@ -16,3 +16,6 @@
 * [[Updating the EGSnrc web page]]
 * [[Building GUIs on Linux]]
 * [[Building GUIs on OS X]]
+
+### **Git**
+* [[Git remotes]]
