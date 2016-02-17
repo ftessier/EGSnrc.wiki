@@ -8,7 +8,7 @@ To compile standalone versions of EGSnrc Qt graphical user interfaces on OS X fo
 6. Define a corresponding `QTDIR` environment variable: `export QTDIR=/path/to/qt/`
 7. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
 8. Go to `$HEN_HOUSE/bin/osx/` and issue the command `macdeployqt egs_gui.app` to create a portable bundle (with self-contained Qt run time libraries).
-9. Repeat steps 6-8 for GUIs `$HEN_HOUSE/gui/egs_inprz`
+9. Repeat steps 6-8 for `$HEN_HOUSE/gui/egs_inprz`
 10. Go to `$HEN_HOUSE/egs++/view` and issue the `make` command
 11. It is not possible to bundle egs_view, so extract the executable from the `$HEN_HOUSE/bin/osx/egs_view.app/Contents/MacOS` directory.
 12. Update the egs_view library path for the libegspp library: `install_name_tool -change /whatever/path/libegspp.dylib libegspp.dylib egs_view`
