@@ -20,3 +20,11 @@ Listed below are some of the changes introduced in EGSnrc 2016 (since the 2013 r
 | Simplify the configuration GUI |
 | Update the configuration scripts |
 
+#### Next release (2017)
+
+Here are notable changes introduced in the `develop` branch of the EGSnrc project, which are likely to be included in the next release. If you want to use or test these changes right away, clone the EGSnrc repository and `git checkout develop` before you run the configuration script or the installer. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) online, or use the command `git log` in a local clone. You may also review the [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed).
+
+
+| Change                   | More information                  
+|:-------------------------|:-----------------------------------
+| Add clipping of particle tracks in `egs_view` | Commit [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
