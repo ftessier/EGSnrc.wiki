@@ -15,6 +15,7 @@
 * [[Coding style]]
 * [[Updating the EGSnrc web page]]
 * [[Building static GUIs on Linux]]
+* [[Building GUIs on Linux]]
 * [[Building GUIs on OS X]]
 
 ### **Git**
