@@ -14,7 +14,7 @@
 * [[Git commit messages]]
 * [[Coding style]]
 * [[Updating the EGSnrc web page]]
-* [[Building GUIs on Linux]]
+* [[Building static GUIs on Linux]]
 * [[Building GUIs on OS X]]
 
 ### **Git**
