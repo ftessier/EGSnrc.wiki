@@ -19,7 +19,7 @@ At this point you will be on a local branch `newfeature` which tracks alice's re
 
 ```
 git checkout master
-git branch -d newfeature
+git branch -D newfeature
 git remote rm alice
 ```
 
