@@ -20,3 +20,4 @@
 
 ### **Git**
 * [[Git remotes]]
+* [Checking out pull requests locally](https://help.github.com/articles/checking-out-pull-requests-locally/)
