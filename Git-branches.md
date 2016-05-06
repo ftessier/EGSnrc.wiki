@@ -2,4 +2,6 @@
 
 The EGSnrc project adopts a workflow which is very similar the widely used "git flow" model, with a `master` branch, a `develop` branch, and any number of temporary feature branches.
 
-##### master branch
+##### `master` branch
+
+The `master` branch is the default branch of the EGSnrc project, the one considered stable for using the software. By default, this is the branch you are on when you clone the repository or download the zipped archive of the software. The branch does not change between releases, except for bug fixes considered critical enough to be integrated right away.
