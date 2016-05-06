@@ -4,5 +4,5 @@ The EGSnrc project adopts a workflow which is very similar the widely used "git 
 
 ##### The `master` branch
 
-The `master` branch is the default branch of the EGSnrc project, the one considered stable for using the software. By default, this is the branch you are on when you clone the repository or download the zipped archive of the software. The branch does not change between releases, except for bug fixes considered critical enough to be integrated right away. About once a year, the `develop` branch is merged into the master branch and tagged as a "release".
+The `master` branch is the default branch of the EGSnrc project, the one considered stable for using the software. By default, this is the branch you are on when you clone the repository or download the zipped archive of the software. The branch does not change between releases, except for bug fixes considered critical enough to be integrated right away. About once a year, the `develop` branch is merged into the master branch and tagged as a "release". This branch is protected to disallow pushes, so you should not create a pull request against `master`.
 
