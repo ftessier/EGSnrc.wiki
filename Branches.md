@@ -17,7 +17,7 @@ Normally, changes to the `develop` branch occur via pull requests to allow code 
 
 At any time there may be a number temporary branches in the EGSnrc project. These are used to implement new features or bug fixes. These branches are completely **unstable**, meaning that commits on such branch may be squashed, overwritten, removed, etc. This means you should not rely on these branches or any of their commits being permanent. When a feature branch is deemed ready, its commit history is cleaned up, and it is merged into `develop`. The reference to the temporary branch is then removed. You may open pull requests against a feature branch if you are actively involved in the development of this feature.
 
-It is good practice to implement your changes on a feature branch, based on an up-to-date `develop`:
+It is good practice to implement your changes on a feature branch, based on an up-to-date `develop` branch:
 ```
 git clone https://github.com/nrc-cnrc/EGSnrc.git
 git checkout -b feature-x develop
