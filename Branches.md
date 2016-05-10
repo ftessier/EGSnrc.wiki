@@ -6,11 +6,12 @@ This is the default branch of the EGSnrc project, the one considered stable. Thi
 
 ### The `develop` branch
 
-This is the development branch of the EGSnrc, where latest features and bug fixes are integrated on a continuous basis. This branch is a testing ground for the next release, so we encourage you to work off this branch.While we strive to keep this branch as stable as possible, there could be occasional forced rewrites to the this branch's commit history should problems be detected. About once a year, the `develop` branch is merged into `master` and this is tagged as a "release". You may open pull requests against `develop`. To use the latest features of EGSnrc, clone the repositry and checkout the `develop` branch **before** configuring EGSnrc:
+This is the development branch of the EGSnrc, where latest features and bug fixes are integrated on a continuous basis. This branch is a testing ground for the next release, so we encourage you to work off this branch.While we strive to keep this branch as stable as possible, there could be occasional forced rewrites to the this branch's commit history should problems be detected. But typically, changes to the `develop` branch occur via pull requests to allow code review and discussion before changes are merged in. About once a year, the `develop` branch is merged into `master` and this is tagged as a "release". You may open pull requests against `develop`. To use the latest features of EGSnrc, clone the repositry and checkout the `develop` branch **before** configuring EGSnrc:
 ```
 git clone https://github.com/nrc-cnrc/EGSnrc.git
 git checkout develop
 ```
+
 
 ### The `feature` branches
 
