@@ -67,4 +67,4 @@ $(  gitbranch=$(git rev-parse --abbrev-ref HEAD 2>&1);
 )'
 ```
 
-(Note: this is not efficient, because the inlined script is run every time the prompt is displayed; but if you don't notice any lag, then no harm done.)
+Note: this is not efficient, because the inlined script is run every time the prompt is displayed; but if you don't notice any lag, then no harm done.
