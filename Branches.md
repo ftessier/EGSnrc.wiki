@@ -48,7 +48,7 @@ git remote prune origin
 Remove a local obsolete `feature-x` branch:
 ```
 git checkout develop
-git branch -d feature-x   # or -D to force unmerged changes
+git branch -d feature-x   # or -D to force despite unmerged changes
 ```
 
 ### Display current branch in shell prompt
