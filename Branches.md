@@ -50,3 +50,21 @@ Remove a local obsolete `feature-x` branch:
 git checkout develop
 git branch -d feature-x   # or -D to force unmerged changes
 ```
+
+### Display current branch in shell prompt
+
+When dealing with many different branches, it proves useful to add a current branch reminder within the shell prompt. To display the name of the current branch in the bash prompt, replace the `PS1` variable definition in your `~/.bashrc` with the following:
+
+```
+PS1='\
+$(  gitbranch=$(git rev-parse --abbrev-ref HEAD 2>&1);
+    gitbranch=${gitbranch/%\ */};
+    if [[ "$gitbranch" == "fatal:" ]]; then
+        echo "[\u@\H \w]$ ";
+    else
+        echo "[\u@\H:\w \[\033[1;34m\]@$gitbranch\[\033[0m\]]$ ";
+    fi
+)'
+```
+
+(note that this is not efficient, because the inlined script is run every time the prompt is displayed; but if you don't notice any lag, then no harm done.)
