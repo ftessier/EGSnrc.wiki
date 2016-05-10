@@ -36,10 +36,18 @@ git rebase -i abc1234~1
 
 ##### Useful branch commands
 
-See your branche references in detail:
+View your branch references in detail, including remote branches and tracking information:
 ```
 git branch -avv
 ```
 
+Remove references to all remote feature branches which have been deleted:
+```
+git remote prune origin
+```
 
-              
+Remove a local obsolete `feature-x` branch:
+```
+git checkout develop
+git branch -d feature-x   # or -D to force unmerged changes
+```
