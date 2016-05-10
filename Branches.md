@@ -20,10 +20,18 @@ At any time there may be a number temporary branches in the EGSnrc project. Thes
 
 It is also good practice to implement your changes on a feature branch, branching out from an up-to-date `develop`:
 ```
-git clone https://github.com/nrc-cnrc/EGSnrc.git       # clone the repository (or git pull to update)
-git checkout -b feature-x develop                      # move to a new branch feature-x based on develop
+git clone https://github.com/nrc-cnrc/EGSnrc.git
+git checkout -b feature-x develop
 # (commit your changes...)
-git push origin feature-x                              # push the feature-x branch upstream
+git push origin feature-x
+```
+
+When the branch feature branch is ready for integration, you should clean up the commit messages and perhaps squash small commits together, starting at the point where `feature-x` branched off from `develop`: 
+```
+git checkout feature-x
+git log develop..feature-x --oneline  # note last commit hash, e.g., abc1234
+git rebase -i abc1234~1
+# (edit commits ...)
 ```
 
               
