@@ -53,7 +53,7 @@ git branch -d feature-x   # or -D to force despite unmerged changes
 
 ### Display current branch in shell prompt
 
-When dealing with many different branches, it proves useful to add a current branch reminder within the shell prompt. To display the name of the current branch in the bash prompt, replace the `PS1` variable definition in your `~/.bashrc` with the following:
+When dealing with many different branches, it proves useful to add a current branch reminder within the shell prompt. To display the name of the current branch in the bash prompt, replace the `PS1` variable definition in your `~/.bashrc` shell resource file with the following:
 
 ```
 PS1='\
