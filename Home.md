@@ -11,8 +11,8 @@
 * [[Install on Windows|Install EGSnrc on Windows]]
 
 ### **Developers**
-* [[Git commit messages]]
 * [[Coding style]]
+* [[Git commit messages]]
 * [[Updating the EGSnrc web page]]
 * [[Building static GUIs on Linux]]
 * [[Building GUIs on Linux]]
