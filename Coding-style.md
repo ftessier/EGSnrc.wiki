@@ -32,4 +32,6 @@ Hence after creating or modifying a source file `filename.cpp` and its header fi
 astyle --options=$HEN_HOUSE/scripts/egs_style_standard filename.cpp filename.h
 ```
 
+Note that by default astyle also removes trailing end-of-line whitespace. 
+
 This default style is not always ideal, e.g., it adds braces and line returns to all conditionals, which can make consecutive `if` one-liners more difficult to understand. You can [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting) for code sections that become *less* readable after processing through `astyle`.
