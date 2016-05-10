@@ -8,8 +8,12 @@ This is the default branch of the EGSnrc project, the one considered stable. Thi
 
 ##### The `develop` branch
 
-This is the development branch of the EGSnrc, where latest features, upgrades and bug fixes are integrated on a continuous basis. This branch is a testing ground for the next release, so we encourage you to work off this branch.While we strive to keep this branch as stable as possible, there could be occasional forced rewrites to the this branch's commit history should problems be detected. About once a year, the `develop` branch is merged into `master` and this is tagged as a "release". You may open pull requests against `develop`. To use the latest features of EGSnrc, clone the repositry and checkout the `develop` branch **before** configuring EGSnrc:
+This is the development branch of the EGSnrc, where latest features and bug fixes are integrated on a continuous basis. This branch is a testing ground for the next release, so we encourage you to work off this branch.While we strive to keep this branch as stable as possible, there could be occasional forced rewrites to the this branch's commit history should problems be detected. About once a year, the `develop` branch is merged into `master` and this is tagged as a "release". You may open pull requests against `develop`. To use the latest features of EGSnrc, clone the repositry and checkout the `develop` branch **before** configuring EGSnrc:
 ```
 git clone https://github.com/nrc-cnrc/EGSnrc.git
 git checkout develop
 ```
+
+##### The `feature` branches
+
+At any time there may be any number of temporary branches in the EGSnrc project. These are used to implement new features or bug fixes. These branches are completely **unstable**, meaning that commits on such branch may be squashed, overwritten, removed, etc. This means you should not rely on these branches or any of their commits as permanent. When a feature branch is deemed ready, its commit history is cleaned up, it is merged into `develop`. The reference to the temporary branch is then removed.
