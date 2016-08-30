@@ -6,8 +6,9 @@ Before installing EGSnrc on Linux, ensure the following software is installed. T
 2. a C compiler (preferably `gcc`)
 3. a C++ compiler (preferably `g++`)
 4. the GNU `make` utility
-5. the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
-6. the Grace plotting tool (providing the `xmgrace` command)
+5. [optional] the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
+6. [optional] the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
+7. [optional] a batching system of your choice (e.g. the package `at`)
 
 
 #### Compilers
@@ -35,6 +36,10 @@ While Tcl/Tk and Grace are not essential to run EGSnrc simulations, they prove u
 echo 'puts [info patchlevel]; exit 0' | wish    # should report version 8.0 or newer
 grace -version                                  # should report Grace-5.0 or newer
 ```
+
+#### A batching system
+
+A variety of batching systems are out there, choose the one that suits your needs. If you are using a single computer, you may not need one at all. The simplest starting point may be the package `at`.
 
 
 ## 2. Download EGSnrc
