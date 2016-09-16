@@ -76,7 +76,7 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 7. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
 8. Choose your personal EGSnrc user directory; we recommend you call it `egs_home`, inside your `EGSnrc` top-level directory
 9. Click `Next`, review the Licence notice, and click `Next`
-10. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Next` to proceed
+10. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Install` to proceed
 
 ##### Configure using the shell script
 
