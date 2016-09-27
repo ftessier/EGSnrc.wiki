@@ -7,29 +7,29 @@
 -----------------------
 
 
-## What does "EGSnrc" mean? How is it pronounced?
+#### What does "EGSnrc" mean? How is it pronounced?
 
 EGSnrc is an acronym of "Electron Gamma Shower, National Research Council", because this sofware models particule "showers" induced by the passage of electrons and photons (and positrons) in materials. The current version has been developed at the National Research Council of Canada, in Ottawa, Canada. We pronounce it "eggs-N-R-C", but others prefer to spell out all the letters as "E-G-S-N-R-C". 
 
 
-## Where is BEAMnrc?
+#### Where is BEAMnrc?
 
 The linear accelerator modelling tool BEAMnrc is now integrated and installed as part of EGSnrc, so you no longer need to download and install it as a separate package.
 
 
-## Where is the EGSnrc documentation?
+#### Where is the EGSnrc documentation?
 
 The EGSnrc user manuals are available online in PDF or HTML format from http://nrc-cnrc.github.io/EGSnrc.
 
 
-## How is EGSnrc versioned?
+#### How is EGSnrc versioned?
 
 Every change in a git repository is uniquely identified with a 40 hexadecimal digits hash value (a 160-bit SHA1 hash). This is useful to refer to a specific point in the EGSnrc code history, for example, commit [98c008213fef79506e6d9e87a444a139b0f79cc5](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5) (in practice it proves sufficient to quote the first 7 characters [98c0082](https://github.com/nrc-cnrc/EGSnrc/commit/98c008213fef79506e6d9e87a444a139b0f79cc5) to identify any particular commit).
 
 However, such hash values are unsorted and rather cryptic, so for convenience we also tag the repository every year with the 4-digit year number, for example `2016`. This tag point is called a release and is accessible via the [Releases](https://github.com/nrc-cnrc/EGSnrc/releases) page. Significant changes or new features will only be added on release points, so in general parlance you can use this number to identify the version of EGSnrc you are using. If we need to release more than once every calendar year&mdash;for example if an important bug is uncovered and fixed&mdash;we add a letter to the release number, as in `2016a`, `2016b`, etc.
 
 
-## How do I cite the EGSnrc software?
+#### How do I cite the EGSnrc software?
 
 In publications you should cite the software via the [EGSnrc user manual](http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf):
 ```
