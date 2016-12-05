@@ -6,9 +6,10 @@ Before installing EGSnrc on Linux, ensure the following software is installed. T
 2. a C compiler (preferably `gcc`)
 3. a C++ compiler (preferably `g++`)
 4. the GNU `make` utility
-5. [optional] the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
-6. [optional] the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
-7. [optional] a batching system of your choice (e.g. the package `at`)
+5. Open Motif, for dosxyz_show (`libmotif-dev`)
+6. [optional] the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
+7. [optional] the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
+8. [optional] a batching system of your choice (e.g. the package `at`)
 
 
 #### Compilers
