@@ -9,7 +9,7 @@ Before installing EGSnrc on Linux, ensure the following software is installed. T
 5. Open Motif, for dosxyz_show (`libmotif-dev`)
 6. [optional] the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
 7. [optional] the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
-8. [optional] a batching system of your choice (e.g. the package `at`)
+8. [optional] a batching system of your choice (e.g. the package `at`), for parallel processing
 
 
 #### Compilers
@@ -44,8 +44,13 @@ grace -version                                  # should report Grace-5.0 or new
 
 #### A batching system
 
-A variety of batching systems are out there, choose the one that suits your needs. If you are using a single computer, you may not need one at all. The simplest starting point may be the package `at`.
+Batching systems are used to manage the queuing and prioritizing of parallel calculations for one or many users. It is up to you to decide which batching system suits your needs, and whether you need one at all. While EGSnrc is compatible with any batching system in theory, we provide some tools to make the process easier out-of-the-box. For example, the script `$HEN_HOUSE/scripts/run_user_code_batch` has built in support for the batching systems `at` and `pbsdsh`.
 
+Here is an example. If you have installed `pbsdsh` on the current computer, you might queue a multi-core `egs_chamber` job with a command like the following:
+
+$HEN_HOUSE/scripts/run_user_code_batch egs_chamber myInputFileName pegsless long batch=pbsdsh p=8
+
+The above queues an 8-core calculation of `egs_chamber` for the input file `myInputFileName.egsinp` in `pegsless` mode onto the `long` queue of the batching system `pbsdsh`. If you are not using pegsless mode, use the name of the PEGS data file instead (e.g. 700ICRU). 
 
 ## 2. Download EGSnrc
 
