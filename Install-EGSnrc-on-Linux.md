@@ -29,7 +29,7 @@ EGSnrc relies on a `make` tool, which controls and automates the software buildi
 make --version              # should report "GNU Make" on first line
 ```
 
-### Open Motif
+#### Open Motif
 
 The dosxyz_show application in EGSnrc (for visualizing voxelized phantoms and dose distributions) requires the Open Motif library to be installed. This library should be available for your favourite linux distribution - on Ubuntu you can install it as the package `libmotif-dev`. 
 
