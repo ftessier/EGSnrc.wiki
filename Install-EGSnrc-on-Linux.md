@@ -50,7 +50,7 @@ Here is an example. If you have installed `pbsdsh` on the current computer, you 
 ```
 $HEN_HOUSE/scripts/run_user_code_batch egs_chamber myInputFileName pegsless long batch=pbsdsh p=8
 ```
-The above queues an 8-core calculation of `egs_chamber` for the input file `myInputFileName.egsinp` in `pegsless` mode onto the `long` queue of the batching system `pbsdsh`. If you are not using pegsless mode, use the name of the PEGS data file instead (e.g. 700ICRU). 
+The above queues an 8-core calculation of `egs_chamber` for the input file `myInputFileName.egsinp` in `pegsless` mode onto the `long` queue of the batching system `pbsdsh`. If you are not using pegsless mode, use the name of the PEGS data file instead (e.g. 700icru). 
 
 ## 2. Download EGSnrc
 
