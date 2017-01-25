@@ -5,8 +5,8 @@ Listed below are a few recommendations to ensure commit messages in the EGSnrc r
 3. Limit the title (first line) of your commit message to 50 characters
 4. Capitalize the title, and do not put a period `.` at the end of the line
 5. Leave the second line blank and start the body of the message on line 3
-6. When fixing an issue, title it `Fix #nnn: ...` with `nnn` the issue number 
-7. When merging pull requests, title it `Merge #nnn: ...`  with `nnn` the request number 
+6. When fixing issue number `nnn`, title the commit `Fix #nnn: ...`
+7. When merging pull request number `nnn`, title the commit `Merge #nnn: ...`
 8. Start with a lowercase letter after a `:`
 9. Optionally, end the title with the pull request number `nnn`, formatted `(#nnn)`
 10. Justify the body of the message to a width of 72 characters
