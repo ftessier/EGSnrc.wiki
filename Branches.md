@@ -62,7 +62,7 @@ $(  gitbranch=$(git rev-parse --abbrev-ref HEAD 2>&1);
     if [[ "$gitbranch" == "fatal:" ]]; then
         echo "[\u@\H \w]$ ";
     else
-        echo "[\u@\H:\w \[\033[1;34m\]@$gitbranch\[\033[0m\]]$ ";
+        echo "[\u@\H:\w \[\033[1;34m\]@ $gitbranch\[\033[0m\]]$ ";
     fi
 )'
 ```
