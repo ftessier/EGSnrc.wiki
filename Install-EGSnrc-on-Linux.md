@@ -56,14 +56,14 @@ The above queues an 8-core calculation of `egs_chamber` for the input file `myIn
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains no blank space. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
-##### Clone the git repository
+##### Option 1: Clone the git repository
 
 1. Open a terminal shell
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location (note that cloning the repository with create a new directory `EGSnrc` in your current directory): `cd path/to/your/install/location`
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
-##### Download as a zipped archive
+##### Option 2: Download as a zipped archive
 
 1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
 2. Move the `EGSnrc-master.zip` file to the desired install location
