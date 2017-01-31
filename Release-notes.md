@@ -9,7 +9,7 @@ Here are notable changes introduced in the `develop` branch of the EGSnrc projec
 | Add particle track clipping in `egs_view` | Commit [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
 | Improve`egs_view` efficiency | Commits [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
 | Improve`egs_view` interface | Commits [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
-| Significant bugs fixed | Commits [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726), [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17), [c89f8ff](https://github.com/nrc-cnrc/EGSnrc/commit/c89f8ff), [e18770c](https://github.com/nrc-cnrc/EGSnrc/commit/e18770c), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [c96b43d](https://github.com/nrc-cnrc/EGSnrc/commit/c96b43d),  [2d2d41d](https://github.com/nrc-cnrc/EGSnrc/commit/2d2d41d), 
+| Significant bugs fixed | Commits [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [9ef97f1](https://github.com/nrc-cnrc/EGSnrc/commit/9ef97f1), [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17), [c89f8ff](https://github.com/nrc-cnrc/EGSnrc/commit/c89f8ff), [e18770c](https://github.com/nrc-cnrc/EGSnrc/commit/e18770c), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [c96b43d](https://github.com/nrc-cnrc/EGSnrc/commit/c96b43d),  [2d2d41d](https://github.com/nrc-cnrc/EGSnrc/commit/2d2d41d), 
 
 
 #### EGSnrc 2016
