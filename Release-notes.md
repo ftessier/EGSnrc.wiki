@@ -4,7 +4,7 @@ Listed below are the most notable changes introduced in the `develop` branch of 
 
 | Change                   | More information                  
 |:-------------------------|:-----------------------------------
-| Add particle track clipping in `egs_view` | Commit [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
+| Add particle track clipping in `egs_view` <br/> Commit [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
 | Improve`egs_view` efficiency | Commits [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
 | Improve`egs_view` interface | Commits [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
 | Update electron rest mass                 | Commit  [1eaf898](https://github.com/nrc-cnrc/EGSnrc/commit/1eaf898)
