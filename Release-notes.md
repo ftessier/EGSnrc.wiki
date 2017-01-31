@@ -11,7 +11,7 @@ Here are notable changes introduced in the `develop` branch of the EGSnrc projec
 | Improve`egs_view` interface | Commits [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
 | Fix multiple scattering coefficients | Commit [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726)
 | Fix egs_shape_collection sampling bug | Commit [2a4caa9](https://github.com/nrc-cnrc/EGSnrc/commit/2a4caa9)
-| Fix midpoint bug in cylinder shape | Commit [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17)
+| Fix cylinder shape midpoint bug | Commit [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17)
 
 | Significant bugs fixed | [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [9ef97f1](https://github.com/nrc-cnrc/EGSnrc/commit/9ef97f1), [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17), [c89f8ff](https://github.com/nrc-cnrc/EGSnrc/commit/c89f8ff), [e18770c](https://github.com/nrc-cnrc/EGSnrc/commit/e18770c), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [c96b43d](https://github.com/nrc-cnrc/EGSnrc/commit/c96b43d),  [2d2d41d](https://github.com/nrc-cnrc/EGSnrc/commit/2d2d41d), 
 
