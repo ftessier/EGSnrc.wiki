@@ -4,6 +4,11 @@
 
 Here are notable changes introduced in the `develop` branch of the EGSnrc project, which are likely to be included in the next release. If you want to use or test these changes right away, clone the EGSnrc repository and `git checkout develop` before you run the configuration script or the installer. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) online, or use the command `git log` in a local clone. You may also review the [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed).
 
+| Commit                   | Description                  
+|:-------------------------|:-----------------------------------
+| [2a4caa9](https://github.com/nrc-cnrc/EGSnrc/commit/2a4caa9) Fix #42: sampling bug in egs_shape_collection
+| [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17) Fix #41: solve midpoint bug in cylinder shape
+
 | Change                   | More information                  
 |:-------------------------|:-----------------------------------
 | Add particle track clipping in `egs_view` | Commit [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
@@ -12,7 +17,7 @@ Here are notable changes introduced in the `develop` branch of the EGSnrc projec
 | Fix multiple scattering coefficients |  Commits [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726)
 
 
-| Significant bugs fixed | Commits [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [9ef97f1](https://github.com/nrc-cnrc/EGSnrc/commit/9ef97f1), [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17), [c89f8ff](https://github.com/nrc-cnrc/EGSnrc/commit/c89f8ff), [e18770c](https://github.com/nrc-cnrc/EGSnrc/commit/e18770c), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [c96b43d](https://github.com/nrc-cnrc/EGSnrc/commit/c96b43d),  [2d2d41d](https://github.com/nrc-cnrc/EGSnrc/commit/2d2d41d), 
+| Significant bugs fixed | [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [9ef97f1](https://github.com/nrc-cnrc/EGSnrc/commit/9ef97f1), [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17), [c89f8ff](https://github.com/nrc-cnrc/EGSnrc/commit/c89f8ff), [e18770c](https://github.com/nrc-cnrc/EGSnrc/commit/e18770c), [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670), [c96b43d](https://github.com/nrc-cnrc/EGSnrc/commit/c96b43d),  [2d2d41d](https://github.com/nrc-cnrc/EGSnrc/commit/2d2d41d), 
 
 
 #### EGSnrc 2016
