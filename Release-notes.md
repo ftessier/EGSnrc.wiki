@@ -6,8 +6,8 @@ Here are notable changes introduced in the `develop` branch of the EGSnrc projec
 
 | Commit                   | Description                  
 |:-------------------------|:-----------------------------------
-| [2a4caa9](https://github.com/nrc-cnrc/EGSnrc/commit/2a4caa9) Fix #42: sampling bug in egs_shape_collection
-| [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17) Fix #41: solve midpoint bug in cylinder shape
+| [2a4caa9](https://github.com/nrc-cnrc/EGSnrc/commit/2a4caa9) | Fix #42: sampling bug in egs_shape_collection
+| [1107d17](https://github.com/nrc-cnrc/EGSnrc/commit/1107d17) | Fix #41: solve midpoint bug in cylinder shape
 
 | Change                   | More information                  
 |:-------------------------|:-----------------------------------
