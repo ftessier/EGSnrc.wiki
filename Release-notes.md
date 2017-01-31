@@ -1,6 +1,4 @@
-
-
-#### Next release (2017)
+### Next release (2017)
 
 Listed below are the most notable changes introduced in the `develop` branch of the EGSnrc project, which are likely to be included in the next release. If you want to use or test these changes right away, clone the EGSnrc repository and `git checkout develop` before you run the configuration script or the installer. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) online, or use the command `git log` in a local clone. You may also review the [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed).
 
@@ -22,7 +20,7 @@ Listed below are the most notable changes introduced in the `develop` branch of 
 | Improve pegs4 and pegsless input          | Commits [1d0f21a](https://github.com/nrc-cnrc/EGSnrc/commit/1d0f21a), [4ba117b](https://github.com/nrc-cnrc/EGSnrc/commit/4ba117b), [94f66d6](https://github.com/nrc-cnrc/EGSnrc/commit/94f66d6), [b9d473e](https://github.com/nrc-cnrc/EGSnrc/commit/b9d473e), [20ff345](https://github.com/nrc-cnrc/EGSnrc/commit/20ff345)
 
 
-#### EGSnrc 2016
+### EGSnrc 2016
 
 Listed below are some of the changes introduced in EGSnrc 2016 (since the 2013 release V4-2.4.0). For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. To review the bugs that are fixed in this release, see the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) or filter the commit history in a local clone, for example: `git log | grep Fix`.
 
