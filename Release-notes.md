@@ -2,11 +2,11 @@
 
 Listed below are the most notable changes introduced in the `develop` branch of the EGSnrc project, which are likely to be included in the next release. If you want to use or test these changes right away, clone the EGSnrc repository and `git checkout develop` before you run the configuration script or the installer. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) online, or use the command `git log` in a local clone. You may also review the [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed).
 
-| Change                   | More information                  
-|:-------------------------|:-----------------------------------
+| Changes
+|:------------------------------------------------------------
 | Add particle track clipping in `egs_view` <br/> Commit [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
-| Improve`egs_view` efficiency | Commits [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
-| Improve`egs_view` interface | Commits [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
+| Improve`egs_view` efficiency <br/> Commits [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
+| Improve`egs_view` interface <br/> Commits [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
 | Update electron rest mass                 | Commit  [1eaf898](https://github.com/nrc-cnrc/EGSnrc/commit/1eaf898)
 | Fix multiple scattering coefficients      | Commit  [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726)
 | Fix multiple scattering coefficients      | Commit  [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726)
