@@ -7,7 +7,7 @@ Listed below are the most notable changes introduced in the `develop` branch of 
 | Add particle track clipping in `egs_view` <br/> [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
 | Improve`egs_view` efficiency <br/> [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
 | Improve`egs_view` interface <br/> [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
-| Update electron rest mass                 <br/>   [3d11058](https://github.com/nrc-cnrc/EGSnrc/commit/3d11058)
+| Update electron rest mass                 <br/>   [1eaf898](https://github.com/nrc-cnrc/EGSnrc/commit/1eaf898)
 | Fix multiple scattering coefficients      <br/>   [a93c726](https://github.com/nrc-cnrc/EGSnrc/commit/a93c726)
 | Fix kerma calculation in g and DOSRZnrc   <br/>   [5ce91b4](https://github.com/nrc-cnrc/EGSnrc/commit/5ce91b4)
 | Fix error in fluence in DOSXYZnrc         <br/>   [ae360a8](https://github.com/nrc-cnrc/EGSnrc/commit/ae360a8)
