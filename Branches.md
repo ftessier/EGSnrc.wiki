@@ -1,6 +1,6 @@
 The EGSnrc project adopts a workflow which is very similar the widely used ["git flow" model](http://nvie.com/posts/a-successful-git-branching-model/), with a `master` branch, a `develop` branch, and any number of temporary branches to implement new features or fix issues. (There is also a separate `gh-pages` branch which holds the files for the [EGSnrc website](http://nrc-cnrc.github.io/EGSnrc).)
 
-In git, a *branch* is simply a *label* used as a convenient mnemonic for a particular commit number (see for yourself in the `.git/refs/heads` directory!). Hence creating or modifying a branch is a very lightweight operation: it only involves updating the referenced commit number in a file in `.git/refs/heads`. Since each commit in turn points to its parent commit, each defined label thus identifies a specific history of commits, so by extension we call these labels "branches".
+In git, a *branch* is simply a *label* used as a convenient mnemonic for a particular commit number (see for yourself in the `.git/refs/heads` directory). Hence creating or modifying a branch is a very lightweight operation: it only involves updating the referenced commit number in a file in `.git/refs/heads`. Since each commit in turn points to its parent commit, each defined label thus identifies a specific history of commits, so by extension we call these labels "branches".
 
 ### The `master` branch
 
