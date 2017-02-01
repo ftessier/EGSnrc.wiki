@@ -24,3 +24,4 @@
 * [[Remotes]]
 * [Checking out pull requests locally](https://help.github.com/articles/checking-out-pull-requests-locally/)
 * [Squash and Merge pull requests on github](https://github.com/blog/2141-squash-your-commits)
+* [Rebase pull requests on github](https://github.com/blog/2243-rebase-and-merge-pull-requests)
