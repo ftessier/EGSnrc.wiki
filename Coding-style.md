@@ -32,6 +32,13 @@ Hence after creating or modifying a source file `filename.cpp` and its header fi
 astyle --options=$HEN_HOUSE/scripts/egs_style_standard filename.cpp filename.h
 ```
 
+To normalize the coding style on an entire directory, use the `--recursive` argument, for example:
+
+```
+cd $HEN_HOUSE/egs++
+astyle --recursive --options=$HEN_HOUSE/scripts/egs_style_standard "*.h" "*.cpp"
+```
+
 Note that by default astyle also removes trailing end-of-line whitespace. The 80-character text width is *not* enforced by `egs_style_standard`.
 
 This default style is not always ideal, e.g., it adds braces and line returns to all conditionals, which can make consecutive `if` one-liners more difficult to understand. In such cases you may elect to [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting) for code sections that become *less* readable after processing through `astyle`.
