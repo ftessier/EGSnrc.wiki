@@ -1,5 +1,7 @@
 The EGSnrc project adopts a workflow which is very similar the widely used ["git flow" model](http://nvie.com/posts/a-successful-git-branching-model/), with a `master` branch, a `develop` branch, and any number of temporary branches to implement new features or fix issues. (There is also a separate `gh-pages` branch which holds the files for the [EGSnrc website](http://nrc-cnrc.github.io/EGSnrc).)
 
+In git, a *branch* is simply a *label* used as a convenient mnemonic for a particular commit number (see for yourself in the `.git/refs/heads` directory!). Hence creating or modifying a branch is a very lightweight operation: it only involves updating the referenced commit number in a file in `.git/refs/heads`. Since each commit in turn points to its parent commit, each defined label thus identifies a specific history of commits, so by extension we call these labels "branches".
+
 ### The `master` branch
 
 This is the default branch of the EGSnrc project, the one considered stable. This is the default branch when cloning the repository or downloading the zipped archive. The branch does not change between releases, except for bug fixes considered serious enough to be integrated right away. About once a year, the `master` branch is updated with the latest code developments and is tagged as a "release". This branch is protected, so you cannot push to this branch directly and you should not open a pull request against `master`.
