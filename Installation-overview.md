@@ -5,5 +5,5 @@ EGSnrc provides source code and utilities to help you write, compile and run you
 Please read the installation instructions specific to your computing platform: 
 
 - [Install EGSnrc on Linux](install-EGSnrc-on-linux)
-- [Install EGSnrc on MacOS](Install EGSnrc on OS X)
+- [Install EGSnrc on macOS](Install EGSnrc-on-macOS)
 - [Install EGSnrc on Windows](install-EGSnrc-on-windows)

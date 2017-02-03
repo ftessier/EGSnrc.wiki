@@ -8,7 +8,7 @@
 ### **Installation**
 * [[Overview|Installation overview]]
 * [[Install on Linux|Install EGSnrc on Linux]]
-* [[Install on OS X|Install EGSnrc on OS X]]
+* [[Install on macOS|Install EGSnrc on macOS]]
 * [[Install on Windows|Install EGSnrc on Windows]]
 
 ### **Developers**
@@ -17,7 +17,7 @@
 * [[Updating the EGSnrc web page]]
 * [[Building static GUIs on Linux]]
 * [[Building GUIs on Linux]]
-* [[Building GUIs on OS X]]
+* [[Building GUIs on macOS]]
 
 ### **Git**
 * [[Branches]]

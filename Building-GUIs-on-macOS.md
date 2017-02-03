@@ -1,6 +1,6 @@
-To compile standalone versions of EGSnrc Qt graphical user interfaces on OS X for a release:
+To compile standalone versions of EGSnrc Qt graphical user interfaces on macOS for a release:
 
-1. Clone a copy of EGSnrc, preferably on a fresh OS X install
+1. Clone a copy of EGSnrc, preferably on a fresh macOS install
 2. Configure EGSnrc as usual, using `HEN_HOUSE/scripts/configure` with configuration file name `osx.conf`
 3. Install homebrew: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 4. Use homebrew to install qt: `brew install qt`
