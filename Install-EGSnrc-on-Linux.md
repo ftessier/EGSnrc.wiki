@@ -71,7 +71,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 1. Open a terminal shell
 2. Check that git is available on your system: `git --version`
-3. Change directory to the desired install location (note that cloning the repository with create a new directory `EGSnrc` in your current directory): `cd path/to/your/install/location`
+3. Change directory to the desired install location: `cd path/to/your/install/location` (note that cloning the repository with create a new directory `EGSnrc` in your current directory)
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
 #### Option 2: Download a zipped archive
@@ -84,7 +84,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 ## 3. Configure EGSnrc
 
-Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using either a configuration GUI or a configuration shell script that prompts you for configuration options on the command-line.
+Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular software environment, using either a configuration GUI or a configuration shell script that prompts you for configuration options on the command-line.
 
 #### Option 1: Configure using the GUI
 
