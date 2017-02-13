@@ -80,7 +80,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using the configuration GUI:
 
 
-1. Download the `EGSnrc-configure-windows.exe` executable from the [EGSnrc web page](http://nrc-cnrc.github.io/EGSnrc/)
+1. Download the `EGSnrc-configure-windows.exe` executable from the latest [release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
 2. Launch the installer: `./EGSnrc-configure-windows.exe`
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
