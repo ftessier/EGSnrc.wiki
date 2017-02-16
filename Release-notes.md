@@ -1,6 +1,6 @@
 ### Next release (2017)
 
-Listed below are the most notable changes introduced in the `develop` branch of the EGSnrc project, which are likely to be included in the next release. If you want to use or test these changes right away, clone the EGSnrc repository and `git checkout develop` before you run the configuration script or the installer. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) online, or use the command `git log` in a local clone. You may also review the [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed).
+Listed below are the most notable changes introduced in the `develop` branch of the EGSnrc project, which are likely to be included in the next release. If you want to use or test these changes right away, clone the EGSnrc repository and `git checkout develop` before you run the configuration script or the installer. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
 For more information on a particular commit, see the related pull request or issue! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Merge pull request #nnn" or "Fix #nnn".
 
