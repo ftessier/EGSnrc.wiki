@@ -1,34 +1,42 @@
+## Overview
+
+Installing EGSnrc on Windows involves 3 steps:
+
+1. [Install prerequisite software](#1-install-prerequisite-software)
+2. [Download EGSnrc](#2-download-egsnrc)
+3. [Configure EGSnrc](#3-configure-egsnrc)
+
+
 ## 1. Install prerequisite software
 
-Before installing EGSnrc on Windows, ensure the following software is installed :
+Before installing EGSnrc on Windows, ensure the following software is installed:
 
 1. a Fortran compiler
 2. a C compiler
 3. a C++ compiler
 4. the GNU `make` utility
-5. the Tcl/Tk interpreter and widget toolkit, version 8.0 or later (optional)
-6. the Grace plotting tool (optional)
-
+5. *optional:* the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
+6. *optional:* the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
 
 #### Compilers
 
 You may use any working Fortran, C and C++ compilers on your system. The open source suite of GNU compilers `gfortran`, `gcc` and `g++` is an excellent choice. These compilers generate executables that are comparably fast to commercial compilers. The configuration GUI recognizes most common compilers. However, if this is not the case, you might have to adjust compilation options in the configuration stage in order for EGSnrc to work as expected. To check that you have working Fortran, C and C++ compilers, open a [command prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq#1TC=windows-7) and issue the following commands (or equivalent ones if you are using other compilers):
 ```cmd
-gfortran --version                 # should report your Fortran compiler version
-gcc -v                             # should report your C compiler version
-g++ -v                             # should report your C++ compiler version
+gfortran --version        # should report your Fortran compiler version
+gcc -v                    # should report your C compiler version
+g++ -v                    # should report your C++ compiler version
 ```
 
-###### Obtaining and setting up the GNU compilers
+##### Obtaining and setting up the GNU compilers
 
-SourceForge.net hosts binary executables of the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support), for [64 bits](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) and [32 bits](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture. 
+SourceForge.net hosts binary executables of the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support), for [64 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) and [32 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture.
 
-To use these compilers the only requirement is to update the PATH environment variable with the absolute path to the `bin` directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has the required privileges. 
+To use these compilers the only requirement is to update the PATH environment variable with the absolute path to the `bin` directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has the required privileges.
 
 Alternatively, one can set the PATH variable temporarily in a command prompt session by typing:
 
 ```cmd
-set PATH=C:\mingw64\bin;%PATH%     # If folder for 64 bit located in C:
+set PATH=C:\mingw64\bin;%PATH%   # If folder for 64 bit located in C:
 ```
 
 This can be set permanently by creating a command prompt session shortcut on the Desktop that invokes the above command. To accomplish this, right click on the shortcut icon, select Properties and set the target to be:
@@ -44,7 +52,7 @@ Note that if you choose to set the environment variables with the configuration 
 EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation. The MinGW-w64 software development environment also includes GNU make under the name `mingw32-make`. To check that `mingw32-make` is available, open a command prompt and issue the following command:
 
 ```cmd
-mingw32-make --version              # should report "GNU Make" on first line
+mingw32-make --version            # should report "GNU Make" on first line
 ```
 
 #### Tcl/Tk
@@ -60,19 +68,19 @@ While Grace is not essential to run EGSnrc simulations, it proves useful if you 
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains no folder name with blank spaces. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
-##### Clone the git repository
+#### Option 1: Clone the git repository
 
 1. Open a terminal shell
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
 4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
 
-##### Download as a zipped archive
+#### Option 2: Download a zipped archive
 
 1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
 2. Move the `EGSnrc-master.zip` file to the desired install location
 3. Uncompress the archive using the `unzip` command-line tool, or your favorite utility
-4. If you want, you can rename the inflated `EGSnrc-master` directory to `EGSnrc` 
+4. If you want, you can rename the inflated `EGSnrc-master` directory to `EGSnrc`
 
 
 ## 3. Configure EGSnrc

@@ -4,7 +4,7 @@ Installing EGSnrc on Linux involves 3 steps:
 
 1. [Install prerequisite software](#1-install-prerequisite-software)
 2. [Download EGSnrc](#2-download-egsnrc)
-3. [Configure EGSnrc](#3-configure-egsnrc) 
+3. [Configure EGSnrc](#3-configure-egsnrc)
 
 ## 1. Install prerequisite software
 
@@ -19,7 +19,6 @@ Before installing EGSnrc on Linux, ensure the software packages listed below are
 7. *optional:* Open Motif development package, to compile dosxyz_show (`libmotif-dev`)
 8. *optional:* the Qt4 development tools (to compile the Qt graphical user interfaces).
 9. *optional:* a job scheduler of your choice (e.g. the package `at`), for parallel processing
-
 
 #### Compilers
 
@@ -63,6 +62,7 @@ You don't need Open Motif to run EGSnrc simulations. However, to compile the `do
 
 You don't need a job scheduler to run EGSnrc simulations. A job scheduler simplifies the queuing, managing and monitoring of parallel calculations on a many-core system. Examples of popular schedulers are: OpenPBS, Torque, Slurm, Grid Engine, Moab. EGSnrc is compatible with any scheduling software. We provide the script `$HEN_HOUSE/scripts/run_user_code_batch` to facilitate job submission out-of-the-box on OpenPBS and Torque schedulers.
 
+
 ## 2. Download EGSnrc
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains no blank space. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
@@ -79,7 +79,7 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 1. Download the compressed image [EGSnrc-master.zip](https://github.com/nrc-cnrc/EGSnrc/archive/master.zip)
 2. Move the `EGSnrc-master.zip` file to the desired install location
 3. Uncompress the archive using the `unzip` command-line tool, or your favorite utility
-4. If you want, you can rename the inflated `EGSnrc-master` directory to `EGSnrc` 
+4. If you want, you can rename the inflated `EGSnrc-master` directory to `EGSnrc`
 
 
 ## 3. Configure EGSnrc
@@ -107,6 +107,6 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 3. Go to your EGSnrc directory: `cd path/to/EGSnrc/directory`
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
 5. Answer prompts and follow instructions rigorously
-6. In your shell resource file, insert commands to define `$EGS_HOME`, `$EGS_CONFIG` and source EGSnrc additions, *as prescribed at the end of the user configuration script.* <br />
+6. In your shell resource file, insert commands to define `$EGS_HOME`, `$EGS_CONFIG` and source EGSnrc additions, *as prescribed at the end of the user configuration script* <br />
 7. Start a new terminal (or log out and back in again) to ensure the shell resource file is read
 8. Download `EGSnrc-guis-linux.zip`, which provides pre-compiled EGSnrc graphical user interfaces, from the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
