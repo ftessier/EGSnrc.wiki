@@ -46,7 +46,7 @@ To also remove ignored files, add `-x`:
 ```
 git clean --dry-run --force -d -x`   # without --dry-run flag to remove files
 ```
-To *only* remove ignored files, add `-X`:
+To **only** remove ignored files, add `-X`:
 ```
 git clean --dry-run --force -d -X`   # without --dry-run flag to remove files
 ```
