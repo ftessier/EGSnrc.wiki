@@ -29,6 +29,28 @@ To show the detailed changes (patches) in each commit:
 git log --patch
 ```
 
+### git status
+
+To include all the ignored files (from `.gitignore` rules) in the status output:
+```
+git status --ignored
+```
+
+### git clean
+
+To clean untracked files and directories:
+```
+git clean --dry-run --force -d`      # without --dry-run flag to remove the files
+```
+To also remove ignored files, add `-x`:
+```
+git clean --dry-run --force -d -x`   # without --dry-run flag to remove the files
+```
+To *only* remove ignored files, add `-X`:
+```
+git clean --dry-run --force -d -X`   # without --dry-run flag to remove the files
+```
+
 ### git clone
 
 Use `--single-branch --branch <branchname>` to clone a single branch of a repository, for example:
