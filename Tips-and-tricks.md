@@ -36,6 +36,18 @@ To include all the ignored files (from `.gitignore` rules) in the status output:
 git status --ignored
 ```
 
+### git branch
+
+To display detailed information about local and remote branches:
+```
+git branch -avv
+```
+
+To delete a branch regardless of uncommitted changes:
+```
+git branch -D <branchname>
+```
+
 ### git clean
 
 To clean untracked files and directories:
