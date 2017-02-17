@@ -20,7 +20,7 @@
 * [[Building GUIs on macOS]]
 
 ### **Git**
-* [[Git tips and tricks]]
+* [[Tips and tricks]]
 * [[Branches]]
 * [[Remotes]]
 * [Checking out pull requests locally](https://help.github.com/articles/checking-out-pull-requests-locally/)
