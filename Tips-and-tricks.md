@@ -8,7 +8,7 @@ color.ui=auto
 
 ### git log
 
-Add this to your git config file to decorate the log with branch names and to abbreviate commit hashes to seven characters:
+To decorate the log with branch names and to abbreviate commit hashes to seven characters, use `--decorate=full` and `--abbrev-commit`, respectively, or add the following to your git configuration file:
 ```
 log.decorate=full
 log.abbrevcommit=true
