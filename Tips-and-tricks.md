@@ -1,6 +1,6 @@
 ### git color
 
-Add this to your git config file for colorized output of git commands:
+Add this to your git config file to colorize output of git commands by default:
 
 ```
 color.ui=auto
