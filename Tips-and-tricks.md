@@ -41,6 +41,28 @@ To include all the ignored files (from `.gitignore` rules) in the status output:
 git status --ignored
 ```
 
+### git diff
+
+To highlight white space "errors" in the terminal, use a reverse diff:
+```
+git diff -R
+```
+
+To ignore end-of-line white space changes:
+```
+git diff --ignore-space-at-eol
+```
+
+To get the commit hash of the most recent common ancestor between two commit refs (hanshes, branch names, etc.):
+```
+git merge-base <ref1> <ref2>
+```
+
+This can be combined to view the diff since the current ref branched out:
+```
+git diff $(git merge-base <ref1> <ref2>)
+```
+
 ### git branch
 
 To display detailed information about local and remote branches:
