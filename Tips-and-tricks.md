@@ -1,7 +1,7 @@
 ### git completion
 
 To enable tab-completion of git commands in the shell, consider [`git-completion.bash`](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash). This script enables
-completion of branch names, tags, remote names, common `--long-options`, and more.
+completion of branch names, tags, remote names, common `--long-options`, etc.
 
 ### git color
 
