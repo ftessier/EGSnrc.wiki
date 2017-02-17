@@ -3,14 +3,6 @@
 To enable tab-completion of git commands in the shell, consider [`git-completion.bash`](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash). This script enables
 completion of branch names, tags, remote names, common `--long-options`, etc.
 
-### git color
-
-Add this to your git config file to colorize output of git commands by default:
-
-```
-color.ui=auto
-```
-
 ### git log
 
 To decorate the log with branch names and to abbreviate commit hashes to seven characters, use `--decorate=full` and `--abbrev-commit`, respectively, or add these options to the git configuration file to enable by default:
