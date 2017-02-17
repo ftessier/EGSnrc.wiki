@@ -28,3 +28,10 @@ To show the detailed changes (patches) in each commit:
 ```
 git log --patch
 ```
+
+### git clone
+
+Use `--single-branch --branch <branchname>` to clone a single branch of a repository, for example:
+```
+git clone --single-branch --branch develop git@github.com:nrc-cnrc/EGSnrc.git EGSnrc-dev
+```
