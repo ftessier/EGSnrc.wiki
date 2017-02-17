@@ -75,7 +75,7 @@ To delete a branch regardless of uncommitted changes:
 git branch -D <branchname>
 ```
 
-Note that deleting a branch merely removes the named reference to a particular commit. Hence the commit still exists, and can be recovered by a known hash value or from `git reflog`. In that sense deleting a branch is a rather safe operation. Unreachable commits do get pruned periodically, but there is normally plenty of time to recover unintentional branch deletions.
+Note that deleting a branch merely removes the named reference to a particular commit. Hence the commit (and its ancestors) still exists, and can be recovered by a known hash value or from `git reflog`. In that sense deleting a branch is a rather safe operation. Unreachable commits do get pruned periodically, but there is normally plenty of time to recover unintentional branch deletions.
 
 ### git clean
 
