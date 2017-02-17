@@ -38,7 +38,7 @@ git clone --single-branch --branch develop git@github.com:nrc-cnrc/EGSnrc.git EG
 
 ### git pull
 
-When pulling changes on a branch on which you have new local commits, use the `--rebase`` flag to rebase your local commits on the new tip of the remote branch, for example:
+When pulling changes on a branch on which you have new local commits, use the `--rebase` flag to rebase your local commits on the new tip of the remote branch, for example:
 ```
 git pull --rebase origin develop
 ```
