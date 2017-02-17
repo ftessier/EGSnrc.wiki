@@ -40,15 +40,15 @@ git status --ignored
 
 To clean untracked files and directories:
 ```
-git clean --dry-run --force -d`      # without --dry-run flag to remove the files
+git clean --dry-run --force -d`      # without --dry-run flag to remove files
 ```
 To also remove ignored files, add `-x`:
 ```
-git clean --dry-run --force -d -x`   # without --dry-run flag to remove the files
+git clean --dry-run --force -d -x`   # without --dry-run flag to remove files
 ```
 To *only* remove ignored files, add `-X`:
 ```
-git clean --dry-run --force -d -X`   # without --dry-run flag to remove the files
+git clean --dry-run --force -d -X`   # without --dry-run flag to remove files
 ```
 
 ### git clone
