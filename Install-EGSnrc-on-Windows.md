@@ -47,6 +47,14 @@ This can be set permanently by creating a command prompt session shortcut on the
 
 Note that if you choose to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
 
+| Windows 10 example
+|:------------------------------------------------------------
+| Download mingw-w64-install from [[https://sourceforge.net/projects/mingw/files/]]: <br />[[/images/egs_win_install_1.png | width=800px]]
+| Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
+| Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
+| Once you're done, it's time to set-up environment variables. Type *environment* in your windows search bar and click **Edit the system environment variables**. In the **System Properties** window that opens, click **Environment Variables**. <br />[[/images/egs_win_install_4.png]]
+| Click on the `PATH` variable, and click **Edit...**. Then click **New** and type in the path to the `bin` folder in your mingw installation directory. <br />[[/images/egs_win_install_5.png]]
+
 #### GNU make
 
 EGSnrc relies on a `make` tool, which controls and automates the software building process: most EGSnrc applications are built by issuing the `make` command in the appropriate directory. There are various implementations of `make`, but EGSnrc relies on features of the GNU implementation. The MinGW-w64 software development environment also includes GNU make under the name `mingw32-make`. To check that `mingw32-make` is available, open a command prompt and issue the following command:
@@ -55,9 +63,18 @@ EGSnrc relies on a `make` tool, which controls and automates the software buildi
 mingw32-make --version            # should report "GNU Make" on first line
 ```
 
+| Windows 10 example
+|:------------------------------------------------------------
+| Test that it works! Open a Command Prompt or Windows PowerShell (my preference) and type `mingw32-make.exe --version` to look for standard output. <br />[[/images/egs_win_install_6.png | width=600px]]
+
 #### Tcl/Tk
 
-While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. You can download an installer for Tcl/Tk from http://www.activestate.com/activetcl/downloads.
+While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. You can download an installer for Tcl/Tk from [[http://www.activestate.com/activetcl/downloads]].
+
+| Windows 10 example
+|:------------------------------------------------------------
+| If you want to use the Tcl/Tk GUIs, download [ActiveTcl](http://www.activestate.com/activetcl/downloads). Install the **Windows 64-bit, x64** installer. In this example, we use version 8.6.4.1. <br />[[/images/egs_win_install_7.png | width=600px]]
+| Run the ActiveTcl installer. The installer should automatically update your `PATH` environment variable. <br />[[/images/egs_win_install_8.png | width=600px]]
 
 #### Grace on Windows: QtGrace
 
@@ -89,10 +106,16 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 
 
 1. Download the `EGSnrc-configure-windows.exe` executable from the latest [release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
+[[/images/egs_win_install_9.png | width=600px]]
 2. Launch the installer: `./EGSnrc-configure-windows.exe`
+[[/images/egs_win_install_10.png]]
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
 7. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
-8. Choose your personal EGSnrc user directory; we recommend you call it `egs_home`, inside your `EGSnrc` top-level directory
+8. Choose your personal EGSnrc user directory. We recommend you call it `egs_home`, inside your `EGSnrc` top-level directory. If this directory does not exist, it will be created
+[[/images/egs_win_install_11.png]]
 9. Click `Next`, review the Licence notice, and click `Next`
-10. Select whether you want the program to set your environment variables and create desktop icons at the end of the configuration, and click `Install` to proceed
+10. **Before you click Install**, consider checking `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. Now click 'Install'
+[[/images/egs_win_install_12.png]]
+[[/images/egs_win_install_13.png]]
+11. Congratulations! You have successfully installed EGSnrc. We wish you the best of luck utilizing this powerful and challenging Monte Carlo toolkit. 
