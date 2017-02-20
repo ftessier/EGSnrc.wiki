@@ -48,7 +48,7 @@ This can be set permanently by creating a command prompt session shortcut on the
 Note that if you choose to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
 
 | Windows 10 example
-|:------------------------------------------------------------
+|:--------------------------------------------------
 | Download mingw-w64-install from [[https://sourceforge.net/projects/mingw/files/]]: <br />[[/images/egs_win_install_1.png | width=800px]]
 | Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
 | Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
@@ -64,7 +64,7 @@ mingw32-make --version            # should report "GNU Make" on first line
 ```
 
 | Windows 10 example
-|:------------------------------------------------------------
+|:--------------------------------------------------
 | Test that it works! Open a Command Prompt or Windows PowerShell (my preference) and type `mingw32-make.exe --version` to look for standard output. <br />[[/images/egs_win_install_6.png | width=600px]]
 
 #### Tcl/Tk
@@ -72,7 +72,7 @@ mingw32-make --version            # should report "GNU Make" on first line
 While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you want to use EGSnrc graphical user interfaces: previewRZ, beamnrc_gui, dosxyznrc_gui, and beamdp_gui. You can download an installer for Tcl/Tk from [[http://www.activestate.com/activetcl/downloads]].
 
 | Windows 10 example
-|:------------------------------------------------------------
+|:--------------------------------------------------
 | If you want to use the Tcl/Tk GUIs, download [ActiveTcl](http://www.activestate.com/activetcl/downloads). Install the **Windows 64-bit, x64** installer. In this example, we use version 8.6.4.1. <br />[[/images/egs_win_install_7.png | width=600px]]
 | Run the ActiveTcl installer. The installer should automatically update your `PATH` environment variable. <br />[[/images/egs_win_install_8.png | width=600px]]
 
