@@ -48,7 +48,7 @@ This can be set permanently by creating a command prompt session shortcut on the
 Note that if you choose to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
 
 | Windows 10 example
-|:--------------------------------------
+|:--------------------------------
 | Download mingw-w64-install from [[https://sourceforge.net/projects/mingw/files/]]: <br />[[/images/egs_win_install_1.png | width=600px]]
 | Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
 | Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
