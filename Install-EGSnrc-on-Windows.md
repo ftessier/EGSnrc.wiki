@@ -48,12 +48,12 @@ This can be set permanently by creating a command prompt session shortcut on the
 Note that if you choose to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
 
 | Windows 10 example
-|:---
+|:--------------------------------------------------
 | Download mingw-w64-install from [[https://sourceforge.net/projects/mingw/files/]]: <br />[[/images/egs_win_install_1.png | width=600px]]
 | Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
 | Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
 | Once you're done, it's time to set-up environment variables. Type *environment* in your windows search bar and click **Edit the system environment variables**. In the **System Properties** window that opens, click **Environment Variables**. <br />[[/images/egs_win_install_4.png]]
-| Click on the `PATH` variable, and click **Edit...**. Then click **New** and type in the path to the `bin` folder in your mingw installation directory. <br />[[/images/egs_win_install_5.png]]
+| Click on the `PATH` variable, and click **Edit...**. Then click **New** and type in the path to the `bin` folder in your mingw installation directory. <br />[[/images/egs_win_install_5.png | width=600px]]
 
 #### GNU make
 
@@ -108,14 +108,14 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 1. Download the `EGSnrc-configure-windows.exe` executable from the latest [release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
 [[/images/egs_win_install_9.png | width=600px]]
 2. Launch the installer: `./EGSnrc-configure-windows.exe`
-[[/images/egs_win_install_10.png]]
+[[/images/egs_win_install_10.png | width=600px]]
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
 7. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
 8. Choose your personal EGSnrc user directory. We recommend you call it `egs_home`, inside your `EGSnrc` top-level directory. If this directory does not exist, it will be created
-[[/images/egs_win_install_11.png]]
+[[/images/egs_win_install_11.png | width=600px]]
 9. Click `Next`, review the Licence notice, and click `Next`
 10. **Before you click Install**, consider checking `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. Now click 'Install'
-[[/images/egs_win_install_12.png]]
-[[/images/egs_win_install_13.png]]
+[[/images/egs_win_install_12.png | width=600px]]
+[[/images/egs_win_install_13.png | width=600px]]
 11. Congratulations! You have successfully installed EGSnrc. We wish you the best of luck utilizing this powerful and challenging Monte Carlo toolkit. 
