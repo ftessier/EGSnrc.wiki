@@ -118,4 +118,4 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 10. **Before you click Install**, consider checking `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. Now click 'Install'
 [[/images/egs_win_install_12.png | width=600px]]
 [[/images/egs_win_install_13.png | width=600px]]
-11. Congratulations! You have successfully installed EGSnrc. We wish you the best of luck utilizing this powerful and challenging Monte Carlo toolkit. 
+11. Congratulations! You have successfully installed EGSnrc.
