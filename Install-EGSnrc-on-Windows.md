@@ -49,7 +49,7 @@ Note that if you choose to set the environment variables with the configuration 
 
 | Windows 10 example
 |:--------------------------------------------------
-| Download mingw-w64-install from [[https://sourceforge.net/projects/mingw/files/]]: <br />[[/images/egs_win_install_1.png | width=600px]]
+| Download [mingw-w64-install.exe](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/): <br />[[/images/egs_win_install_1.png | width=600px]]
 | Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
 | Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
 | Once you're done, it's time to set-up environment variables. Type *environment* in your windows search bar and click **Edit the system environment variables**. In the **System Properties** window that opens, click **Environment Variables**. <br />[[/images/egs_win_install_4.png]]
