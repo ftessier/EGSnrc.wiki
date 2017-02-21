@@ -89,6 +89,6 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 4. Launch the configuration script: `./HEN_HOUSE/scripts/configure`
 5. Answer prompts and follow instructions rigorously
 6. In your `~/.profile` file, insert commands to define `$EGS_HOME`, `$EGS_CONFIG` and source EGSnrc additions, *as prescribed at the end of the user configuration script*
-7. Download `EGSnrc-guis-osx.zip`, which provides pre-compiled EGSnrc graphical user interfaces, from the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
+7. Download `EGSnrc-guis-macos.zip`, which provides pre-compiled EGSnrc graphical user interfaces, from the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
 
 
