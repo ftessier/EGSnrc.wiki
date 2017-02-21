@@ -91,6 +91,11 @@ Use `--single-branch --branch <branchname>` to clone a single branch of a reposi
 git clone --single-branch --branch develop git@github.com:nrc-cnrc/EGSnrc.git EGSnrc-dev
 ```
 
+Further restrict the amount of historical commits to include in the clone with the `--depth` flag, for example:
+```
+git clone --depth=20 --branch develop git@github.com:nrc-cnrc/EGSnrc.git EGSnrc-dev
+```
+
 ### git pull
 
 When pulling changes on a branch on which you have new local commits, use the `--rebase` flag to rebase your local commits on the updated tip of the remote branch, for example:
