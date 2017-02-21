@@ -52,7 +52,7 @@ Note that if you choose to set the environment variables with the configuration 
 | Download [mingw-w64-install.exe](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/): <br />[[/images/egs_win_install_1.png | width=600px]]
 | Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
 | Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
-| Once you're done, it's time to set-up environment variables. Type *environment* in your windows search bar and click **Edit the system environment variables**. In the **System Properties** window that opens, click **Environment Variables**. <br />[[/images/egs_win_install_4.png]]
+| Once you're done, it's time to set-up environment variables. The following method will only work if you have administrator privileges (if you don't, see above). Type *environment* in your windows search bar and click **Edit the system environment variables**. In the **System Properties** window that opens, click **Environment Variables**. <br />[[/images/egs_win_install_4.png]]
 | Click on the `PATH` variable, and click **Edit...**. Then click **New** and type in the path to the `bin` folder in your mingw installation directory. <br />[[/images/egs_win_install_5.png | width=600px]]
 
 #### GNU make
@@ -65,7 +65,7 @@ mingw32-make --version            # should report "GNU Make" on first line
 
 | Windows 10 example
 |:--------------------------------------------------
-| Test that it works! Open a Command Prompt or Windows PowerShell (my preference) and type `mingw32-make.exe --version` to look for standard output. <br />[[/images/egs_win_install_6.png | width=600px]]
+| Test that it works! Open a Command Prompt or Windows PowerShell and type `mingw32-make.exe --version` to look for standard output. <br />[[/images/egs_win_install_6.png | width=600px]]
 
 #### Tcl/Tk
 
