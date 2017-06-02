@@ -41,7 +41,7 @@ Preparing to merge a feature branch into develop should involved the following s
 
 At this point the branch is ready for merging into develop. On github, there are three options in the merge button menu:
 
-1. `Merge pull request` keeps the side branch and creates a merge commit in the develop branch. Use this when it seems important to keep the history of the feature branch for future reference. Reserve this for larger changes with many logically independent commits. Don't use this for single-commit branches or simple cases, to avoid a large number of irrelevant merge bubbles on the develop branch and keep its history fairly linear. Always consider the next two options before creating a merge commit.
+1. `Merge pull request` keeps the side branch and creates a merge commit in the develop branch. Use this when it seems important to keep the history of the feature branch for future reference. Reserve this for larger changes with many logically independent commits. Don't use this for single-commit branches to avoid irrelevant merge bubbles. **Always consider the next two options before creating a merge commit.**
 
 2. `Squash and merge` combines all the changes on the feature branch into a single commit, and then adds this commit to the tip of the develop branch. This is useful when the feature branch contains a lot of small commits all related to one simple change, conceptually. For example, if one changes a variable name in many files, with one commit per file, then it would make sense to gather all these commits into one. **With this option, one ought to pay attention to edit and format the combined commit message accordingly.**
 
