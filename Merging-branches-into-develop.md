@@ -24,20 +24,21 @@ Preparing to merge a feature branch into develop involves the following steps:
        awk '/Contributors/,/^("|#)\s*("|)$/' $f; 
    done
    ````
+7. Check the C++ [coding style](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style), and run changed files through `astyle` if needed.
 7. Check that no end-of-line white space was inserted; git highlights them in the diff output:
    ```bash
    git diff origin/develop
    ```
-8. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
-9. Reorder, reword, squash, delete, add or edit commits as needed:
+9. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
+10. Reorder, reword, squash, delete, add or edit commits as needed:
    ```bash
    git rebase -i origin/develop
    ```
-10. Force-push feature branch and explain changes in the pull request conversation.
+11. Force-push feature branch and explain changes in the pull request conversation.
     ```bash
     git push --force-with-lease
     ```
-11. Wait for continuous integration (Travis-CI) check.
+12. Wait for continuous integration (Travis-CI) check.
 
 At this point the branch is ready for merging into develop. On github, there are three options in the merge button menu:
 
