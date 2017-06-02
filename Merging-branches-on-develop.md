@@ -34,9 +34,9 @@ Preparing to merge a feature branch into develop should involved the following s
    git rebase -i origin/develop
    ```
 10. Force-push feature branch and explain changes in the pull request conversation.
-   ```bash
-   git push --force-with-lease
-   ```
+    ```bash
+    git push --force-with-lease
+    ```
 11. Wait for continuous integration (Travis-CI) check.
 
 At this point the branch is ready for merging into develop. On github, there are three options in the merge button menu:
