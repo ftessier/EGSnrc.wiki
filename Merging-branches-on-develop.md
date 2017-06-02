@@ -1,6 +1,6 @@
-EGSnrc development occurs on feature branches, which upon review are merged into the develop branch. The develop branch is not officially released, but since many users rely on it to work with the latest features, commits to develop should be considered permanent (or else corrected immediately).
+EGSnrc development occurs on feature branches, which upon review are merged into the develop branch. The develop branch is not officially released, but many users rely on it to work with the latest features, hence commits to develop should be considered permanent (or else corrected immediately).
 
-Preparing to merge a feature branch into develop should involved the following steps:
+Preparing to merge a feature branch into develop involves the following steps:
 
 1. Open a pull request to merge a feature branch into the develop branch.
 2. Request reviews and wait for approvals.
