@@ -28,7 +28,7 @@ Preparing to merge a feature branch into develop involves the following steps:
    ```bash
    git diff origin/develop
    ```
-8. Check commit message style and spelling.
+8. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
 9. Reorder, reword, squash, delete, add or edit commits as needed:
    ```bash
    git rebase -i origin/develop
