@@ -9,9 +9,9 @@ Preparing to merge a feature branch into develop should involved the following s
     git push --force-with-lease
     ```
 4. Checkout the feature branch locally.
-```bash
-git checkout feature-branch
-```
+   ```bash
+   git checkout feature-branch
+   ```
 5. Rebase on the tip of develop; do not use the "Update branch" button on github, because this add a useless merge commit:
 ```
 git rebase origin/develop
