@@ -14,6 +14,7 @@
 ### **Developers**
 * [[Coding style]]
 * [[Git commit messages]]
+* [[Merging branches into develop]]
 * [[Updating the EGSnrc web page]]
 * [[Building static GUIs on Linux]]
 * [[Building GUIs on Linux]]
