@@ -45,7 +45,7 @@ This default style is not always ideal, e.g., it adds braces and line returns to
 
 #### End-of-line whitespace
 
-You should set your editor to remove end-of-line (EOL) whitespace upon saving, to prevent polluting the file history with irrelevant changes. All EOL whitespace was removed from the EGSnrc repository in pull request #237 on 21 February 2017. To list which files contain EOL whitespace in a directory, use:
+You should set your editor to remove end-of-line (EOL) whitespace upon saving, to prevent polluting the file history with irrelevant changes. All EOL whitespace was removed from the EGSnrc repository in pull request [#237](https://github.com/nrc-cnrc/EGSnrc/pull/237). To list which files contain EOL whitespace in a directory, use:
 ```
 grep -ERl -I "\s+$"
 ```
