@@ -31,9 +31,9 @@ Preparing to merge a feature branch into develop involves the following steps:
 8. Check the C++ [coding style](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style), and run `astyle` if needed.
 9. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
 10. Reorder, reword, squash, delete, add or edit commits as needed:
-   ```bash
-   git rebase -i origin/develop
-   ```
+    ```bash
+    git rebase -i origin/develop
+    ```
 11. Force-push feature branch and explain changes in the pull request conversation.
     ```bash
     git push --force-with-lease
