@@ -9,7 +9,7 @@ The most important style aspects to adhere to when editing EGSnrc C++ files are:
 3. Indent with 4 spaces; avoid tab characters (except when required, such as in Makefiles)
 4. Retain the file heading, unmodified, except to add contributor names.
 5. Leave the first line blank if possible (e.g., bash scripts require a leading `#!/bin/bash` line)
-6. Limit line width to 80 characters, as much as possible, discounting end of line comments
+6. Limit line width to 80 characters, as much as possible (except end of line comments)
 7. Comment the code in the source file, but explain *changes* in the commit message
 8. Prune obsolete code blocks instead of commenting them out: they persist in the git history
 
@@ -42,3 +42,17 @@ astyle --recursive --options=$HEN_HOUSE/scripts/egs_style_standard "*.h" "*.cpp"
 Note that by default astyle also removes trailing end-of-line whitespace. The 80-character text width is *not* enforced by `egs_style_standard`.
 
 This default style is not always ideal, e.g., it adds braces and line returns to all conditionals, which can make consecutive `if` one-liners more difficult to understand. In such cases you may elect to [disable formatting](http://astyle.sourceforge.net/astyle.html#_Disable_Formatting) for code sections that become *less* readable after processing through `astyle`.
+
+#### End-of-line whitespace
+
+You should set your editor to remove end-of-line (EOL) whitespace upon saving, to prevent polluting the file history with irrelevant changes. All EOL whitespace was removed from the EGSnrc repository in pull request #237 on 21 February 2017. To list which files contain EOL whitespace in a directory, use:
+```
+grep -ERl -I "\s+$"
+```
+To remove EOL whitespace in all files in a directory, use:
+```
+for f in $(grep -ERl -I "\s+$"); do 
+    echo $f;
+    sed -i -e's/[[:space:]]*$//' $f; 
+done
+```
