@@ -12,7 +12,7 @@ Preparing to merge a feature branch into develop should involved the following s
    ```bash
    git checkout feature-branch
    ```
-5. Rebase on the tip of develop; do not use the "Update branch" button on github, because this add a useless merge commit:
+5. Rebase on the tip of develop; do not use the "Update branch" button, because this adds a useless merge commit:
    ```
    git rebase origin/develop
    ```
@@ -24,19 +24,19 @@ Preparing to merge a feature branch into develop should involved the following s
        awk '/Contributors/,/^("|#)\s*("|)$/' $f; 
    done
    ````
-7. Check that no end-of-line white space was inserted; git highlight spurious white space in the diff output:
+7. Check that no end-of-line white space was inserted; git highlights them in the diff output:
    ```bash
    git diff origin/develop
    ```
 8. Check commit message style and spelling.
 9. Reorder, reword, squash, delete, add or edit commits as needed:
-```bash
-git rebase -i origin/develop
-```
+   ```bash
+   git rebase -i origin/develop
+   ```
 10. Force-push feature branch and explain changes in the pull request conversation.
-```bash
-git push --force-with-lease
-```
+   ```bash
+   git push --force-with-lease
+   ```
 11. Wait for continuous integration (Travis-CI) check.
 
 At this point the branch is ready for merging into develop. On github, there are three options in the merge button menu:
