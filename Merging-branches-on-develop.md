@@ -4,7 +4,7 @@ Preparing to merge a feature branch into develop should involved the following s
 
 1. Open a pull request to merge a feature branch into the develop branch.
 2. Request reviews and wait for approvals.
-3. If needed, force-push changes to the feature branch (updating the pull request).
+3. Force-push any required changes to the feature branch (updating the pull request).
    ```bash
    git push --force-with-lease
    ```
