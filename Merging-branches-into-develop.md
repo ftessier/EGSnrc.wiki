@@ -24,11 +24,10 @@ Preparing to merge a feature branch into develop involves the following steps:
        awk '/Contributors/,/^("|#)\s*("|)$/' $f; 
    done
    ````
-7. Check that no end-of-line white space was inserted; git highlights them in the diff output:
+7. Check that no end-of-line white space was inserted; [grep them](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style#end-of-line-whitespace), or else git highlights them in the diff output:
    ```bash
    git diff origin/develop
    ```
-   or else [grep them](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style#end-of-line-whitespace).
 8. Check the C++ [coding style](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style), and run `astyle` if needed.
 9. Check [commit message style](https://github.com/nrc-cnrc/EGSnrc/wiki/Git-commit-messages) and spelling. 
 10. Reorder, reword, squash, delete, add or edit commits as needed:
