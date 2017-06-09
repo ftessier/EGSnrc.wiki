@@ -1,12 +1,12 @@
 ### Releases
 
-- [Since latest release](#since-latest-release)
+- [Since last release](#since-last-release)
 - [EGSnrc 2017](#egsnrc-2017)
 - [EGSnrc 2016](#egsnrc-2016)
 
-### Since latest release
+### Since last release
 
-Listed below are the most notable changes introduced in the development branch since the last official release. For detailed information on theses changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+Listed below are the most notable changes introduced in the development branch since the 2017 release. For detailed information on theses changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
 For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
 
