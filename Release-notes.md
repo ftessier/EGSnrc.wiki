@@ -15,7 +15,7 @@ For more information on a particular commit, see the corresponding issue or pull
 | Fix electron rest mass bug                  <br/> [1c1cdb2](https://github.com/nrc-cnrc/EGSnrc/commit/1c1cdb2)
 | Implement magnetic field scaling and a source for Fano testing under magnetic fields<br/> [3b6b16c](https://github.com/nrc-cnrc/EGSnrc/commit/3b6b16c)
 | Fix charged particle fluence calculation in cavity           <br/> [2d35318](https://github.com/nrc-cnrc/EGSnrc/commit/2d35318)
-| Fix low-energy binning artifact in FLURZnrc <br/> [bdcd55f](https://github.com/nrc-cnrc/EGSnrc/commit/bdcd55f)
+| Fix energy deposition artifact in the lowest energy bin in FLURZnrc <br/> [bdcd55f](https://github.com/nrc-cnrc/EGSnrc/commit/bdcd55f)
 | Fix EADL atomic relaxations inconsistencies, and improve sub-threshold energy deposition   <br/> [71c6585](https://github.com/nrc-cnrc/EGSnrc/commit/71c6585), [94ce4b5](https://github.com/nrc-cnrc/EGSnrc/commit/94ce4b5), [c2d8672](https://github.com/nrc-cnrc/EGSnrc/commit/c2d8672), [ba288e0](https://github.com/nrc-cnrc/EGSnrc/commit/ba288e0), [6d487e7](https://github.com/nrc-cnrc/EGSnrc/commit/6d487e7), [af4a48a](https://github.com/nrc-cnrc/EGSnrc/commit/af4a48a)
 | Fix photoelectric cross sections for elements 88 and 90 <br/> [d6dd633](https://github.com/nrc-cnrc/EGSnrc/commit/d6dd633)
 | Fix uncertainty correlations in the `g` application with multiple energies<br/> [babf4de](https://github.com/nrc-cnrc/EGSnrc/commit/babf4de)
