@@ -18,6 +18,7 @@ Listed below are the most notable changes introduced in the development branch s
 | Fix photoelectric cross sections for elements 88 and 90 <br/> [d6dd633](https://github.com/nrc-cnrc/EGSnrc/commit/d6dd633)
 | Fix uncertainty correlations in the `g` application with multiple energies<br/> [babf4de](https://github.com/nrc-cnrc/EGSnrc/commit/babf4de)
 | Resolve infinite values when running EDKnrc with a spectrum source <br/> [e763851](https://github.com/nrc-cnrc/EGSnrc/commit/e763851)
+| Implement a new egs++ source to model radionuclides directly from ENSDF data files <br/> [9c3cacf](https://github.com/nrc-cnrc/EGSnrc/commit/9c3cacf)
 
 ### EGSnrc 2017
 
