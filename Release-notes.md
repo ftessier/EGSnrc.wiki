@@ -16,7 +16,7 @@ For more information on a particular commit, see the corresponding issue or pull
 | Add Magnetic field scaling and Fano source  <br/> [3b6b16c](https://github.com/nrc-cnrc/EGSnrc/commit/3b6b16c)
 | Fix fluence calculation in cavity           <br/> [2d35318](https://github.com/nrc-cnrc/EGSnrc/commit/2d35318)
 | Fix low-energy binning artifact in FLURZnrc <br/> [bdcd55f](https://github.com/nrc-cnrc/EGSnrc/commit/bdcd55f)
-| Fix EADL atomic relaxations inconsistencies, and improve sub-threshold energy deposition   <br/> [71c6585](https://github.com/nrc-cnrc/EGSnrc/commit/71c6585), [94ce4b5](https://github.com/nrc-cnrc/EGSnrc/commit/94ce4b5), [04810f1](https://github.com/nrc-cnrc/EGSnrc/commit/04810f1), [ba288e0](https://github.com/nrc-cnrc/EGSnrc/commit/ba288e0), [6d487e7](https://github.com/nrc-cnrc/EGSnrc/commit/6d487e7), [af4a48a](https://github.com/nrc-cnrc/EGSnrc/commit/af4a48a)
+| Fix EADL atomic relaxations inconsistencies, and improve sub-threshold energy deposition   <br/> [71c6585](https://github.com/nrc-cnrc/EGSnrc/commit/71c6585), [94ce4b5](https://github.com/nrc-cnrc/EGSnrc/commit/94ce4b5), [c2d8672](https://github.com/nrc-cnrc/EGSnrc/commit/c2d8672), [ba288e0](https://github.com/nrc-cnrc/EGSnrc/commit/ba288e0), [6d487e7](https://github.com/nrc-cnrc/EGSnrc/commit/6d487e7), [af4a48a](https://github.com/nrc-cnrc/EGSnrc/commit/af4a48a)
 | Fix photoelectric cross sections for elements 88 and 90 <br/> [d6dd633](https://github.com/nrc-cnrc/EGSnrc/commit/d6dd633)
 | Fix uncertainty correlations in the `g` application with multiple energies<br/> [babf4de](https://github.com/nrc-cnrc/EGSnrc/commit/babf4de)
 | Resolve infinite values when running EDKnrc with a spectrum source <br/> [e763851](https://github.com/nrc-cnrc/EGSnrc/commit/e763851)
