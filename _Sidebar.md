@@ -15,9 +15,10 @@
 * [[Git commit messages]]
 * [[Merging branches into develop]]
 * [[Updating the EGSnrc web page]]
-* [[Building static GUIs on Linux]]
 * [[Building GUIs on Linux]]
 * [[Building GUIs on macOS]]
+* [[Building static GUIs on Linux]]
+* [[Building static GUIs on macOS]]
 
 ### **Git**
 * [[Branches]]
