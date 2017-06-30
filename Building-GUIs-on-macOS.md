@@ -1,4 +1,4 @@
-To compile the EGSnrc Qt graphical user interfaces on macOS:
+To compile the EGSnrc Qt graphical user interfaces on macOS, open the Terminal application and follow these steps:
 
 1. Install homebrew with the following command: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 2. Use homebrew to install qt4: `brew install cartr/qt4/qt`
