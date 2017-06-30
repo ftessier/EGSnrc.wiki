@@ -10,13 +10,14 @@
 * [[Install on Linux|Install EGSnrc on Linux]]
 * [[Install on macOS|Install EGSnrc on macOS]]
 * [[Install on Windows|Install EGSnrc on Windows]]
-* [[Building GUIs on Linux]]
 
 ### **Developers**
 * [[Coding style]]
 * [[Git commit messages]]
 * [[Merging branches into develop]]
 * [[Updating the EGSnrc web page]]
+* [[Building GUIs on Linux]]
+* [[Building GUIs on macOS]]
 * [[Building static GUIs on Linux]]
 * [[Building static GUIs on macOS]]
 
