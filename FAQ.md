@@ -35,7 +35,7 @@ In publications you should cite the software via the [EGSnrc user manual](http:/
 ```
 I Kawrakow, E Mainegra-Hing, DWO Rogers, F Tessier, BRB Walters. 
 The EGSnrc Code System: Monte Carlo simulation of electron and photon transport. 
-Technical Report PIRS-701, National Research Council Canada (2015).
+Technical Report PIRS-701, National Research Council Canada (2017).
 ```
 The BibTeX entry for this citation is:
 ```bibtex
@@ -45,6 +45,6 @@ The BibTeX entry for this citation is:
     number={PIRS-701},
     institution={National Research Council Canada},
     url={http://nrc-cnrc.github.io/EGSnrc/doc/pirs701-egsnrc.pdf},
-    year={2015}
+    year={2017}
 }
 ```
