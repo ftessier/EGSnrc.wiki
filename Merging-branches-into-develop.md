@@ -21,8 +21,8 @@ Preparing to merge a feature branch into develop involves the following steps:
    for f in $(git diff origin/develop --name-only); do 
        echo; 
        echo $f; 
-       awk '/Author/,/^("|#)\s*("|)$/' $f; 
-       awk '/Contributors/,/^("|#)\s*("|)$/' $f; 
+       awk '/^...Author/,/^("|#)\s*("|)$/' $f; 
+       awk '/^...Contributors/,/^("|#)\s*("|)$/' $f; 
    done
    ````
 7. Check that no end-of-line white space was inserted; [grep them](https://github.com/nrc-cnrc/EGSnrc/wiki/Coding-style#end-of-line-whitespace), or else git highlights them in the diff output:
