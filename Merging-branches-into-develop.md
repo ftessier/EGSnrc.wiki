@@ -21,6 +21,7 @@ Preparing to merge a feature branch into develop involves the following steps:
    for f in $(git diff origin/develop --name-only); do 
        echo; 
        echo $f; 
+       awk '/Author/,/^("|#)\s*("|)$/' $f; 
        awk '/Contributors/,/^("|#)\s*("|)$/' $f; 
    done
    ````
