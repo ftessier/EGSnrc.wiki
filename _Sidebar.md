@@ -14,6 +14,7 @@
 * [[Coding style]]
 * [[Git commit messages]]
 * [[Merging branches into develop]]
+* [[Run automated EGSnrc configuration]]
 * [[Updating the EGSnrc web page]]
 * [[Building GUIs on Linux]]
 * [[Building GUIs on macOS]]
