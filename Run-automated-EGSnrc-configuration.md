@@ -1,4 +1,4 @@
-Every commit on a pull request is automatically checked for compilation errors via the Travis-CI service. Travis simply runs the EGSnrc command-line configuration script within an expect script which provides automated answer to configuration questions. The same automatic configuration can be performed on a local computer from a fresh clone, by issuing the following commands in any directory (outside any existing EGSnrc installation directory):
+Every commit on a pull request is automatically checked for compilation errors via the Travis-CI service. Travis simply runs the EGSnrc command-line configuration script within an expect script which provides automated answer to configuration questions. The same automatic configuration can be performed on a local computer from a fresh clone, by issuing the following commands in any directory:
 ```
 export HEN_HOUSE="" EGS_HOME="" EGS_CONFIG=""
 git clone --single-branch --branch develop --depth 1 https://github.com/nrc-cnrc/EGSnrc.git EGSnrc-test
