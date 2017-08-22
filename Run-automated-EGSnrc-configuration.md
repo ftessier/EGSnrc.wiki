@@ -6,4 +6,4 @@ cd EGSnrc-test
 HEN_HOUSE/scripts/configure.expect test.conf | tee configure.log
 ```
 
-The expect script `HEN_HOUSE/scripts/configure.expect test.conf` can be modified to test various configuration options.
+The expect script `HEN_HOUSE/scripts/configure.expect` can be modified to test various configuration options.
