@@ -21,6 +21,7 @@
 * [[Building GUIs on macOS]]
 * [[Building static GUIs on Linux]]
 * [[Building static GUIs on macOS]]
+* [[Compiling documentation manuals]]
 
 ### **Git**
 * [[Tips and tricks]]
