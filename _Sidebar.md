@@ -15,7 +15,7 @@
 * [[Git commit messages]]
 * [[Merging branches into develop]]
 * [[Automated configuration|Run automated EGSnrc configuration]]
-* [[Updating the EGSnrc web page]]
+* [[Updating EGSnrc web page | Updating the EGSnrc web page]]
 * [[Building GUIs on Linux]]
 * [[Building GUIs on macOS]]
 * [[Building static GUIs on Linux]]
