@@ -28,11 +28,52 @@ EGSnrc contains a wide range of applications that utilize the radiation transpor
 _These applications are based on cylindrically symmetric geometries and are written in MORTRAN3_
 
 ## DOSRZnrc
-* Dose calculations
+* Dose and kerma calculations
 ## CAVRZnrc
-* Calculates ionization chamber correction factors
+* Calculates ionization chamber correction factors and relevant quantities
 ## FLURZnrc
-* Fluence calculations
+* Particle fluence calculations
 ## SPRRZnrc
-* Calculates stopping power ratios
+* Calculates Spencer-Attix spectrum averaged stopping-power ratios for arbitrary media
+
+# The SPH applications (spherical symmetry)
+_These applications are based on spherically symmetric geometries and are written in MORTRAN3_
+
+## CAVSPHnrc
+* Identical to CAVRZnrc but for spherical geometries
+## EDKnrc
+* Calculates energy deposition kernels for photons or electrons forced to interact
+at the centre of a spherical phantom
+* Also calculates dose distributions in the entire phantom or the dose to specific regions defined as the cavity of a spherical ion chamber
+
+# g
+* Calculates the energy fraction lost to radiation when electrons slow down (if the incident beam is photons), or the radiative yield (if the incident beam is electrons)
+* Calculates quantities such as mu_tr, mu_en and g-bar (the average fraction of energy lost to radiation needed for the calculation of mu_en)
+* Written in MORTRAN3
+
+# egs_chamber
+* Calculates dose and energy deposited in regions/media
+* Optimized for ionization chamber calculations
+* Many relevant variance reduction techniques
+* Written in c++ (egs++ application)
+
+# egs_cbct
+* Main goal is the fast estimation of the scatter contribution to an ideal detector in a cone-beam CT (CBCT) setup by means of sophisticated variance reduction techniques and a smoothing algorithm
+* Can also be used for estimating the total signal to the detector and its individual components: transmitted and scattered * Initially designed for the purpose of simulating a CBCT setup, but can be equally used for modelling conventional CT scanner setups
+* Written in c++ (egs++ application)
+
+# egs_fac
+* Designed for the purpose of calculating free air chamber (FAC) correction factors
+* Written in c++ (egs++ application)
+
+# cavity
+* Calculates dose in ionization chamber and correction factors
+* The predecessor of egs_chamber and egs_fac
+* Written in c++ (egs++ application)
+
+# Tutorials (the tutor codes)
+* Many tutorial applications are distributed, written both in MORTRAN3 and c++
+* The codes are heavily documented and intended to teach the user how to write EGSnrc applications
+
+
 
