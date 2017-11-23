@@ -53,7 +53,7 @@ Note that if you choose to set the environment variables with the configuration 
 | Run the mingw installer: <br />[[/images/egs_win_install_2.png]]
 | Make sure to select `x86_64` for a 64-bit install. It's OK to install in the default directory. <br />[[/images/egs_win_install_3.png]]
 | Once you're done, it's time to set-up environment variables. The following method will only work if you have administrator privileges (if you don't, see above). Type *environment* in your windows search bar and click **Edit the system environment variables**. In the **System Properties** window that opens, click **Environment Variables**. <br />[[/images/egs_win_install_4.png]]
-| Click on the `PATH` variable, and click **Edit...**. Then click **New** and type in the path to the `bin` folder in your mingw installation directory. <br />[[/images/egs_win_install_5.png|width=600px]]
+| Click on the `PATH` variable, and click **Edit...**. Then click **New** and type in the path to the `bin` folder in your mingw installation directory. <br />[[/images/egs_win_install_5.png]]
 
 #### GNU make
 
