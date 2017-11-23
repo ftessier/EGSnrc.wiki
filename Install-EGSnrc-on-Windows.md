@@ -73,8 +73,8 @@ While Tcl/Tk is not essential to run EGSnrc simulations, it is necessary if you 
 
 | Windows 10 example
 |:--------------------------------------------------
-| If you want to use the Tcl/Tk GUIs, download [ActiveTcl](http://www.activestate.com/activetcl/downloads). Install the **Windows 64-bit, x64** installer. In this example, we use version 8.6.4.1. <br />[[/images/egs_win_install_7.png | width=600px]]
-| Run the ActiveTcl installer. The installer should automatically update your `PATH` environment variable. <br />[[/images/egs_win_install_8.png | width=600px]]
+| If you want to use the Tcl/Tk GUIs, download [ActiveTcl](http://www.activestate.com/activetcl/downloads). Install the **Windows 64-bit, x64** installer. In this example, we use version 8.6.4.1. <br />[[/images/egs_win_install_7.png]]
+| Run the ActiveTcl installer. The installer should automatically update your `PATH` environment variable. <br />[[/images/egs_win_install_8.png]]
 
 #### Grace on Windows: QtGrace
 
@@ -106,16 +106,16 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 
 
 1. Download the `EGSnrc-configure-windows.exe` executable from the latest [release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
-[[/images/egs_win_install_9.png | width=600px]]
+[[/images/egs_win_install_9.png]]
 2. Launch the installer: `./EGSnrc-configure-windows.exe`
-[[/images/egs_win_install_10.png | width=600px]]
+[[/images/egs_win_install_10.png]]
 5. Read the first page and click `Next`
 6. Choose a name for your configuration
 7. Pick a `HEN_HOUSE` directory, normally inside the `EGSnrc` top-level directory
 8. Choose your personal EGSnrc user directory. We recommend you call it `egs_home`, inside your `EGSnrc` top-level directory. If this directory does not exist, it will be created
-[[/images/egs_win_install_11.png | width=600px]]
+[[/images/egs_win_install_11.png]]
 9. Click `Next`, review the Licence notice, and click `Next`
 10. **Before you click Install**, consider checking `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. Now click 'Install'
-[[/images/egs_win_install_12.png | width=600px]]
-[[/images/egs_win_install_13.png | width=600px]]
+[[/images/egs_win_install_12.png]]
+[[/images/egs_win_install_13.png]]
 11. Congratulations! You have successfully installed EGSnrc.
