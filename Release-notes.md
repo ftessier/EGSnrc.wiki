@@ -28,7 +28,7 @@ For more information on a particular commit, see the corresponding issue or pull
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
-| Fix clockwise rotation around y-axis (egs++ transformations) <br/> [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670)
+| Fix clockwise rotation around y-axis (egs++ transformations) <br/> [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670) <br/>*Requires a change to egs++ input files*
 | Add particle track clipping in `egs_view` <br/> [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
 | Improve`egs_view` efficiency <br/> [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
 | Improve`egs_view` interface <br/> [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
