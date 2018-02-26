@@ -19,6 +19,11 @@ Listed below are the most notable changes introduced in the development branch s
 | Fix uncertainty correlations in the `g` application with multiple energies<br/> [babf4de](https://github.com/nrc-cnrc/EGSnrc/commit/babf4de)
 | Resolve infinite values when running EDKnrc with a spectrum source <br/> [e763851](https://github.com/nrc-cnrc/EGSnrc/commit/e763851)
 | Implement a new egs++ source to model radionuclides directly from ENSDF data files <br/> [9c3cacf](https://github.com/nrc-cnrc/EGSnrc/commit/9c3cacf)
+| Fix arrays and latch in egs++ iaea_phsp_source <br /> [bab2e86](https://github.com/nrc-cnrc/EGSnrc/commit/bab2e86)
+| Add "renormalized" photoelectric cross sections and ICRU90 recommended values for key data <br /> [fca7801](https://github.com/nrc-cnrc/EGSnrc/commit/fca7801) <br /> *Changes default transport parameters*
+| Fix rest mass and energy in DOSXYZnrc source 20 [ca35d90](https://github.com/nrc-cnrc/EGSnrc/commit/ca35d90)
+| Fix angular sampling in egs++ isotropic sources [ef7b54c](https://github.com/nrc-cnrc/EGSnrc/commit/ef7b54c)
+| Fix density for RW-1 material [494daf9](https://github.com/nrc-cnrc/EGSnrc/commit/494daf9)
 
 ### EGSnrc 2017
 
