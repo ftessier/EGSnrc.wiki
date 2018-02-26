@@ -20,7 +20,7 @@ Listed below are the most notable changes introduced in the development branch s
 | Resolve infinite values when running EDKnrc with a spectrum source <br/> [e763851](https://github.com/nrc-cnrc/EGSnrc/commit/e763851)
 | Implement a new egs++ source to model radionuclides directly from ENSDF data files <br/> [9c3cacf](https://github.com/nrc-cnrc/EGSnrc/commit/9c3cacf)
 | Fix arrays and latch in egs++ iaea_phsp_source <br /> [bab2e86](https://github.com/nrc-cnrc/EGSnrc/commit/bab2e86)
-| Add "renormalized" photoelectric cross sections and ICRU90 recommended values for key data <br /> [fca7801](https://github.com/nrc-cnrc/EGSnrc/commit/fca7801) <br /> *Changes default transport parameters*
+| Add "renormalized" photoelectric cross sections and ICRU90 recommended values for key data <br /> [fca7801](https://github.com/nrc-cnrc/EGSnrc/commit/fca7801) <br /> ***Changes default transport parameters***
 | Fix rest mass and energy in DOSXYZnrc source 20 <br /> [ca35d90](https://github.com/nrc-cnrc/EGSnrc/commit/ca35d90)
 | Fix angular sampling in egs++ isotropic sources <br /> [ef7b54c](https://github.com/nrc-cnrc/EGSnrc/commit/ef7b54c)
 | Fix density for RW-1 material <br /> [494daf9](https://github.com/nrc-cnrc/EGSnrc/commit/494daf9)
@@ -34,7 +34,7 @@ For more information on a particular commit, see the corresponding issue or pull
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
-| Fix clockwise rotation around y-axis (egs++ transformations) <br/> [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670) <br/>*Requires a change to egs++ input files*
+| Fix clockwise rotation around y-axis (egs++ transformations) <br/> [0cf6670](https://github.com/nrc-cnrc/EGSnrc/commit/0cf6670) <br/>***Requires a change to egs++ input files***
 | Add particle track clipping in `egs_view` <br/> [ac9661a](https://github.com/nrc-cnrc/EGSnrc/commit/ac9661a)
 | Improve`egs_view` efficiency <br/> [7df6720](https://github.com/nrc-cnrc/EGSnrc/commit/7df6720), [3b5d808](https://github.com/nrc-cnrc/EGSnrc/commit/3b5d808), [1f98861](https://github.com/nrc-cnrc/EGSnrc/commit/1f98861)
 | Improve`egs_view` interface <br/> [5148293](https://github.com/nrc-cnrc/EGSnrc/commit/5148293), [6f68950](https://github.com/nrc-cnrc/EGSnrc/commit/6f68950)
