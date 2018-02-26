@@ -24,6 +24,7 @@ Listed below are the most notable changes introduced in the development branch s
 | Fix rest mass and energy in DOSXYZnrc source 20 <br /> [ca35d90](https://github.com/nrc-cnrc/EGSnrc/commit/ca35d90)
 | Fix angular sampling in egs++ isotropic sources <br /> [ef7b54c](https://github.com/nrc-cnrc/EGSnrc/commit/ef7b54c)
 | Fix density for RW-1 material <br /> [494daf9](https://github.com/nrc-cnrc/EGSnrc/commit/494daf9)
+| Add .3ddose output to egs++ dose scoring object <br /> [7e5bf07](https://github.com/nrc-cnrc/EGSnrc/commit/7e5bf07)
 
 ### EGSnrc 2017
 
