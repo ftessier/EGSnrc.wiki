@@ -12,7 +12,7 @@ rm -rf .git/refs/original/
 git reflog expire --expire=now --all
 git gc --aggressive --prune=now
 ```
-Then create a new `doc` directory and copy the new binaries there so it contains:
+Then create a new `doc` directory and copy the new pdfs there so it contains:
 ```shell
 pirs509a-beamnrc.pdf
 pirs509c-beamdp.pdf
