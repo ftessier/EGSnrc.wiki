@@ -30,11 +30,7 @@ Finally commit and force push changes:
 ```shell
 git add doc
 git commit
-git push --force
+git push --force origin gh-pages
 ```
 
 Ideally, in the future the documents URLs on the EGSnrc web page would simply link to PDFs added to the release page (like the installers), but unfortunately for the moment github forces a download-only mime-type for anything on the release page, including PDFs, which is inconvenient as it prevents browsing the PDF files online. 
-
-#### Update the installers
-
-The installers `EGSnrc-configure-linux` and `EGSnrc-configure-windows.exe` are just links to the binaries available on the release page. But make sure to update the tag in the corresponding links in `index.html` to point to the latest release files, e.g., `v2016`.
