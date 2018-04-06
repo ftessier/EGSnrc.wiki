@@ -67,12 +67,14 @@ You don't need a job scheduler to run EGSnrc simulations. A job scheduler simpli
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains no blank space or '@' character. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
-#### Option 1: Clone the git repository
+Make sure to install EGSnrc in a short path (e.g. /home/you/EGSnrc), because there is a limit of 80 characters on path lengths in the Mortran codes.
+
+#### Option 1: Clone the git repository (strongly recommended)
 
 1. Open a terminal shell
 2. Check that git is available on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location` (note that cloning the repository with create a new directory `EGSnrc` in your current directory)
-4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
+4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git` (this will create a directory `EGSnrc` in the current directory)
 
 #### Option 2: Download a zipped archive
 
