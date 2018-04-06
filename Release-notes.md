@@ -7,11 +7,15 @@
 
 ### Since last release
 
-Listed below are the most notable changes introduced in the development branch since the 2018 release. For more detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). For additional information on a particular commit, follow any link therein to the corresponding issue or pull request number.
+Listed below are the most notable changes introduced in the development branch since the 2018 release. For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). For additional information on a particular commit, follow any link therein to the corresponding issue or pull request number.
+
+| Changes and corresponding commits
+|:------------------------------------------------------------
+
 
 ### EGSnrc 2018
 
-Listed below are the most notable changes introduced in EGSnrc 2018. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+Listed below are the most notable changes introduced in EGSnrc 2018. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
@@ -33,9 +37,7 @@ Listed below are the most notable changes introduced in EGSnrc 2018. For detaile
 
 ### EGSnrc 2017
 
-Listed below are the most notable changes introduced in EGSnrc 2017. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
-
-For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
+Listed below are the most notable changes introduced in EGSnrc 2017. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
