@@ -93,7 +93,7 @@ Make sure to install EGSnrc in a short path (e.g. C:/EGSnrc), due to 80 characte
 1. Open a terminal shell
 2. Check that git is installed on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
-4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git` (this will create a folder called EGSnrc or EGSnrc-master in your current directory)
+4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git` (this will create a folder called EGSnrc in your current directory)
 
 #### Option 2: Download a zipped archive
 
