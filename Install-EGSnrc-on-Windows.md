@@ -15,8 +15,9 @@ Before installing EGSnrc on Windows, ensure the following software is installed:
 2. a C compiler
 3. a C++ compiler
 4. the GNU `make` utility
-5. *optional:* the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
-6. *optional:* the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
+5. *optional:* the `git` utility (strongly recommended)
+6. *optional:* the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
+7. *optional:* the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
 
 #### Compilers
 
@@ -85,12 +86,14 @@ While Grace is not essential to run EGSnrc simulations, it proves useful if you 
 
 To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your computer. All the project files are grouped in a single top-level `EGSnrc` directory which you can put just about anywhere on your system (preferably under your home directory for a single-user installation) as long as the path contains **no folder name with blank spaces or '@' characters**. We recommend that you use `git` to clone the EGSnrc repository, but alternatively you may download a compressed image of the EGSnrc directory.
 
-#### Option 1: Clone the git repository
+Make sure to install EGSnrc in a short path (e.g. C:/EGSnrc), due to 80 character limits on file paths in Mortran.
+
+#### Option 1: Clone the git repository (strongly recommended)
 
 1. Open a terminal shell
-2. Check that git is available on your system: `git --version`
+2. Check that git is installed on your system: `git --version`
 3. Change directory to the desired install location: `cd path/to/your/install/location`
-4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git`
+4. Clone the EGSnrc repository: `git clone https://github.com/nrc-cnrc/EGSnrc.git` (this will create a folder called EGSnrc or EGSnrc-master in your current directory)
 
 #### Option 2: Download a zipped archive
 
