@@ -66,7 +66,7 @@ mingw32-make --version            # should report "GNU Make" on first line
 
 | Windows 10 example
 |:--------------------------------------------------
-| Test that it works! Open a Command Prompt or Windows PowerShell and type `mingw32-make.exe --version` to look for standard output. <br />[[/images/egs_win_install_6.png | width=600px]]
+| Test that it works! Open a Command Prompt or Windows PowerShell and type `mingw32-make.exe --version` to look for standard output. <br />[[/images/egs_win_install_6.png]]
 
 #### Tcl/Tk
 
