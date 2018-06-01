@@ -25,11 +25,18 @@ pirs794-dosxyznrc.pdf
 pirs801-egsinprz.pdf
 pirs898/
 ```
+For example:
+```
+cp ../HEN_HOUSE/doc/src/*.pdf ./
+cp -r ../HEN_HOUSE/doc/src/pirs898-html ./pirs898
+rm EGSnrc-manuals.zip
+zip EGSnrc-manuals *.pdf pirs898
+```
 
 Finally commit and force push changes:
 ```shell
 git add doc
-git commit
+git commit -a
 git push --force origin gh-pages
 ```
 
