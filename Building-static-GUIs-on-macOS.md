@@ -15,3 +15,5 @@ To compile standalone versions of EGSnrc Qt graphical user interfaces on macOS f
 12. Find out the egs_view library path for the libegspp dynamic library: `otool -L egs_view`
 13. Update the egs_view library path for the libegspp library: `install_name_tool -change /whatever/path/libegspp.dylib libegspp.dylib egs_view`
 14. Put the binaries inside a directory `EGSnrc-guis-macos` and zip it
+
+Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`.
