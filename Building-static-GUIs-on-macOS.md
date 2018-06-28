@@ -4,6 +4,7 @@ To compile standalone versions of EGSnrc Qt graphical user interfaces on macOS f
 2. Configure EGSnrc as usual, using `HEN_HOUSE/scripts/configure` with configuration file name `macos.conf`
 3. Install homebrew with the following command: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 4. Use homebrew to install qt4: `brew install cartr/qt4/qt`
+   On newer OS X versions, try: `brew install qt`
 5. Find out the path to the Qt installation directory: `brew info qt | grep Cellar`
 6. Define a corresponding `QTDIR` environment variable: `export QTDIR=/path/to/qt/`
 7. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
