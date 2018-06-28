@@ -5,3 +5,5 @@ To compile dynamically linked EGSnrc Qt graphical user interfaces on Linux:
 3. Go to `$HEN_HOUSE/egs++/view` and issue the `make` command
 4. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
 5. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make` command
+
+Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`.
