@@ -1,4 +1,10 @@
-To compile dynamically linked EGSnrc Qt graphical user interfaces on Linux:
+If you wish to make changes to or recompile the Qt GUIs such as egs_gui, egs_view, egs_inprz or egs_configure, it will be necessary to install Qt developer tools. The following are instructions to compile dynamically linked EGSnrc Qt graphical user interfaces on linux.
+
+*Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`*
+
+### Qt4 Instructions
+
+In the 2018 release of the `master` branch, the GUIs are compatible with Qt4.
 
 1. Install the Qt4 development tools (`libqt4-dev` or `libqt4-devel` package in many distributions)
 2. Define the `QTDIR` environment variable to point to the location of the Qt4 development directory on your system. For example, on CentOS issue the command `export QTDIR=/usr/lib64/qt4`. On Ubuntu run `export QTDIR=/usr/share/qt4`.
@@ -6,4 +12,13 @@ To compile dynamically linked EGSnrc Qt graphical user interfaces on Linux:
 4. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
 5. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make` command
 
-Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`.
+### Qt5 Instructions
+
+In the current 2018 `develop` branch and future releases, the Qt GUIs are compatible with Qt5 (and Qt4).
+
+1. Install the Qt5 development tools (`qt5-default` and `qt5-qmake`)
+2. Define the `QTDIR` environment variable to the Qt5 directory, e.g. `export QTDIR=/usr`
+3. In some cases it may be necessary to define the `QT_SELECT` environment variable, e.g. `export QT_SELECT=qt5`
+4. Go to `$HEN_HOUSE/egs++/view` and issue the `make` command
+5. Go to `$HEN_HOUSE/gui/egs_gui` and issue the `make` command
+6. Go to `$HEN_HOUSE/gui/egs_inprz` and issue the `make` command
