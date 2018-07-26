@@ -16,8 +16,8 @@ Before installing EGSnrc on Linux, ensure the software packages listed below are
 4. the GNU `make` utility
 5. *optional:* the Tcl/Tk interpreter and widget toolkit, version 8.0 or later
 6. *optional:* the Grace plotting tool (providing the `xmgrace` command), version 5.0 or later
-7. *optional:* Open Motif development package, to compile dosxyz_show (`libmotif-dev`)
-8. *optional:* the Qt4 development tools (to compile the Qt graphical user interfaces).
+7. *optional:* Open Motif development package, to compile dosxyz_show (e.g. `libmotif-dev`)
+8. *optional:* the Qt4 or Qt5 development tools (e.g. `qt5-default` and `qt5-qmake`), to re-compile the Qt GUIs
 9. *optional:* a job scheduler of your choice (e.g. the package `at`), for parallel processing
 
 #### Compilers
@@ -57,6 +57,10 @@ xmgrace             # should launch the Grace graphical user interface
 #### Open Motif
 
 You don't need Open Motif to run EGSnrc simulations. However, to compile the `dosxyz_show` application (for visualizing voxelized phantoms and dose distributions), you need the Open Motif library development files. The corresponding package is generally available in major Linux distributions, under different names: *libmotif-dev, libmotif-devel, libopenmotif-devel, openmotif-devel, motif-devel.*
+
+#### Qt GUIs
+
+Compiling the Qt GUIs is not normally required - precompiled versions are provided through the installation tool, and on the [release page](https://github.com/nrc-cnrc/EGSnrc/releases). However, for developers see the instructions [here](https://github.com/nrc-cnrc/EGSnrc/wiki/Building-GUIs-on-Linux).
 
 #### Job scheduler
 
