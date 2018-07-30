@@ -11,6 +11,9 @@
 * [[Install on macOS|Install EGSnrc on macOS]]
 * [[Install on Windows|Install EGSnrc on Windows]]
 
+### **External Resources**
+* [[Generating density correction files with ESTAR|Generating-density-correction-files]]
+
 ### **Developers**
 * [[Coding style]]
 * [[Git commit messages]]
