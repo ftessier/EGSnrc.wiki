@@ -126,9 +126,9 @@ Custom materials can be added by creating your own density correction files. Thi
 
 5. Uncheck the `Include default energies` checkbox. Now, click `Submit`.
 
-6. In the data table that is generated, check the column titled `Density Effect Parameter`. The click `Download data`.
+6. Copy the table data in a spreadsheet and export the two columns `Kinetic Energy` and `Density Effect Parameter` to a text file. (You can also use the `Download data` button; however if you entered a custom mean ionization energy, the downloaded data might be wrong!)
 
-7. This data is the foundation of your new density correction file for EGSnrc. However, it is necessary to adjust the header to a format that EGSnrc is familiar with. Note the mean ionization energy `I` and density, but then remove the header text from the file. Replace it with the three header lines expected by EGSnrc, above the two columns of data:
+7. This data is the foundation of your new density correction file for EGSnrc. However, it is necessary to insert the 3-line file header expected by EGSnrc:
 
 ```
 line 1: description
