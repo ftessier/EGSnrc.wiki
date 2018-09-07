@@ -128,20 +128,100 @@ Custom materials can be added by creating your own density correction files. Thi
 
 6. In the data table that is generated, check the column titled `Density Effect Parameter`. The click `Download data`.
 
-7. This data is the foundation of your new density correction file for EGSnrc. However, it is necessary to adjust the header to a format that EGSnrc is familiar with. Note the mean ionization energy `I` and density, but then remove the header text from the file. Replace it with the EGSnrc format, above the two columns of data:
+7. This data is the foundation of your new density correction file for EGSnrc. However, it is necessary to adjust the header to a format that EGSnrc is familiar with. Note the mean ionization energy `I` and density, but then remove the header text from the file. Replace it with the three header lines expected by EGSnrc, above the two columns of data:
 
 ```
-line 1: materialName
+line 1: description
 line 2: numberOfEnergies meanIonizationEnergy density numberOfElements
 line 3: for each element: atomicNumber massFraction
 remaining lines: data from ESTAR
 ```
 
-The `materialName` is any name of your choosing. The `numberOfEnergies` is the number of energies that you saved into the file in step 4, which should be `113`. The `meanIonizationEnergy` was output by ESTAR, and the density you input. The `numberOfElements` is the number different elements that you will be listing the mass fractions for, in the list of `atomicNumber` and `massFraction`. Example for water:
+The `materialName` on line 1 is any name of your choosing. On the second line the `numberOfEnergies` is the number of energies that you saved into the file in step 4 (which should be `113`). The `meanIonizationEnergy` and `density` were output by ESTAR. The `numberOfElements` is the number of atomic elements in the material. Finally, line 3 is a list of `atomicNumber` and `massFraction` pairs for each atomic element. For example, the density correction file for water looks like this, according to ICRU Report 90:
 
 ```
-  water_ liquid
-         113   75.000000       1.0000000               2
+water_icru90 calculated with ESTAR.f, I = 78 eV, rho = 0.998 g/cm3 (20 degree C)
+         113   78.00000       0.998000               2
   1 0.111894  8 0.888106
-...etc...
+1.000E-02 0.000E+00 
+ 1.250E-02 0.000E+00 
+ 1.500E-02 0.000E+00 
+ 1.750E-02 0.000E+00 
+ 2.000E-02 0.000E+00 
+ 2.500E-02 0.000E+00 
+ 3.000E-02 0.000E+00 
+ 3.500E-02 0.000E+00 
+ 4.000E-02 0.000E+00 
+ 4.500E-02 0.000E+00 
+ 5.000E-02 0.000E+00 
+ 5.500E-02 0.000E+00 
+ 6.000E-02 0.000E+00 
+ 7.000E-02 0.000E+00 
+ 8.000E-02 0.000E+00 
+ 9.000E-02 0.000E+00 
+ 1.000E-01 0.000E+00 
+ 1.250E-01 0.000E+00 
+ 1.500E-01 0.000E+00 
+ 1.750E-01 0.000E+00 
+ 2.000E-01 0.000E+00 
+ 2.500E-01 0.000E+00 
+ 3.000E-01 0.000E+00 
+ 3.500E-01 0.000E+00 
+ 4.000E-01 0.000E+00 
+ 4.500E-01 0.000E+00 
+ 5.000E-01 0.000E+00 
+ 5.500E-01 9.473E-03 
+ 6.000E-01 2.732E-02 
+ 7.000E-01 7.146E-02 
+ 8.000E-01 1.232E-01 
+ 9.000E-01 1.794E-01 
+ 1.000E+00 2.382E-01 
+ 1.250E+00 3.890E-01 
+ 1.500E+00 5.377E-01 
+ 1.750E+00 6.801E-01 
+ 2.000E+00 8.150E-01 
+ 2.500E+00 1.062E+00 
+ 3.000E+00 1.281E+00 
+ 3.500E+00 1.476E+00 
+ 4.000E+00 1.653E+00 
+ 4.500E+00 1.813E+00 
+ 5.000E+00 1.959E+00 
+ 5.500E+00 2.094E+00 
+ 6.000E+00 2.219E+00 
+ 7.000E+00 2.445E+00 
+ 8.000E+00 2.644E+00 
+ 9.000E+00 2.822E+00 
+ 1.000E+01 2.984E+00 
+ 1.250E+01 3.333E+00 
+ 1.500E+01 3.624E+00 
+ 1.750E+01 3.876E+00 
+ 2.000E+01 4.098E+00 
+ 2.500E+01 4.478E+00 
+ 3.000E+01 4.797E+00 
+ 3.500E+01 5.073E+00 
+ 4.000E+01 5.316E+00 
+ 4.500E+01 5.534E+00 
+ 5.000E+01 5.731E+00 
+ 5.500E+01 5.911E+00 
+ 6.000E+01 6.077E+00 
+ 7.000E+01 6.373E+00 
+ 8.000E+01 6.631E+00 
+ 9.000E+01 6.860E+00 
+ 1.000E+02 7.067E+00 
+ 1.250E+02 7.505E+00 
+ 1.500E+02 7.866E+00 
+ 1.750E+02 8.171E+00 
+ 2.000E+02 8.436E+00 
+ 2.500E+02 8.880E+00 
+ 3.000E+02 9.243E+00 
+ 3.500E+02 9.551E+00 
+ 4.000E+02 9.817E+00 
+ 4.500E+02 1.005E+01 
+ 5.000E+02 1.026E+01 
+ 5.500E+02 1.045E+01 
+ 6.000E+02 1.063E+01 
+ 7.000E+02 1.093E+01 
+ 8.000E+02 1.120E+01 
+ 9.000E+02 1.144E+01 
+ 1.000E+03 1.165E+01 
 ```
