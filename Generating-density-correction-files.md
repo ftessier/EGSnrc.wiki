@@ -6,7 +6,7 @@ Custom materials can be added by creating your own density correction files. Thi
 
 3. Enter a `Material Name`, `density` and the formulae and relative weights. Click `Submit`.
 
-4. In order to use the same energy grid for the data as in EGSnrc, create a new text file. Copy/paste the data below into a text file. On the ESTAR page, click on the `Choose File` button under `Additional Energies` and select the file.
+4. In order to use the same energy grid for the data as in EGSnrc, create a new text file. Copy the data below into a text file. On the ESTAR page, click on the `Choose File` button under `Additional Energies` and select the file.
 
 ```
 1.00E-03
@@ -137,7 +137,7 @@ line 3: for each element: atomicNumber massFraction
 remaining lines: data from ESTAR
 ```
 
-The `description` on line 1 is a comment. On the second line the `numberOfEnergies` is the number of energies that you saved into the file in step 4 (which should be `113`). The `meanIonizationEnergy` and `density` are the values in the ESTAR output. The `numberOfElements` is the number of atomic elements in the material. Finally, line 3 is a list of `atomicNumber` and `massFraction` pairs for each atomic element. For example, here is a sample density correction file for water:
+The `description` on line 1 is a comment. On the second line the `numberOfEnergies` is the number of energies that you saved into the file in step 4 (which should be `113`). The `meanIonizationEnergy` and `density` are the values in the ESTAR output. The `numberOfElements` is the number of atomic elements in the material. Finally, line 3 is a list of `atomicNumber` and `massFraction` pairs for each atomic element. For example, below is a sample density correction file for water. Save this file with a `.density` extension, in your `$EGS_HOME/pegs4/density/` directory.
 
 ```
 water_icru90 calculated with ESTAR, I = 78 eV, rho = 0.998 g/cm3 (20 degree C)
