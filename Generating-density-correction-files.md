@@ -6,7 +6,7 @@ Custom materials can be added by creating your own density correction files. Thi
 
 3. Enter a `Material Name`, `density` and the formulae and relative weights. Click `Submit`.
 
-4. In order to use the same energy grid for the data as in EGSnrc, create a new text file. Copy/paste the data below into a text file. On the ESTAR page, click on the \,\Verb|Choose File|\, button under \,\Verb|Additional Energies|\, and select the file.
+4. In order to use the same energy grid for the data as in EGSnrc, create a new text file. Copy/paste the data below into a text file. On the ESTAR page, click on the `Choose File` button under `Additional Energies` and select the file.
 
 ```
 1.00E-03
