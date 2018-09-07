@@ -140,7 +140,7 @@ remaining lines: data from ESTAR
 The `materialName` on line 1 is any name of your choosing. On the second line the `numberOfEnergies` is the number of energies that you saved into the file in step 4 (which should be `113`). The `meanIonizationEnergy` and `density` were output by ESTAR. The `numberOfElements` is the number of atomic elements in the material. Finally, line 3 is a list of `atomicNumber` and `massFraction` pairs for each atomic element. For example, the density correction file for water looks like this, according to ICRU Report 90:
 
 ```
-water_icru90 calculated with ESTAR https://bit.ly/densitycorrection, I = 78 eV, rho = 0.998 g/cm3 (20 degree C)
+water_icru90 calculated with ESTAR, I = 78 eV, rho = 0.998 g/cm3 (20 degree C)
          113   78.00000       0.998000               2
   1 0.111894  8 0.888106
  1.000E-02 0.000E+00 
