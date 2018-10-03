@@ -51,11 +51,20 @@ grep -ERl -I "\s+$"
 ```
 To remove EOL whitespace in all files in a directory, use:
 ```bash
+# bash shell
 for f in $(grep -ERl -I "\s+$"); do 
     echo $f;
     sed -i -e's/[[:space:]]*$//' $f; 
 done
 ```
+```fish
+# fish shell
+for f in (grep -ERl -I '\s+$')
+    echo $f
+    sed -i -e 's/[[:space:]]*$//' $f
+end
+```
+
 In case a directory contain data files with *required* trailing EOL whitespace, then pipe the grep outputs above to exclude this directory. For example:
 ```bash
 grep -ERl -I "\s+$" | grep -Ev "^HEN_HOUSE/spectra/lnhb/"
