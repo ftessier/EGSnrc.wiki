@@ -30,6 +30,8 @@ g++ -v                    # should report your C++ compiler version
 
 ##### Obtaining and setting up the GNU compilers
 
+*NOTE: Currently the latest version of MinGW (8.1.0) is not compatible! Try version 6.3.0 instead*
+
 SourceForge.net hosts binary executables of the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support), for [64 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) and [32 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture.
 
 To use these compilers the only requirement is to update the PATH environment variable with the absolute path to the `bin` directory inside either `mingw32` or `mingw64`. This can be done in the Advanced tab of the Computer Settings dialog if the user has the required privileges.
