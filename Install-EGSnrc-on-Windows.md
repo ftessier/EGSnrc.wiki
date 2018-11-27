@@ -30,7 +30,7 @@ g++ -v                    # should report your C++ compiler version
 
 ##### Obtaining and setting up the GNU compilers
 
-*NOTE: Currently the latest version of MinGW (8.1.0) is not compatible! Try version 6.3.0 instead*
+*NOTE: Currently the latest version of MinGW (8.1.0) is not compatible! Try release 1 of version 6.3.0.*
 
 SourceForge.net hosts binary executables of the software development environment MinGW-w64 (Minimalist GNU for Windows with 64 bit support), for [64 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/) and [32 bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/) architectures. The downloaded archive contains a compressed folder named either `mingw32` or `mingw64` depending on the architecture.
 
@@ -48,7 +48,9 @@ This can be set permanently by creating a command prompt session shortcut on the
 %COMPSPEC% /k "set PATH=C:\mingw64\bin;%PATH%"
 ```
 
-Note that if you choose to set the environment variables with the configuration GUI, it will create or update the environment variables for the user globally, including the path to the compilers.
+If you choose to set the environment variables with the configuration GUI (recommended), it will create or update the environment variables for the user globally, including the path to the compilers.
+
+*NOTE: If you change compiler versions, it is recommended that you remove (or rename) your existing EGSnrc directory and do a completely fresh installation.*
 
 | Windows 10 example
 |:--------------------------------------------------
