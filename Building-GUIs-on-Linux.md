@@ -1,4 +1,4 @@
-If you wish to make changes to or recompile the Qt GUIs such as egs_gui, egs_view, egs_inprz or egs_configure, it will be necessary to install Qt developer tools. The following are instructions to compile dynamically linked EGSnrc Qt graphical user interfaces on linux.
+If you wish to compile the Qt GUIs yourself, for example to make changes to egs_gui, egs_view, egs_inprz or egs_configure, it is necessary to install Qt developer tools. The following are instructions to compile dynamically linked EGSnrc Qt graphical user interfaces on linux.
 
 *Note that `qmake` uses its own compiler configuration, in `$QTDIR/mkspecs`*
 
