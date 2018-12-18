@@ -117,4 +117,4 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 5. Answer prompts and follow instructions rigorously
 6. In your shell resource file, insert commands to define `$EGS_HOME`, `$EGS_CONFIG` and source EGSnrc additions, *as prescribed at the end of the user configuration script* <br />
 7. Start a new terminal (or log out and back in again) to ensure the shell resource file is read
-8. Download `EGSnrc-guis-linux.zip`, which provides pre-compiled EGSnrc graphical user interfaces, from the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases/latest). Or else consider [compiling them yourself](https://github.com/nrc-cnrc/EGSnrc/wiki/Building-GUIS-on-Linux).
+8. From the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases/latest), download EGSnrc-guis-linux.tar.gz, which provides pre-compiled EGSnrc graphical user interfaces. Or better yet, consider [compiling them yourself](https://github.com/nrc-cnrc/EGSnrc/wiki/Building-GUIS-on-Linux).
