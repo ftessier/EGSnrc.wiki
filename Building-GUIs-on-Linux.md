@@ -12,7 +12,7 @@ In the 2018 release of the `master` branch, the GUIs are compatible with Qt4.
 
 **To build all GUIs**
 
-4. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the 3 subdirectories.
+4. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
 
 **To build individual GUIs**
 
@@ -32,7 +32,7 @@ In the current 2018 `develop` branch and future releases, the Qt GUIs are compat
 
 **To build all GUIs**
 
-6. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the 3 subdirectories.
+6. Go to `$HEN_HOUSE/gui` and issue the `make clean; make` command to build all of egs_gui, egs_inprz and egs_configure. If compilers have changed, first issue `make realclean` in each of the three subdirectories.
 7. If the compiler complains it cannot find the `zlib.h` file, install the package that provides this basic header. On Ubuntu, for example, issue the following command in a terminal: `sudo apt-get install zlib1g-dev`.
 
 **To build individual GUIs**
