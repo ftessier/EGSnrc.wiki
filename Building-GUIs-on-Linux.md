@@ -26,7 +26,7 @@ In the current 2018 `develop` branch and future releases, the Qt GUIs are compat
 
 1. Ensure you have installed and configured the EGSnrc `develop` branch.
 2. Install the Qt5 development tools, e.g., `qt5-default` and `qt5-qmake` for Ubuntu or WSL.
-3. Set the `QTDIR` environment variable to the path of the Qt5 directory, e.g., `export QTDIR=/usr/lib/qt5` on Ubuntu (check that the `qmake` binary is in `$QTDIR/bin/` directory).
+3. Set the `QTDIR` environment variable to the path of the Qt5 directory, e.g., `export QTDIR=/usr/lib/qt5` on Ubuntu (check that the `qmake` binary is in the `$QTDIR/bin/` directory).
 4. It may be necessary to define the `QT_SELECT` environment variable, e.g., `export QT_SELECT=qt5`
 5. Go to `$HEN_HOUSE/egs++/view` and issue the `make clean; make` command. If compilers have changed, first issue `make realclean`.
 
