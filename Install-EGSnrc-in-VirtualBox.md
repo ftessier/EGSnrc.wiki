@@ -14,13 +14,13 @@ Installing EGSnrc in a VirtualBox guest Linux system involves 3 steps:
 
 ## 1. Install VirtualBox on the computer
 
-Download the latest VirtualBox installer version for your computer from https://www.virtualbox.org/wiki/Downloads, and follow the corresponding installation instructions. You should at this point be able to launch the VirtualBox program.
+Download the latest VirtualBox installer for your computer from https://www.virtualbox.org/wiki/Downloads, and follow the corresponding installation instructions. You should at this point be able to launch the VirtualBox program.
 
 ## 2. Create a Linux Virtual Machine
 
-**Note:** For definitiveness, in this guide we show how to install the "Lubuntu" linux distribution (https://lubuntu.net/), but feel free to pick your favorite distro instead. If you are new to Linux, stick to Lubuntu for now, so you can follow these instructions exactly.
+**Note:** In this guide we show how to install a "Lubuntu" Linux (https://lubuntu.net/) virtual machine, but feel free to pick your favorite Linux flavor instead. If you are new to Linux, stick to Lubuntu, so you can follow these instructions exactly.
 
-1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/](https://lubuntu.net/downloads/). This file is about 2 GB in size, so it might take a while. 
+1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/](https://lubuntu.net/downloads/). The file is about 2 GB in size, so it might take a little while...
 
 2. In VirtualBox, click on `New` to create a New virtual machine instance. Select a name for this machine, the `Linux` type, and the `Ubuntu (64-bit)` version. 
 
