@@ -42,7 +42,7 @@ Download the latest VirtualBox installer for your computer from https://www.virt
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-04.png" width="400">
 
 
-6. Select the `Dynamically allocated` storage on physical disk. This means that the disk space used physically along with the virtual disk size: it is not allocated right away. Click `Next`.
+6. Select the `Dynamically allocated` storage on physical hard disk. This means that the disk space used physically along with the virtual disk size: it is not allocated right away. Click `Next`.
     
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-05.png" width="400">
 
