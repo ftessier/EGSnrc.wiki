@@ -23,6 +23,5 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/](https://lubuntu.net/downloads/). The file is about 2 GB in size, so it might take a little while...
 
 2. In VirtualBox, click on `New` to create a New virtual machine instance. Select a name for this machine, the `Linux` type, and the `Ubuntu (64-bit)` version. 
-
-![VB new machine window](/images/egs-virtualbox-01.png)
-
+    
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-01.png" width="400">
