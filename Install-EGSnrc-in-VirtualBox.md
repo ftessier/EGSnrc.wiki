@@ -53,6 +53,6 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 
 8. The virtual machine is created, and you are back to the Virtual main dashboard so to speak. Feel free to set other parameters for you new machine under `Settings`, such as the number of virtual processors, the amount of video memory, 3D acceleration, etc. Defaults should be fine, and these parameters can be changed later on.
 
-At this point you have what amounts to a "bare metal" machine, with the specified virtual hardware parameters. In the next section we boot this empty machine and install Linux on it.
+At this point you have what amounts to a "bare metal" machine, i.e., the specified hardware (RAM, disk, etc.), but without any software, not even an operating system. In the next section we boot this empty machine and install Linux on it.
 
 
