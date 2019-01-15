@@ -22,6 +22,31 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 
 1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/](https://lubuntu.net/downloads/). The file is about 2 GB in size, so it might take a little while...
 
-2. In VirtualBox, click on `New` to create a New virtual machine instance. Select a name for this machine, the `Linux` type, and the `Ubuntu (64-bit)` version. 
+2. In VirtualBox, click on `New` to create a New virtual machine instance. Specify a name for this machine, choose the `Linux` type, and the `Ubuntu (64-bit)` version. Click `Next`.
     
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-01.png" width="400">
+
+
+3. Specify the amount of virtual RAM, say 4096 MB (4 GB), but adjust according to the amount of physical RAM in your computer. Click `Next`.
+    
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-02.png" width="400">
+
+
+4. Select `Create a virtual hard disk now` and click `Next`.
+    
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-03.png" width="400">
+
+
+5. Select the disk type `VDI (VirtualBox Disk Image)`. Click `Next`. 
+    
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-04.png" width="400">
+
+
+6. Select the `Dynamically allocated` storage on physical disk. This means that the disk space used physically along with the virtual disk size: it is not allocated right away. Click `Next`.
+    
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-05.png" width="400">
+
+
+7. Specify a name and location for the virtual disk image file, and the maximum disk size, say 32 GB.
+    
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-06.png" width="400">
