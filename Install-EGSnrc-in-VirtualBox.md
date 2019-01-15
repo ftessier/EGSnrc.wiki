@@ -1,10 +1,10 @@
 ## Overview
 
-One way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (the guest OS) on your actual machine (the host OS). The following instructions will guide you through the required steps using the free VirtualBox (VB) software (https://www.virtualbox.org/).
+One way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (the guest OS) on your actual machine (the host OS). The following instructions will guide you through the required steps using the free VirtualBox software (https://www.virtualbox.org/).
 
-**Attention:** in a VB guest the number of virtual cpus is limited to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K processor](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) has 16 threads (which is reported as 16 cpus by the system), but only 8 physical cores (2 threads per core). This means that on a computer equipped with that particular processor, only 8 cpus can be used buy the guest).
+**Attention:** in a VirtualBox guest the number of virtual cpus is limited to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K processor](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) has 16 threads (which is reported as 16 cpus by the system), but only 8 physical cores (2 threads per core). This means that on a computer equipped with that particular processor, only 8 cpus can be used buy the guest).
 
-Installing EGSnrc in a VB guest Linux system involves 3 steps:
+Installing EGSnrc in a VirtualBox guest Linux system involves 3 steps:
 
 1. Install VirtualBox on the host computer
 2. Create a Linux Virtual Machine
