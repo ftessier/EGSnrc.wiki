@@ -42,11 +42,17 @@ Download the latest VirtualBox installer for your computer from https://www.virt
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-04.png" width="400">
 
 
-6. Select the `Dynamically allocated` storage on physical hard disk. This means that the disk space used physically along with the virtual disk size: it is not allocated right away. Click `Next`.
+6. Select the `Dynamically allocated` storage on physical hard disk. This means that the virtual disk file grows in stride with the virtual disk size, up to a maximum size (specified in the next step). Click `Next`.
     
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-05.png" width="400">
 
 
-7. Specify a name and location for the virtual disk image file, and the maximum disk size, say 32 GB.
+7. Specify a name and location for the virtual disk image file, as well as the maximum disk size, say 32 GB. Click `Create`.
     
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-06.png" width="400">
+
+8. The virtual machine is created, and you are back to the Virtual main dashboard so to speak. Feel free to set other parameters for you new machine under `Settings`, such as the number of virtual processors, the amount of video memory, 3D acceleration, etc. Defaults should be fine, and these parameters can be changed later on.
+
+At this point you have what amounts to a "bare metal" machine, with the specified virtual hardware parameters. In the next section we boot this empty machine and install Linux on it.
+
+
