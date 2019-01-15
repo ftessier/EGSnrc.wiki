@@ -24,6 +24,5 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 
 2. In VirtualBox, click on `New` to create a New virtual machine instance. Select a name for this machine, the `Linux` type, and the `Ubuntu (64-bit)` version. 
 
-
-
+![VB new machine window](images/egs-virtualbox-01.png)
 
