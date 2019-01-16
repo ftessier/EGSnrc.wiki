@@ -168,5 +168,20 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 1. Open a terminal window and issue the following command to install the pre-requisite software:
 
     ```
-    sudo apt install gcc gfortran gmake tk grace libmotif-dev qt5-default
+    sudo apt -y install git gcc gfortran make tk grace libmotif-dev qt5-default imagej expect
     ``` 
+
+2. Clone the EGSnrc repository with the command:
+
+    ```
+    git clone https://github.com/nrc-cnrc/EGSnrc.git
+    ```
+
+3. Go inside the EGSnrc directory and configure EGSnrc on your machine, using the default options, with the command:
+
+    ```
+    HEN_HOUSE/scripts/configure.expect linux.conf 1
+    ```
+
+    
+
