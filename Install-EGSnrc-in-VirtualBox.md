@@ -15,7 +15,7 @@ Inevitably, there are also a few drawbacks:
 
 - incurs a small performance hit, depending on the type of calculation
 - reduces the number of virtual cpus to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) features 16 threads, but only 8 physical cores (2 threads per core). Hence only 8 cpus are available to the guest OS).
-- requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc itself)
+- requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc proper)
 
 
 Installing EGSnrc in a VirtualBox guest Linux system involves 6 steps:
