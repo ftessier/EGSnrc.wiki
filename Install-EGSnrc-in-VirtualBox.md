@@ -2,7 +2,7 @@
 
 A reliable way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (a _guest_ OS) on your actual machine (the _host_ OS). The following instructions will guide you through the required steps using the free VirtualBox software (https://www.virtualbox.org/).
 
-This installation method affords many advantages:
+This EGSnrc installation method affords many advantages:
 
 - install on any computer that can run the VirtualBox software
 - dodge worries about the specifics of the host OS, for example macOS or Windows
