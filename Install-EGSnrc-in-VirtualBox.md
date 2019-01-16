@@ -18,14 +18,13 @@ Inevitably, there are also a few drawbacks:
 - requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc proper)
 
 
-Installing EGSnrc in a VirtualBox guest Linux system involves 6 steps:
+Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
 
 1. Install VirtualBox on the host computer
 2. Create a Linux Virtual Machine
 3. Install a Linux distribution
-4. Install VirtualBox guest additions
-5. Download EGSnrc
-6. Configure EGSnrc
+4. Install the VirtualBox guest additions
+5. Install EGSnrc
 
 ## 1. Install VirtualBox on the computer
 
@@ -125,7 +124,7 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-20.png" width="400">
 
 
-### 4. Install VirtualBox guest additions
+### 4. Install the VirtualBox guest additions
 
 The VirtualBox guest additions add software components (kernel modules) in your new Lubuntu guest OS to improve interactions between the virtual machine and the host system. While not strictly required, it is highly recommended.
 
@@ -143,8 +142,31 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-27.png" width="400">
 
-5. **Optional:** At this point you might want to take a snapshot of your virtual machine via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh Lubuntu  state if anything goes wrong, or clone this fresh Lubuntu system without having do go through the foregoing installation steps again.
+5. **Optional:** take a snapshot of your virtual machine via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh Lubuntu  state if anything goes wrong, or clone this fresh Lubuntu system without having do go through the foregoing installation steps again.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-21.png" width="300">  <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-22.png" width="300">
 
+6. **Optional:** create a _shared folder_ in your virtual machine, a convenient way to access files on the host OS from within the guest OS. Add a shared folder via `Devices > Shared Folders > Shared Folder Settings...`: click on the folder with a `+` sign, specify the path of the folder on the _host OS_, then a folder name for the share, say `myshare`. If you want a permanent share, across reboots, do the same thing while the virtual machine is powered off.
 
+    Open a terminal and create a new directory as a mount point for this share, e.g., `mkdir ~/myfiles`. Mount the shared folder with the command:
+
+    ```
+sudo mount -t vboxsf myshare myfiles
+```
+
+    where `myshare` is the label you specified and `myfiles` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry to `/etc/fstab` in your virtual machine:
+
+    ```
+myshare   myfiles   vboxsf   defaults  0   0
+````
+
+
+### 5. Install EGSnrc
+
+At this point you have a basic Lubuntu Linux system, and you can follow the instructions to [[Install EGSnrc on Linux|Install EGSnrc on Linux]] as usual. For completeness we provide below detailed step for quick installation on a Lubuntu base system.
+
+1. Open a terminal window and issue the following command to install the pre-requisite software:
+
+    ```
+    sudo apt install gcc gfortran gmake tk grace libmotif-dev qt5-default
+    ``` 
