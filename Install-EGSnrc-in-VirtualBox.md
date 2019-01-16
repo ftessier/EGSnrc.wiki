@@ -107,3 +107,18 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-14.png" width="400">
 
+8. In the confirmation dialog, click `Install now`.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-15.png" width="400">
+
+9. The installation now proceeds, which takes a little while, depending on your host computer performance.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-18.png" width="400">
+
+10. When the installation is done, select `Restart now` and click `Done`.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-19.png" width="400">
+
+
+
+
