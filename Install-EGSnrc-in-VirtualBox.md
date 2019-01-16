@@ -93,7 +93,7 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-12.png" width="400">
 
-    At this point perhaps the default virtual screen resolution is too low, and you cannot see the buttons at the bottom right of the installer dialog are not visible (as in the image above) In that case, right-click on the bottom panel, click on `Configure panel` and check the `Auto-hide` option. You can also adjust the resolution via `Preferences > LXQt settings > Monitor settings`:
+    At this point perhaps the default virtual screen resolution is too low, and you cannot see the buttons at the bottom right of the installer window (as shown in the image above) In that case, right-click on the bottom panel, click on `Configure panel` and check the `Auto-hide` option. You can also adjust the resolution via `Preferences > LXQt settings > Monitor settings`:
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-28.png" width="400">
 
