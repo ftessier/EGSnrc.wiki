@@ -185,7 +185,21 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     HEN_HOUSE/scripts/configure.expect linux.conf 1
     ```
 
-    If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above. You can always compile any application you want to use later on by going to the application directory and issuing the `make` command.
+    If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above, and compile any individual application you want to use later on by going to the application directory and issuing the `make` command.
+
+4. **Important:** as indicated at the end of the configuration, add the 3 lines of text at the end of the `.bashrc` file in your home directory. For example, for a user name `expert`, you can do this with:
+
+    ```
+    echo export EGS_HOME=/home/expert/EGSnrc/egs_home/ > ~/.bashrc
+    echo export EGS_CONFIG=/home/expert/EGSnrc/HEN_HOUSE/specs/linux.conf > ~/.bashrc
+    source /home/expert/EGSnrc/HEN_HOUSE/scripts/egsnrc_bash_additions > ~/.bashrc
+    ```
+
+
+
+4. Compile the EGSnrc gui applications. Issue the following
+
+
 
 
 
