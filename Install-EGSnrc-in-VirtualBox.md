@@ -151,14 +151,14 @@ The VirtualBox guest additions add software components (kernel modules) in your 
     Open a terminal and create a new directory as a mount point for this share, e.g., `mkdir ~/myfiles`. Mount the shared folder with the command:
 
     ```
-sudo mount -t vboxsf myshare myfiles
-```
+    sudo mount -t vboxsf myshare myfiles
+    ```
 
-    where `myshare` is the label you specified and `myfiles` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry to `/etc/fstab` in your virtual machine:
+    where `myshare` is the label you specified and `myfiles` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry in the `/etc/fstab` file in your virtual machine:
 
     ```
-myshare   myfiles   vboxsf   defaults  0   0
-````
+    myshare   myfiles   vboxsf   defaults  0   0
+    ````
 
 
 ### 5. Install EGSnrc
