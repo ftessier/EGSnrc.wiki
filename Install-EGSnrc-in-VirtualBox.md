@@ -89,15 +89,15 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-11.png" width="400">
 
-    At this point perhaps the virtual screen is too small (especially on a very high resolution host screen). If so, open `Preferences > LXQt settings > Monitor settings` to adjust the resolution, or else use the VirtualBox menu `View > Scale Factor` to scale up the entire screen.
-
-    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-28.png" width="400">
-
 5. Double-click on the `Install Lubuntu` icon to launch the Lubuntu installer.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-12.png" width="400">
 
-    If the buttons at the bottom right of the installer dialog are not visible (as in this image), adjust the screen resolution as stated above, or else right-click on the bottom panel, click on `Configure panel` and check the `Auto-hide` option.
+    At this point perhaps the default virtual screen resolution is too low, and you cannot see the buttons at the bottom right of the installer dialog are not visible (as in the image above) In that case, right-click on the bottom panel, click on `Configure panel` and check the `Auto-hide` option. You can also adjust the resolution via `Preferences > LXQt settings > Monitor settings`:
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-28.png" width="400">
+
+    If the entire virtual screen is miniscule (typicall on a very high resolution host screen), use the VirtualBox menu `View > Scale Factor` to zoom the entire display.
 
 6. Click `Next`, select your location and keyboard layout, to reach the `Partitions` step. This is where you format your _virtual_ disk. This will not affect your physical disk on the host OS, so you can safely select the default partition scheme with `Erase disk` and click `Next`.
 
