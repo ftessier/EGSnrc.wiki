@@ -18,13 +18,14 @@ Inevitably, there are also a few drawbacks:
 - requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc itself)
 
 
-Installing EGSnrc in a VirtualBox guest Linux system involves 3 steps:
+Installing EGSnrc in a VirtualBox guest Linux system involves 6 steps:
 
 1. Install VirtualBox on the host computer
 2. Create a Linux Virtual Machine
 3. Install a Linux distribution
-4. Download EGSnrc
-5. Configure EGSnrc
+4. Tune the Linux installation
+5. Download EGSnrc
+6. Configure EGSnrc
 
 ## 1. Install VirtualBox on the computer
 
@@ -123,7 +124,13 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-20.png" width="400">
 
-12. **Optional:** At this point you might want to take a snapshot of your virtual machine fresh Lubuntu install, via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh state if anything goes wrong, or clone this fresh Lubuntu system without having do go through installation again.
+
+
+### Optional steps
+
+12. Install the VirtualBox Guest Additions. This installs Linux kernel modules in the guest OS to improve the guest OS interactions with the host system. 
+
+12. **Optional:** At this point you might want to take a snapshot of your virtual machine via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh Lubuntu  state if anything goes wrong, or clone this fresh Lubuntu system without having do go through installation again.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-21.png" width="300">  <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-22.png" width="300">
 
