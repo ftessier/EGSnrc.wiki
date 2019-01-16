@@ -171,10 +171,12 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     sudo apt -y install git gcc gfortran make tk grace libmotif-dev qt5-default imagej expect
     ``` 
 
-2. Clone the EGSnrc repository with the command:
+2. Clone the EGSnrc repository and checkout the `develop` branch, with the following commands:
 
     ```
     git clone https://github.com/nrc-cnrc/EGSnrc.git
+    cd EGSnrc
+    git checkout develop
     ```
 
 3. Go inside the EGSnrc directory and configure EGSnrc on your machine, using the default options, with the command:
