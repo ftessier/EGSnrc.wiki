@@ -139,14 +139,11 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-26.png" width="400">
 
-4. Disconnect the guest additions `.iso` image via the `Devices > Optical Drives` menu (you can safely click on `Force Unmount` if prompted. Reboot the virtual machine via `Leave > Reboot`.
+4. Disconnect the guest additions disk image via the `Devices > Optical Drives` menu (you can safely click on `Force Unmount` if prompted). Reboot the virtual machine via `Leave > Reboot`.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-27.png" width="400">
 
-
-
-
-12. **Optional:** At this point you might want to take a snapshot of your virtual machine via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh Lubuntu  state if anything goes wrong, or clone this fresh Lubuntu system without having do go through installation again.
+5. **Optional:** At this point you might want to take a snapshot of your virtual machine via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh Lubuntu  state if anything goes wrong, or clone this fresh Lubuntu system without having do go through installation again.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-21.png" width="300">  <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-22.png" width="300">
 
