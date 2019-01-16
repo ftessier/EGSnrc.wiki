@@ -185,5 +185,6 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     HEN_HOUSE/scripts/configure.expect linux.conf 1
     ```
 
+    (If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead.)
     
 
