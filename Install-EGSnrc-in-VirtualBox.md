@@ -84,3 +84,26 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 3. Select `Start Lubuntu`, and press `Enter`.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-10.png" width="400">
+
+4. You are now running a "live" version of Lubuntu, from the `.iso` disk image. 
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-11.png" width="400">
+
+    At this point perhaps the virtual screen is too small (especially on a very high resolution host screen). If so, open `Preferences > LXQt settings > Monitor settings` to adjust the resolution, or else use the VirtualBox menu `View > Scale Factor` to scale up the entire screen.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-28.png" width="400">
+
+5. Double-click on the `Install Lubuntu` icon to launch the Lubuntu installer.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-12.png" width="400">
+
+    If the buttons at the bottom right of the installer dialog are not visible (as in this image), adjust the screen resolution as stated above, or else right-click on the bottom panel, click on `Configure panel` and check the `Auto-hide` option.
+
+6. Click `Next`, select your location and keyboard layout, to reach the `Partitions` step. This is where you format your _virtual_ disk. This will not affect your physical disk on the host OS, so you can safely select the default partition scheme with `Erase disk` and click `Next`.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-13.png" width="400">
+
+7. Specify your name, a login name, a name for the computer, and your password. Optionally you can select to login automatically when the virtual machine is booted, which is convenient if you are the only one with access to this virtual machine. Click `Next`.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-14.png" width="400">
+
