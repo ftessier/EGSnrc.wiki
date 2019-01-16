@@ -185,6 +185,10 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     HEN_HOUSE/scripts/configure.expect linux.conf 1
     ```
 
-    (If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead.)
+    If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above. You can always compile any application you want to use later on by going to the application directory and issuing the `make` command.
+
+
+
+
     
 
