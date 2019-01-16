@@ -125,6 +125,6 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
 12. **Optional: **At this point you might want to take a snapshot of your virtual machine fresh Lubuntu install, via `Machine > Take Snapshot...`. This allows you to revert back to this fresh state if anything goes wrong, or clone this fresh Lubuntu system without having do go through installation again.
 
-    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-21.png" width="400">  <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-21.png" width="400">
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-21.png" width="300">  <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-22.png" width="300">
 
 
