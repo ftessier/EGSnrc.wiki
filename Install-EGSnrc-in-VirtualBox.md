@@ -23,7 +23,7 @@ Installing EGSnrc in a VirtualBox guest Linux system involves 6 steps:
 1. Install VirtualBox on the host computer
 2. Create a Linux Virtual Machine
 3. Install a Linux distribution
-4. Tune the Linux installation
+4. Install VirtualBox guest additions
 5. Download EGSnrc
 6. Configure EGSnrc
 
@@ -125,10 +125,26 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-20.png" width="400">
 
 
+### 4. Install VirtualBox guest additions
 
-### Optional steps
+The VirtualBox guest additions add software components (kernel modules) in your new Lubuntu guest OS to improve interactions between the virtual machine and the host system. While not strictly required, it is highly recommended.
 
-12. Install the VirtualBox Guest Additions. This installs Linux kernel modules in the guest OS to improve the guest OS interactions with the host system. 
+1. Depending on how VirtualBox was installed on your computer, you may be able to simply load the `.iso` disk image for these guest additions via `Devices > Insert Guest Additions CD image...`. Otherwise, download the `VBoxGuestAdditions_*.iso` file from (http://download.virtualbox.org/virtualbox/)[http://download.virtualbox.org/virtualbox/], inside the directory corresponding to your VirtualBox version; load it via the menu `Devices > Optical Drives > Choose disk image...`.
+
+2. Open the file manager, navigate to the `VBOXADDITIONS` disk and open a terminal via `Tool > Open Terminal`.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-25.png" width="400">
+
+3. Issue the command `sudo VBoxLinuxAdditions.run`, and enter the password for the user account you created during the Lubuntu installation. Let the installation complete, which might take a minute or so. 
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-26.png" width="400">
+
+4. Disconnect the guest additions `.iso` image via the `Devices > Optical Drives` menu (you can safely click on `Force Unmount` if prompted. Reboot the virtual machine via `Leave > Reboot`.
+
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-27.png" width="400">
+
+
+
 
 12. **Optional:** At this point you might want to take a snapshot of your virtual machine via `Machine > Take Snapshot...`, specifying a name and clicking `Ok`. This allows you to revert back to this fresh Lubuntu  state if anything goes wrong, or clone this fresh Lubuntu system without having do go through installation again.
 
