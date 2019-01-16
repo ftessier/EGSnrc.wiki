@@ -1,8 +1,22 @@
 ## Overview
 
-One way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (the guest OS) on your actual machine (the host OS). The following instructions will guide you through the required steps using the free VirtualBox software (https://www.virtualbox.org/).
+A reliable way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (the guest OS) on your actual machine (the host OS). The following instructions will guide you through the required steps using the free VirtualBox software (https://www.virtualbox.org/).
 
-**Attention:** in a VirtualBox guest the number of virtual cpus is limited to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K processor](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) has 16 threads (which is reported as 16 cpus by the system), but only 8 physical cores (2 threads per core). This means that on a computer equipped with that particular processor, only 8 cpus can be used buy the guest).
+This installation method affords many advantages:
+
+- install on any computer that can run the VirtualBox software
+- dodge worries about the specifics of the host OS, for example macOS or Windows
+- work with a consistent installation across different computers
+- install on a system on which you don't have enough administration rights
+- create a portable EGSnrc installation on a USB storage device
+- shelter your working EGSnrc installation against upgrades of the host OS.
+
+There are also a few drawbacks:
+
+- incurs a small performance hit, depending on the type of calculation
+- reduces the number of virtual cpus to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) features 16 threads, but only 8 physical cores (2 threads per core). Hence on a computer outfitted with this processor, only 8 cpus can be used buy the guest OS).
+- requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc itself)
+
 
 Installing EGSnrc in a VirtualBox guest Linux system involves 3 steps:
 
