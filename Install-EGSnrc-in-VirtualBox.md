@@ -97,7 +97,7 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-28.png" width="400">
 
-    If the entire virtual screen is miniscule (typicall on a very high resolution host screen), use the VirtualBox menu `View > Scale Factor` to zoom the entire display.
+    If the entire virtual screen is minuscule (typical on a very high resolution host screen), use the VirtualBox menu `View > Scale Factor` to zoom the entire display.
 
 6. Click `Next`, select your location and keyboard layout, to reach the `Partitions` step. This is where you format your _virtual_ disk. This will not affect your physical disk on the host OS, so you can safely select the default partition scheme with `Erase disk` and click `Next`.
 
