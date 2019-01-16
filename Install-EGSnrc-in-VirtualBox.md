@@ -30,6 +30,8 @@ Installing EGSnrc in a VirtualBox guest Linux system involves 3 steps:
 
 Download the latest VirtualBox installer for your computer from https://www.virtualbox.org/ and follow the corresponding installation instructions. You should at this point be able to launch the VirtualBox program.
 
+**macOS High Sierra:** VirtualBox might fail to install properly, or once a virtual machine is created and booted it might fail with the error `Kernel driver not installed (rc=-1908)`. This occurs because the VirtualBox macOS kernel extension has not been approved, a new security policy change by Apple in High Sierra. To resolve this problem, you may allow the kernel extension from Oracle via System Preferences > Security & Privacy (General). See Apple's [Technical Note TN2459](https://developer.apple.com/library/archive/technotes/tn2459/_index.html).
+
 ## 2. Create a Linux Virtual Machine
 
 **Note:** we opt here for the "Lubuntu" Linux (https://lubuntu.net/) virtual machine, but feel free to pick your favorite Linux flavor instead. If you are new to Linux, stick to Lubuntu, so that you can follow these instructions exactly.
