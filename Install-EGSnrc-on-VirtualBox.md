@@ -112,7 +112,7 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-15.png" width="400">
 
-9. The installation now proceeds, which takes a little while, depending on your host computer performance.
+9. The installation now proceeds, which takes a little while... Take a break, have a coffee.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-18.png" width="400">
 
