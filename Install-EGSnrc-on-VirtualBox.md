@@ -202,7 +202,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     Close the terminal window, and open a new one to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name).
 
 
-5. Compile the EGSnrc gui applications. Issue the following commands in a terminal shell (takes a while, and don't worry about compiler warnings):
+5. Compile the EGSnrc gui applications: issue the following commands in a terminal shell (takes a while, and don't worry about compiler warnings):
 
     ```
     export QTDIR=/usr/lib/qt5
@@ -211,7 +211,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     cd ~/EGSnrc
     ```
 
-6. Run a sample `egs_app` simulation of a 20 MeV electron pencil beam impinging on a 1 cm thick water slab, and display the geometry and some particle tracks with the `egs_view` visualization tool:
+6. Run a sample `egs_app` simulation of a 20 MeV electron pencil beam impinging on a 1 cm thick water slab, and display the geometry and some particle tracks with the `egs_view` utility:
 
     ```
     cd ~/EGSnrc/egs_home/egs_app
@@ -220,3 +220,4 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     egs_view slab.egsinp slab.ptracks
     ```
 
+7. Congratulations, you are done, enjoy your fresh EGSnrc installation! Again, you might want to take a snapshot of your virtual machine at this point to be able to revert to or clone this machine state later on.
