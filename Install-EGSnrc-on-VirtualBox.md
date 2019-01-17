@@ -149,16 +149,16 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 6. **Optional:** create a _shared folder_ in your virtual machine, a convenient way to access files on the host OS from within the guest OS. Add a shared folder via `Devices > Shared Folders > Shared Folder Settings...`: click on the folder with a `+` sign, specify the path of the folder on the _host OS_, then a folder name for the share, say `myshare`. If you want a permanent share, across reboots, do the same thing while the virtual machine is powered off.
 
-    Open a terminal and create a new directory as a mount point for this share, e.g., `mkdir ~/myfiles`. Mount the shared folder with the command:
+    Open a terminal and create a new directory as a mount point for this share, e.g., `mkdir /home/expert/myfiles`. Mount the shared folder with the command:
 
     ```
-    sudo mount -t vboxsf myshare myfiles
+    sudo mount -t vboxsf myshare /home/expert/myfiles
     ```
 
     where `myshare` is the label you specified and `myfiles` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry in the `/etc/fstab` file in your virtual machine:
 
     ```
-    myshare   myfiles   vboxsf   defaults  0   0
+    myshare   /home/expert/myfiles   vboxsf   defaults  0   0
     ````
 
 
