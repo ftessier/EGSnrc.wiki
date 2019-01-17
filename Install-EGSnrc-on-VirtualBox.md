@@ -35,7 +35,7 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 
 ## 2. Create a Linux Virtual Machine
 
-**Note:** we opt here for the "Lubuntu" Linux (https://lubuntu.net/) virtual machine, but feel free to pick your favorite Linux flavor instead (and tweak the instructions accordingly). If you are new to Linux, stick to Lubuntu, so that you can follow these instructions exactly.
+**Note:** we opt here for the "Lubuntu" Linux (https://lubuntu.net/) virtual machine, but feel free to pick your favorite Linux flavor instead (and tweak these instructions accordingly). If you are new to Linux, stick to Lubuntu, so that you can follow these instructions exactly.
 
 1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/](https://lubuntu.net/downloads/). The file is about 2 GB in size, so it might take a little while...
 
