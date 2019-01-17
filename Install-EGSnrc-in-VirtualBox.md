@@ -196,7 +196,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     source /home/expert/EGSnrc/HEN_HOUSE/scripts/egsnrc_bash_additions" >> ~/.bashrc
     ```
 
-5. Close the terminal window, and open a new one to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name.
+    Close the terminal window, and open a new one to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name.
 
 
 6. Compile the EGSnrc gui applications. Issue the following
