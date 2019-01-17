@@ -5,7 +5,7 @@ A reliable way to install EGSnrc in its native GNU/Linux environment is to creat
 This EGSnrc installation method affords many advantages:
 
 - install on any computer that can run the VirtualBox software
-- dodge worries about the specifics of the host OS, for example macOS or Windows
+- dodge installation issues for EGSnrc on macOS or Windows
 - enjoy a consistent EGSnrc experience across different computer platforms
 - install on a system on which you don't have enough administration rights
 - create a portable installation on a USB storage device
@@ -194,7 +194,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     ### EGSnrc
     export EGS_HOME=/home/expert/EGSnrc/egs_home/
     export EGS_CONFIG=/home/expert/EGSnrc/HEN_HOUSE/specs/linux.conf
-    source /home/expert/EGSnrc/HEN_HOUSE/scripts/egsnrc_bash_additions
+    source /home/expert/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
     " >> ~/.bashrc
     ```
 
@@ -207,6 +207,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     export QTDIR=/usr/lib/qt5
     cd ~/EGSnrc/HEN_HOUSE/gui/ && make
     cd ~/EGSnrc/HEN_HOUSE/egs++/view/ && make
+    cd ~/EGSnrc
     ```
 
 
