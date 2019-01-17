@@ -7,7 +7,7 @@ This EGSnrc installation method affords many advantages:
 - install on any computer that can run the VirtualBox software
 - dodge installation issues for EGSnrc on macOS or Windows
 - enjoy a consistent EGSnrc experience across different computer platforms
-- install on a system on which you don't have enough administration rights
+- install on a system with limited administration rights
 - create a portable installation on a USB storage device
 - shelter your working installation against upgrades of the host OS
 
