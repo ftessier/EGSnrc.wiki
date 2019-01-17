@@ -191,7 +191,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 
     For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above, and compile any individual application you want to use later on by going to the application directory and issuing the `make` command. If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. 
 
-4. **Important:** edit the text file `.bashrc` in your home directory to add the 3 configuration text lines specified at the end of the configuration script (you can use `Application menu > Accessories > FeatherPad for editing). For example, for user `expert` you would add the following lines at the **_bottom_** of the `~/.bashrc file`:
+4. **Important:** edit the text file `.bashrc` in your home directory to add the 3 configuration text lines specified at the end of the configuration script (for editing you can use `Application menu > Accessories > FeatherPad, or `Kate`). For example, for user `expert` you would add the following lines at the **_bottom_** of the `~/.bashrc file`:
 
     ```
     export EGS_HOME=/home/expert/EGSnrc/egs_home/
