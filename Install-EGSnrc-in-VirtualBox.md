@@ -203,10 +203,10 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 
     ```
     export QTDIR=/usr/lib/qt5
-    cd ~/EGSnrc/HEN_HOUSE/guis/egs_gui && make
-    cd ~/EGSnrc/HEN_HOUSE/guis/egs_inprz && make
+    cd ~/EGSnrc/HEN_HOUSE/gui/ && make
     cd ~/EGSnrc/HEN_HOUSE/egs++/view/ && make
     ```
+
 
 
 
