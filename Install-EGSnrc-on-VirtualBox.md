@@ -4,13 +4,14 @@ A reliable way to install EGSnrc in its native GNU/Linux environment is to creat
 
 This EGSnrc installation method affords many advantages:
 
-- install on any computer that can run the VirtualBox software; practically fail-safe
-- dodge installation issues for EGSnrc on macOS or Windows
-- enjoy a consistent EGSnrc experience across different computer platforms
+- install on any computer that can run the VirtualBox software 
+- quickly install EGSnrc in a fail-safe way
+- dodge installation issues on macOS or Windows
+- enjoy a consistent EGSnrc experience across different computing platforms
 - create a portable installation on a USB storage device
-- shelter your working installation against upgrades of the host OS
-- practice before installing on your actual Linux system
+- shelter your working copy against changes in the host OS
 - install on a system with limited administration rights
+- practice before installing on your main Linux system
 
 Inevitably, a virtual machine installation also suffers a few drawbacks:
 
@@ -26,6 +27,8 @@ Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
 3. Install a Linux distribution
 4. Install the VirtualBox guest additions
 5. Install EGSnrc
+
+Apart from the time required to download files, the entire installation process takes about 20 minutes on a modern computer.
 
 ## 1. Install VirtualBox on the computer
 
