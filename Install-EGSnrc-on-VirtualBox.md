@@ -217,4 +217,6 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     egs_view slab.egsinp slab.ptracks
     ```
 
+    <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-30.png" width="400">
+
 7. Congratulations, you are done, enjoy your fresh EGSnrc installation! Again, you might want to take a snapshot of your virtual machine at this point to be able to revert to or clone this machine state later on.
