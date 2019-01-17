@@ -7,6 +7,7 @@
 
 ### **Installation**
 * [[Overview|Installation overview]]
+* [[Install on Linux|Install EGSnrc on VirtualBox]]
 * [[Install on Linux|Install EGSnrc on Linux]]
 * [[Install on macOS|Install EGSnrc on macOS]]
 * [[Install on Windows|Install EGSnrc on Windows]]
