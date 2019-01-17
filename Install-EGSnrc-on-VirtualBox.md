@@ -131,7 +131,7 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 1. Depending on how VirtualBox was installed on your computer, you may be able to simply load the `.iso` disk image for these guest additions via `Devices > Insert Guest Additions CD image...`. Otherwise, download the `VBoxGuestAdditions_*.iso` file from http://download.virtualbox.org/virtualbox/, inside the directory corresponding to your VirtualBox version; load it via the menu `Devices > Optical Drives > Choose disk image...`.
 
-2. Open the file manager, navigate to the `VBOXADDITIONS` disk and open a terminal via `Tool > Open Terminal` (or type `Ctrl`-`Alt`-`T`).
+2. Open the file manager, navigate to the `VBOXADDITIONS` disk and open a terminal via `Tool > Open Terminal` (or type `Ctrl`+`Alt`+`T`).
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-25.png" width="400">
 
@@ -149,7 +149,7 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 6. **Optional:** create a _shared folder_ in your virtual machine, a convenient way to access files on the host OS from within the guest OS. Add a shared folder via `Devices > Shared Folders > Shared Folder Settings...`: click on the folder with a `+` sign, specify the path of the folder on the _host OS_, then a folder name for the share, say `myshare`. If you want a permanent share, across reboots, do the same thing while the virtual machine is powered off.
 
-    Open a terminal (`Ctrl`-`Alt`-`T`) and create a new directory as a mount point for this share, e.g., `mkdir /home/expert/myfiles`. Mount the shared folder with the command:
+    Open a terminal (`Ctrl`+`Alt`+`T`) and create a new directory as a mount point for this share, e.g., `mkdir /home/expert/myfiles`. Mount the shared folder with the command:
 
     ```
     sudo mount -t vboxsf myshare /home/expert/myfiles
@@ -166,7 +166,7 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 At this point you have a basic Lubuntu Linux system, and you can follow the instructions to [[Install EGSnrc on Linux|Install EGSnrc on Linux]] as usual. For completeness we provide below detailed step for quick installation on a Lubuntu base system.
 
-1. Open a terminal (`Ctrl`-`Alt`-`T`) and issue the following command to install the pre-requisite software:
+1. Open a terminal (`Ctrl`+`Alt`+`T`) and issue the following command to install the pre-requisite software:
 
     ```
     sudo apt -y install git gcc gfortran make tk grace libmotif-dev qt5-default imagej expect
@@ -196,7 +196,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     source /home/expert/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
     ```
 
-    Close the terminal window, and open a new one (`Ctrl`-`Alt`-`T`) to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name).
+    Close the terminal window, and open a new one (`Ctrl`+`Alt`+`T`) to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name).
 
 
 5. Compile the EGSnrc gui applications: issue the following commands in the terminal (takes a while, and don't worry about compiler warnings):
