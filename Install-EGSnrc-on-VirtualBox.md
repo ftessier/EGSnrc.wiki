@@ -172,7 +172,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 1. Open a terminal (`Ctrl`+`Alt`+`T`) and issue the following command to install the pre-requisite software:
 
     ```
-    sudo apt -y install git gcc gfortran make tk grace libmotif-dev qt5-default imagej expect
+    sudo apt -y install git gcc gfortran make tk grace libmotif-dev qt5-default imagej kate expect
     ``` 
 
 2. Clone the EGSnrc repository and checkout the `develop` branch, with the following commands:
