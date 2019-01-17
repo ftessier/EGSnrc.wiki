@@ -4,7 +4,7 @@ A reliable way to install EGSnrc in its native GNU/Linux environment is to creat
 
 This EGSnrc installation method affords many advantages:
 
-- install on any computer that can run the VirtualBox software
+- install on any computer that can run the VirtualBox software; practically fail-safe
 - dodge installation issues for EGSnrc on macOS or Windows
 - enjoy a consistent EGSnrc experience across different computer platforms
 - create a portable installation on a USB storage device
