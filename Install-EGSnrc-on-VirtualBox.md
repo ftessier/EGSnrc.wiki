@@ -135,7 +135,7 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-25.png" width="400">
 
-3. Issue the command `sudo VBoxLinuxAdditions.run`, and enter the password for the user account you created during the Lubuntu installation. Let the installation complete, which might take a minute or so. 
+3. Issue the command `sudo ./VBoxLinuxAdditions.run`, and enter the password for the user account you created during the Lubuntu installation. Let the installation complete, which might take a minute or so. 
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-26.png" width="400">
 
