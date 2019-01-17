@@ -212,16 +212,10 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 
 7. Run a sample `egs_app` simulation of a 20 MeV electron pencil beam impinging on a 1 cm thick water slab, and display the geometry and some particle tracks with the `egs_view` visualization tool:
 
-    ````
+    ```
     cd ~/EGSnrc/egs_home/egs_app
     make
     egs_app -i slab.egsinp
     egs_view slab.egsinp slab.ptracks
     ```
-
-
-
-
-
-    
 
