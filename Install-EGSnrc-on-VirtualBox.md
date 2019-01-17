@@ -188,15 +188,12 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 
     If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above, and compile any individual application you want to use later on by going to the application directory and issuing the `make` command.
 
-4. **Important:** edit the file `.bashrc` file in your home directory to add the 3 configuration text lines specified at the end of the configuration script. You can also do this in the terminal, with the following command (for a user name `expert`):
+4. **Important:** edit the file `.bashrc` file in your home directory to add the 3 configuration text lines specified at the end of the configuration script. For example, for user `expert` you would add the following lines at the **_bottom_** of the `~/.bashrc file`:
 
     ```
-    printf "\n
-    ### EGSnrc
     export EGS_HOME=/home/expert/EGSnrc/egs_home/
     export EGS_CONFIG=/home/expert/EGSnrc/HEN_HOUSE/specs/linux.conf
     source /home/expert/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
-    " >> ~/.bashrc
     ```
 
     Close the terminal window, and open a new one to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name).
