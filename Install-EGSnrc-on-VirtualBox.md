@@ -37,7 +37,7 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 
 **Note:** we opt here for the "Lubuntu" Linux (https://lubuntu.net/) virtual machine, but feel free to pick your favorite Linux flavor instead (and tweak these instructions accordingly). If you are new to Linux, stick to Lubuntu, so that you can follow these instructions exactly.
 
-1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/](https://lubuntu.net/downloads/). The file is about 2 GB in size, so it might take a little while...
+1. Download the `.iso` image file for the latest Lubuntu 64-bit linux distribution: [https://lubuntu.net/downloads/]. The file is about 2 GB in size, so it might take a little while...
 
 2. In VirtualBox, click on `New` to create a New virtual machine instance. Specify a name for this machine, choose the `Linux` type, and the `Ubuntu (64-bit)` version. Click `Next`.
     
@@ -129,7 +129,7 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
 The VirtualBox guest additions add software components (kernel modules) in your new Lubuntu guest OS to improve interactions between the virtual machine and the host system. While not strictly required, it is highly recommended.
 
-1. Depending on how VirtualBox was installed on your computer, you may be able to simply load the `.iso` disk image for these guest additions via `Devices > Insert Guest Additions CD image...`. Otherwise, download the `VBoxGuestAdditions_*.iso` file from (http://download.virtualbox.org/virtualbox/)[http://download.virtualbox.org/virtualbox/], inside the directory corresponding to your VirtualBox version; load it via the menu `Devices > Optical Drives > Choose disk image...`.
+1. Depending on how VirtualBox was installed on your computer, you may be able to simply load the `.iso` disk image for these guest additions via `Devices > Insert Guest Additions CD image...`. Otherwise, download the `VBoxGuestAdditions_*.iso` file from [http://download.virtualbox.org/virtualbox/], inside the directory corresponding to your VirtualBox version; load it via the menu `Devices > Optical Drives > Choose disk image...`.
 
 2. Open the file manager, navigate to the `VBOXADDITIONS` disk and open a terminal via `Tool > Open Terminal`.
 
