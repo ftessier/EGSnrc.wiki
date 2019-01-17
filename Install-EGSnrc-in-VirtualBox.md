@@ -201,7 +201,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     Close the terminal window, and open a new one to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/expert/EGSnrc/egs_home/` (or the equivalent for your user name).
 
 
-6. Compile the EGSnrc gui applications. Issue the following command in a terminal shell (takes a while, and don't worry about compiler warnings):
+6. Compile the EGSnrc gui applications. Issue the following commands in a terminal shell (takes a while, and don't worry about compiler warnings):
 
     ```
     export QTDIR=/usr/lib/qt5
