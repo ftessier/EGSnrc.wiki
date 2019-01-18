@@ -22,7 +22,7 @@ Inevitably, a virtual machine installation also suffers a few drawbacks:
 
 Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
 
-1. Install VirtualBox on the host computer
+1. Install VirtualBox
 2. Create a Linux Virtual Machine
 3. Install a Linux distribution
 4. Install the VirtualBox guest additions
@@ -30,7 +30,7 @@ Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
 
 Apart from the time required to download files, the entire installation process takes about 20 minutes on a modern computer.
 
-## 1. Install VirtualBox on the computer
+## 1. Install VirtualBox
 
 Download the latest VirtualBox installer for your computer from https://www.virtualbox.org/ and follow the corresponding installation instructions. You should at this point be able to launch the VirtualBox program.
 
