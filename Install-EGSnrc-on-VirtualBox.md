@@ -47,7 +47,7 @@ Download the latest VirtualBox installer for your computer from https://www.virt
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-01.png" width="400">
 
 
-3. Specify the amount of virtual RAM, say 4096 MB (4 GB), but adjust according to the amount of physical RAM in your computer. Click `Next`.
+3. Specify the amount of virtual RAM, say 4096 MB (4 GB), or whatever makes sense given the amount of physical RAM in your computer. Click `Next`.
     
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-02.png" width="400">
 
