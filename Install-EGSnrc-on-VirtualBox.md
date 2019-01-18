@@ -36,7 +36,7 @@ Download the latest VirtualBox installer for your computer from https://www.virt
 
 **macOS High Sierra:** VirtualBox might fail to install properly, or once a virtual machine is created and booted it might fail with the error `Kernel driver not installed (rc=-1908)`. This occurs because the Oracle VirtualBox macOS kernel extension has not been approved officially yet, following a security policy update by Apple in High Sierra. You may solve this problem by allowing the kernel extension from Oracle via `System Preferences > Security & Privacy [General]`. See [Technical Note TN2459](https://developer.apple.com/library/archive/technotes/tn2459/_index.html) from Apple for details.
 
-## 2. Create a Linux Virtual Machine
+## 2. Create a Linux virtual machine
 
 **Note:** we opt here for the "Lubuntu" Linux (https://lubuntu.net/) virtual machine, but feel free to pick your favorite Linux flavor instead (and tweak these instructions accordingly). If you are new to Linux, stick to Lubuntu, so that you can follow these instructions exactly.
 
