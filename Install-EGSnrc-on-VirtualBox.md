@@ -169,10 +169,12 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 At this point you have a basic Lubuntu Linux system, and you can follow the instructions to [[Install EGSnrc on Linux|Install EGSnrc on Linux]] as usual. For completeness we provide below detailed step for quick installation on a Lubuntu base system.
 
-1. Open a terminal (`Ctrl`+`Alt`+`T`) and issue the following command to install the pre-requisite software:
+1. Open a terminal (`Ctrl`+`Alt`+`T`) and issue the following commands to install the pre-requisite software, and some optional ones:
 
     ```
-    sudo apt -y install git gcc gfortran make tk grace libmotif-dev qt5-default imagej kate expect
+    sudo apt -y install git gcc gfortran make tk expect
+    sudo apt -y install libmotif-dev qt5-default 
+    sudo apt -y install imagej kate
     ``` 
 
 2. Clone the EGSnrc repository and checkout the `develop` branch, with the following commands:
