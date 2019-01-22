@@ -152,16 +152,16 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 6. **Optional:** create a _shared folder_ in your virtual machine, a convenient way to access files on the host OS from within the guest OS. Add a shared folder via `Devices > Shared Folders > Shared Folder Settings...`: click on the folder with a `+` sign, specify the path of the folder on the _host OS_, then a folder name for the share, say `myshare`. If you want a permanent share, across reboots, do the same thing while the virtual machine is powered off.
 
-    Open a terminal (`Ctrl`+`Alt`+`T`) and create a new directory as a mount point for this share, e.g., `mkdir /home/myusername/shared`. Mount the shared folder with the command:
+    Open a terminal (`Ctrl`+`Alt`+`T`) and create a new directory as a mount point for this share, e.g., `mkdir ~/shared`. Mount the shared folder with the command (replace `yourname` with the login name you picked earlier):
 
     ```
-    sudo mount -t vboxsf myshare /home/myusername/shared
+    sudo mount -t vboxsf myshare /home/yourname/shared
     ```
 
-    where `myshare` is the label you specified and `shared` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry in the `/etc/fstab` file in your virtual machine:
+    where `myshare` is the label you specified and `shared` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry in the `/etc/fstab` file in your virtual machine (replace `yourname` with the login name you picked earlier):
 
     ```
-    myshare   /home/myusername/shared   vboxsf   defaults  0   0
+    myshare   /home/yourname/shared   vboxsf   defaults  0   0
     ````
 
 
@@ -193,7 +193,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 
     For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above, and compile any individual application you want to use later on by going to the application directory and issuing the `make` command. If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. 
 
-4. **Important:** edit the text file `.bashrc` in your home directory to add the 3 configuration text lines specified at the end of the configuration script (for editing you can use `Application menu > Accessories > FeatherPad`, or `Kate`). For example, for user `myusername` you would add the following lines at the **_bottom_** of the `~/.bashrc file`:
+4. **Important:** edit the text file `.bashrc` in your home directory to add the 3 configuration text lines specified at the end of the configuration script (for editing you can use `Application menu > Accessories > FeatherPad`, or `Kate`):
 
     ```
     export EGS_HOME=~/EGSnrc/egs_home/
@@ -201,7 +201,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     source ~/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
     ```
 
-    Close the terminal window, and open a new one (`Ctrl`+`Alt`+`T`) to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/myusername/EGSnrc/egs_home/` (or the equivalent for the user name you picked).
+    Close the terminal window, and open a new one (`Ctrl`+`Alt`+`T`) to ensure that the definitions above are loaded. You can verify that is the case with `echo $EGS_HOME`, which should return the string `/home/yourname/EGSnrc/egs_home/` (where `yourname` is your chosen login name).
 
 
 5. Compile the EGSnrc gui applications: issue the following commands in the terminal (takes a while, and don't worry about compiler warnings):
