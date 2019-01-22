@@ -107,7 +107,7 @@ At this point you have what amounts to a "bare metal" machine, i.e., the specifi
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-13.png" width="400">
 
-7. Specify your name, a login name, a name for the computer, and your password. Optionally you can select to login automatically when the virtual machine is booted, which is convenient if you are the only one with access to this virtual machine. Click `Next`.
+7. Specify your name, a user name, a name for the computer, and your password. **In the rest of these instructions, we will assume the login name is `myusername` and that the computer name is `myvbox`.** Optionally you can select to login automatically when the virtual machine is booted, which is convenient if you are the only one with access to this virtual machine. Click `Next`.
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-14.png" width="400">
 
