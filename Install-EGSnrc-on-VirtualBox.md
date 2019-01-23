@@ -152,13 +152,13 @@ The VirtualBox guest additions add software components (kernel modules) in your 
 
 6. **Optional:** create a _shared folder_ in your virtual machine, a convenient way to access files on the host OS from within the guest OS. Add a shared folder via `Devices > Shared Folders > Shared Folder Settings...`: click on the folder with a `+` sign, specify the path of the folder on the _host OS_, then a folder name for the share, say `myshare`. If you want a permanent share, across reboots, do the same thing while the virtual machine is powered off.
 
-    Open a terminal (`Ctrl`+`Alt`+`T`) and create a new directory as a mount point for this share, e.g., `mkdir ~/shared`. Mount the shared folder with the command (replace `yourname` with the login name you picked earlier):
+    Open a terminal (`Ctrl`+`Alt`+`T`) and create a new directory as a mount point for this share, e.g., `mkdir ~/shared` (the `~` character is shorthand for your home directory path). Mount the shared folder with the command:
 
     ```
-    sudo mount -t vboxsf myshare /home/yourname/shared
+    sudo mount -t vboxsf myshare ~/shared
     ```
 
-    where `myshare` is the label you specified and `shared` is the directory you just created: you should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry in the `/etc/fstab` file in your virtual machine (replace `yourname` with the login name you picked earlier):
+    where `myshare` is the label you specified earlier in shared folder settings, while `shared` is the directory you just created. You should now see your host files in this directory. You can unmount the shared folder with `sudo umount myshare`. If you want this shared folder to be mounted automatically at boot time, add a corresponding entry in the `/etc/fstab` file in your virtual machine (replace `yourname` with the login name you picked earlier!):
 
     ```
     myshare   /home/yourname/shared   vboxsf   defaults  0   0
