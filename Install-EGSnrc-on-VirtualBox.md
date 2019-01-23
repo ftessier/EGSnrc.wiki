@@ -67,7 +67,7 @@ Download the latest VirtualBox installer for your computer from https://www.virt
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-05.png" width="400">
 
 
-7. Specify a name and location for the virtual disk image file, as well as the maximum disk size, say 32 GB. Click `Create`.
+7. Specify a name and location for the virtual disk image file, as well as the maximum disk size, say 32 GB (keep in mind that the Lubuntu OS itself requires almost 10 GB). Click `Create`.
     
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-06.png" width="400">
 
