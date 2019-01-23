@@ -1,5 +1,5 @@
 ### **Introduction**
-* [[What is EGSnrc? | What is EGSnrc ?]]
+* [[What is EGSnrc | What is EGSnrc ]]
 * [[Release notes]]
 * [Documentation](https://nrc-cnrc.github.io/EGSnrc/)
 * [[Licence]]
