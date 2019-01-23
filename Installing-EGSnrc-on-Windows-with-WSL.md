@@ -1,5 +1,7 @@
 ## Overview (In progress...)
 
+EGSnrc can also be installed on the Windows Subsystem for Linux (WSL). The Windows Subsystem for Linux lets developers run a native GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a virtual machine.
+
 To build Qt GUIs
 - export QTDIR=/usr/lib/x86_64-linux-gnu/qt5/
 
