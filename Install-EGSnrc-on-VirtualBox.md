@@ -15,7 +15,7 @@ This EGSnrc installation method affords many advantages:
 
 Inevitably, a virtual machine installation also suffers drawbacks:
 
-- incurs a computing performance hit
+- incurs a computing performance penalty
 - limits the number of virtual cpus to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) features 16 threads, but only 8 physical cores (2 threads per core). Hence only 8 cpus are available to the guest OS).
 - requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc proper)
 
