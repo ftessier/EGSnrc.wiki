@@ -1,9 +1,11 @@
 ## Overview (In progress...)
 
+To build Qt GUIs
+- export QTDIR=/usr/lib/x86_64-linux-gnu/qt5/
+
 To run GUIs
 - install an X server (XMing)
 - export DISPLAY=:0
-
 
 A reliable way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (a _guest_ OS) on your physical machine (the _host_ OS). The following instructions will guide you through the required steps using the free VirtualBox software (https://www.virtualbox.org/).
 
