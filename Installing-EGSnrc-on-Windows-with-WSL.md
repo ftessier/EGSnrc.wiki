@@ -1,8 +1,17 @@
 ## Overview (In progress...)
 
-EGSnrc can also be installed on the Windows Subsystem for Linux (WSL). WSL lets developers run a native GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a virtual machine. This program is available on Windows 10 and Windows Server 1709 and later.
+EGSnrc can be installed in its native GNU/Linux environment via the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) (WSL) on [Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and [Windows Server](https://docs.microsoft.com/en-us/windows/wsl/install-on-server) 1709 and later. WSL lets developers run a native Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a virtual machine. The following instructions will guide you through the required steps to get EGSnrc running on WSL.
 
 WSL requires fewer resources (CPU, memory, and storage) than a full virtual machine. WSL also allows you to run Linux command-line tools and apps alongside your Windows command-line, desktop and store apps, and to access your Windows files from within Linux. This enables you to use Windows apps and Linux command-line tools on the same set of files if you wish.
+
+This EGSnrc installation method affords many advantages:
+
+- quickly install EGSnrc in a fail-safe way
+- dodge installation issues on macOS or Windows
+- enjoy a consistent EGSnrc experience across different computing platforms
+- shelter your working copy against changes in the host OS
+- install on a system with limited administration rights
+- practice before installing on your main Linux system
 
 To build Qt GUIs
 - export QTDIR=/usr/lib/x86_64-linux-gnu/qt5/
@@ -10,26 +19,6 @@ To build Qt GUIs
 To run GUIs
 - install an X server (XMing)
 - export DISPLAY=:0
-
-A reliable way to install EGSnrc in its native GNU/Linux environment is to create a Linux virtual machine (a _guest_ OS) on your physical machine (the _host_ OS). The following instructions will guide you through the required steps using the free VirtualBox software (https://www.virtualbox.org/).
-
-This EGSnrc installation method affords many advantages:
-
-- install on any computer that can run the VirtualBox software 
-- quickly install EGSnrc in a fail-safe way
-- dodge installation issues on macOS or Windows
-- enjoy a consistent EGSnrc experience across different computing platforms
-- create a portable installation on a USB storage device
-- shelter your working copy against changes in the host OS
-- install on a system with limited administration rights
-- practice before installing on your main Linux system
-
-Inevitably, a virtual machine installation also suffers drawbacks:
-
-- incurs a computing performance penalty
-- limits the number of virtual cpus to the number of _physical_ cores in the host computer. For example, the [Intel Core i9-9900K](https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-9900k.html) features 16 threads, but only 8 physical cores (2 threads per core). Hence only 8 cpus are available to the guest OS).
-- requires at least 10 GB of disk space (compared to about 200 MB for EGSnrc proper)
-
 
 Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
 
