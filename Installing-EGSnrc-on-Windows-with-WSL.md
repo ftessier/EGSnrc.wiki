@@ -13,6 +13,15 @@ This EGSnrc installation method affords many advantages:
 - install on a system with limited administration rights
 - practice before installing on your main Linux system
 
+Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
+
+1. Enable the optional feature for WSL
+2. Install an available Linux distribution
+3. Install EGSnrc
+4. Install an X server ([XMing](http://www.straightrunning.com/XmingNotes/) or [VcXsrv](https://sourceforge.net/projects/vcxsrv/))
+
+Apart from the time required to download files, the entire installation process takes about 20 minutes on a modern computer.
+
 To build Qt GUIs
 - export QTDIR=/usr/lib/x86_64-linux-gnu/qt5/
 
@@ -20,15 +29,7 @@ To run GUIs
 - install an X server (XMing)
 - export DISPLAY=:0
 
-Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
 
-1. Install VirtualBox
-2. Create a Linux virtual machine
-3. Install a Linux distribution
-4. Install the VirtualBox guest additions
-5. Install EGSnrc
-
-Apart from the time required to download files, the entire installation process takes about 20 minutes on a modern computer.
 
 ## 1. Install VirtualBox
 
