@@ -15,12 +15,11 @@ This EGSnrc installation method affords many advantages:
 
 The following instructions will guide you through the required steps to get EGSnrc running on WSL.
 
-Installing EGSnrc in a WSL Linux system involves 5 steps:
+Installing EGSnrc in a WSL Linux system involves 3 steps:
 
 1. Enable WSL 
 2. Install an available Linux distribution
 3. Install EGSnrc
-4. Install an X server ([XMing](http://www.straightrunning.com/XmingNotes/) or [VcXsrv](https://sourceforge.net/projects/vcxsrv/)) to run the GUIs
 
 Apart from the time required to download files, the entire installation process takes about 20 minutes on a modern computer.
 
@@ -81,12 +80,20 @@ At this point you have a basic Linux system, and you can follow the instructions
     cd ~/EGSnrc/HEN_HOUSE/egs++/view/ && make --quiet --print-directory
     cd ~/EGSnrc
     ```
-5. To run GUIs
-- install an X server (XMing)
-- export DISPLAY=:0
+5. To run GUIs from bash
+
+- Install an X server ([XMing](http://www.straightrunning.com/XmingNotes/) or [VcXsrv](https://sourceforge.net/projects/vcxsrv/))
+- Set environment variable DISPLAY temporarily by issuing the command 
+
+  `export DISPLAY=:0`
+
+  or add the above line to your .bashrc file for a permanent definition
 
 6. To access same EGSnrc repository on Windows and Linux
-- Create symbolic link /home/your_user_name/EGSnrc -> /mnt/c/users/your_user_name/EGSnrc
+
+    ```
+   Create symbolic link `/home/your_user_name/EGSnrc -> /mnt/c/users/your_user_name/EGSnrc`
+    ```
 
 7. Run a sample `egs_app` simulation of a 20 MeV electron pencil beam impinging on a 1 cm thick water slab, and display the geometry and some particle tracks with the `egs_view` utility:
 
@@ -99,4 +106,4 @@ At this point you have a basic Linux system, and you can follow the instructions
 
     <img src="https://github.com/nrc-cnrc/EGSnrc/wiki/images/egs-virtualbox-30.png" width="400">
 
-7. Congratulations, you are done, enjoy your fresh EGSnrc installation! Again, you might want to take a snapshot of your virtual machine at this point to be able to revert to or clone this machine state later on.
+### Congratulations, you are done, enjoy your fresh EGSnrc installation!
