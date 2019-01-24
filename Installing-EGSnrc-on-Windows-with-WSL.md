@@ -1,6 +1,6 @@
 ## Overview (In progress...)
 
-EGSnrc can be installed in its native GNU/Linux environment via the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) (WSL) on [Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and [Windows Server](https://docs.microsoft.com/en-us/windows/wsl/install-on-server) 1709 and later. WSL lets developers run a native Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a virtual machine. The following instructions will guide you through the required steps to get EGSnrc running on WSL.
+EGSnrc can be installed in its native GNU/Linux environment via the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) (WSL) on Windows 10 or Windows Server 1709 and later. WSL lets developers run a native Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a virtual machine. The following instructions will guide you through the required steps to get EGSnrc running on WSL.
 
 WSL requires fewer resources (CPU, memory, and storage) than a full virtual machine. WSL also allows you to run Linux command-line tools and apps alongside your Windows command-line, desktop and store apps, and to access your Windows files from within Linux. This enables you to use Windows apps and Linux command-line tools on the same set of files if you wish.
 
@@ -13,12 +13,11 @@ This EGSnrc installation method affords many advantages:
 - install on a system with limited administration rights
 - practice before installing on your main Linux system
 
-Installing EGSnrc in a VirtualBox guest Linux system involves 5 steps:
+Installing EGSnrc in a WSL Linux system involves 5 steps:
 
-1. Enable the optional feature for WSL
-2. Install an available Linux distribution
+1. Enable WSL and install an available Linux distribution on [Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Windows Server](https://docs.microsoft.com/en-us/windows/wsl/install-on-server)
 3. Install EGSnrc
-4. Install an X server ([XMing](http://www.straightrunning.com/XmingNotes/) or [VcXsrv](https://sourceforge.net/projects/vcxsrv/))
+4. Install an X server ([XMing](http://www.straightrunning.com/XmingNotes/) or [VcXsrv](https://sourceforge.net/projects/vcxsrv/)) to run the GUIs
 
 Apart from the time required to download files, the entire installation process takes about 20 minutes on a modern computer.
 
@@ -29,7 +28,8 @@ To run GUIs
 - install an X server (XMing)
 - export DISPLAY=:0
 
-
+To access same EGSnrc repository on Windows and Linux
+- Create symbolic link /home/your_user_name/EGSnrc -> /mnt/c/users/your_user_name/EGSnrc
 
 ## 1. Install VirtualBox
 
