@@ -11,8 +11,15 @@ Listed below are the most notable changes introduced in the development branch s
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
-| Update the egs_view GUI <br/> [459d38f](https://github.com/nrc-cnrc/EGSnrc/commit/459d38f)
-| Add radiative splitting ausgab object <br/> #91a8363 PR #472
+| [#415](https://github.com/nrc-cnrc/EGSnrc/pull/415), [#426](https://github.com/nrc-cnrc/EGSnrc/pull/426) Limit vacuum step size in magnetic field
+| [#417](https://github.com/nrc-cnrc/EGSnrc/pull/417) Add Qt5 support to all Qt GUIs
+| [#427](https://github.com/nrc-cnrc/EGSnrc/pull/427), [#476](https://github.com/nrc-cnrc/EGSnrc/pull/476) Update the egs_view GUI
+| [#472](https://github.com/nrc-cnrc/EGSnrc/pull/472) Add radiative splitting ausgab object
+| [#428](https://github.com/nrc-cnrc/EGSnrc/pull/428) Add a getting-started manual
+| [#407](https://github.com/nrc-cnrc/EGSnrc/pull/407) Add support for fish shell in linux
+| [#444](https://github.com/nrc-cnrc/EGSnrc/pull/444) Add distribution tools to a new `admin` branch
+| [#457](https://github.com/nrc-cnrc/EGSnrc/pull/457) Fix parallel egs++ runs with BEAMnrc shared library source that uses a phase space
+
 
 ### EGSnrc 2018
 
