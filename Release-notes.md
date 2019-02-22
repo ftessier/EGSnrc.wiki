@@ -11,7 +11,8 @@ Listed below are the most notable changes introduced in the development branch s
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
-
+| Update the egs_view GUI <br/> [459d38f](https://github.com/nrc-cnrc/EGSnrc/commit/459d38f)
+| Add radiative splitting ausgab object <br/> #91a8363 PR #472
 
 ### EGSnrc 2018
 
@@ -34,6 +35,8 @@ Listed below are the most notable changes introduced in EGSnrc 2018. For detaile
 | Fix angular sampling in egs++ isotropic sources <br /> [ef7b54c](https://github.com/nrc-cnrc/EGSnrc/commit/ef7b54c)
 | Fix density for RW-1 material <br /> [494daf9](https://github.com/nrc-cnrc/EGSnrc/commit/494daf9)
 | Add .3ddose output to egs++ dose scoring object <br /> [7e5bf07](https://github.com/nrc-cnrc/EGSnrc/commit/7e5bf07)
+| Improve cavity fluence calculation <br /> [de1717c](https://github.com/nrc-cnrc/EGSnrc/commit/de1717c)
+| Fix egs++ particle tracks crash on Windows 10 <br /> [dc5c53c](https://github.com/nrc-cnrc/EGSnrc/commit/dc5c53c)
 
 ### EGSnrc 2017
 
