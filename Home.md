@@ -28,6 +28,7 @@
 * [[Compiling documentation manuals]]
 
 ### **Git**
+* [[Learning git]]
 * [[Tips and tricks]]
 * [[Branches]]
 * [[Remotes]]
