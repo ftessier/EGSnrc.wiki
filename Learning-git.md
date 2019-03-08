@@ -1,4 +1,4 @@
-Here are some resource if your are new to the `git` version control software and what to get started using it:
+Here are some resource if your are new to the `git` version control software and you want to understand what it is and start using it:
 
 - Meidum.com: [Getting started with Git and GitHub](https://towardsdatascience.com/getting-started-with-git-and-github-6fcd0f2d4ac6)
 - Atlassian tutorial: [Getting Git right](https://www.atlassian.com/git)
