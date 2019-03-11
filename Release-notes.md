@@ -9,22 +9,37 @@
 
 Listed below are the most notable changes introduced in the development branch since the 2018 release. For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
-| Changes and corresponding pull requests
+| EGSnrc Core
 |:------------------------------------------------------------
 | [#415](https://github.com/nrc-cnrc/EGSnrc/pull/415), [#426](https://github.com/nrc-cnrc/EGSnrc/pull/426) Limit vacuum step size in magnetic field
+
+| GUIs
+|:------------------------------------------------------------
 | [#417](https://github.com/nrc-cnrc/EGSnrc/pull/417) Add Qt5 support to all Qt GUIs
 | [#427](https://github.com/nrc-cnrc/EGSnrc/pull/427), [#476](https://github.com/nrc-cnrc/EGSnrc/pull/476) Update the egs_view GUI
+
+| egs++
+|:------------------------------------------------------------
 | [#472](https://github.com/nrc-cnrc/EGSnrc/pull/472) Add radiative splitting ausgab object
-| [#407](https://github.com/nrc-cnrc/EGSnrc/pull/407) Add support for fish shell in linux
-| [#444](https://github.com/nrc-cnrc/EGSnrc/pull/444) Add distribution tools to a new `admin` branch
 | [#457](https://github.com/nrc-cnrc/EGSnrc/pull/457), [#352](https://github.com/nrc-cnrc/EGSnrc/pull/352) Fix egs++ beam source bugs
-| [#428](https://github.com/nrc-cnrc/EGSnrc/pull/428) Add a getting-started manual
 | [#454](https://github.com/nrc-cnrc/EGSnrc/pull/454) Fix tutor7pp ausgab and output bugs
-| [#455](https://github.com/nrc-cnrc/EGSnrc/pull/455), [#484](https://github.com/nrc-cnrc/EGSnrc/pull/484) Numerous SYNCHDMLC improvements
-| [#432](https://github.com/nrc-cnrc/EGSnrc/pull/432) Change -ffast-math to -mtune=native
 | [#308](https://github.com/nrc-cnrc/EGSnrc/pull/308) Add egs++ dynamic motion of beam source (EGS_DynamicSource)
 | [#418](https://github.com/nrc-cnrc/EGSnrc/pull/418) Add egs++ phase-space scoring, the egs_phsp_scoring ausgab object
-| [#386](https://github.com/nrc-cnrc/EGSnrc/pull/386) Radionuclide source improvements
+| [#386](https://github.com/nrc-cnrc/EGSnrc/pull/386), [#496](https://github.com/nrc-cnrc/EGSnrc/pull/496) Radionuclide source improvements
+| [#481](https://github.com/nrc-cnrc/EGSnrc/pull/481) Add the egs_app template application
+| [#462](https://github.com/nrc-cnrc/EGSnrc/pull/462) Fix a number of geometry errors
+
+| BEAMnrc & DOSXYZnrc
+|:------------------------------------------------------------
+| [#455](https://github.com/nrc-cnrc/EGSnrc/pull/455), [#484](https://github.com/nrc-cnrc/EGSnrc/pull/484), [#519](https://github.com/nrc-cnrc/EGSnrc/pull/519) Numerous SYNCHDMLC and DYNVMLC improvements
+
+| Miscellaneous
+|:------------------------------------------------------------
+| [#407](https://github.com/nrc-cnrc/EGSnrc/pull/407) Add support for fish shell in linux
+| [#444](https://github.com/nrc-cnrc/EGSnrc/pull/444) Add distribution tools to a new `admin` branch
+| [#428](https://github.com/nrc-cnrc/EGSnrc/pull/428) Add a getting-started manual
+| [#432](https://github.com/nrc-cnrc/EGSnrc/pull/432) Change -ffast-math to -mtune=native
+| [#508](https://github.com/nrc-cnrc/EGSnrc/pull/508) Fix parallel runs on Windows
 
 
 ### EGSnrc 2018
