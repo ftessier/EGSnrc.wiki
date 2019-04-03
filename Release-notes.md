@@ -12,6 +12,7 @@ Listed below are the most notable changes introduced in the development branch s
 | EGSnrc Core
 |:------------------------------------------------------------
 | [#415](https://github.com/nrc-cnrc/EGSnrc/pull/415), [#426](https://github.com/nrc-cnrc/EGSnrc/pull/426) Limit vacuum step size in magnetic field
+| [#211](https://github.com/nrc-cnrc/EGSnrc/pull/211) Enhanced EM-field transport (disabled by default)
 
 | GUIs
 |:------------------------------------------------------------
@@ -25,7 +26,7 @@ Listed below are the most notable changes introduced in the development branch s
 | [#454](https://github.com/nrc-cnrc/EGSnrc/pull/454) Fix tutor7pp ausgab and output bugs
 | [#308](https://github.com/nrc-cnrc/EGSnrc/pull/308) Add egs++ dynamic motion of beam source (EGS_DynamicSource)
 | [#418](https://github.com/nrc-cnrc/EGSnrc/pull/418) Add egs++ phase-space scoring, the egs_phsp_scoring ausgab object
-| [#386](https://github.com/nrc-cnrc/EGSnrc/pull/386), [#496](https://github.com/nrc-cnrc/EGSnrc/pull/496) Radionuclide source improvements
+| [#386](https://github.com/nrc-cnrc/EGSnrc/pull/386), [#496](https://github.com/nrc-cnrc/EGSnrc/pull/496), [#521](https://github.com/nrc-cnrc/EGSnrc/pull/521) Radionuclide source improvements
 | [#481](https://github.com/nrc-cnrc/EGSnrc/pull/481) Add the egs_app template application
 | [#462](https://github.com/nrc-cnrc/EGSnrc/pull/462) Fix a number of geometry errors
 
