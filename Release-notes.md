@@ -1,11 +1,18 @@
 ### Releases
 
 - [Since last release](#since-last-release)
+- [EGSnrc 2019](#egsnrc-2019)
 - [EGSnrc 2018](#egsnrc-2018)
 - [EGSnrc 2017](#egsnrc-2017)
 - [EGSnrc 2016](#egsnrc-2016)
 
+
 ### Since last release
+
+Listed below are the most notable changes introduced in the development branch since the [2019 release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+
+
+### EGSnrc 2019
 
 Listed below are the most notable changes introduced in the development branch since the 2018 release. For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
