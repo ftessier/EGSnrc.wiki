@@ -110,7 +110,7 @@ Make sure to install EGSnrc in a short path (e.g. C:/EGSnrc), due to 80 characte
 Once you have the EGSnrc source code on your computer, you must configure EGSnrc for your particular operating system and software environment, using the configuration GUI:
 
 
-1. Download the `EGSnrc-configure-windows.exe` executable from the latest [release](https://github.com/nrc-cnrc/EGSnrc/releases/latest)
+1. Download the `EGSnrc-configure-windows.exe` executable from the latest release on the [release page](https://github.com/nrc-cnrc/EGSnrc/releases)
 [[/images/egs_win_install_9.png]]
 2. Launch the installer: `./EGSnrc-configure-windows.exe`
 [[/images/egs_win_install_10.png]]
