@@ -15,11 +15,12 @@ Listed below are the most notable changes introduced in the development branch s
 |:------------------------------------------------------------
 | [#503](https://github.com/nrc-cnrc/EGSnrc/pull/503) Fix search delimiters in medium data file
 | [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array defaults, decrease EPSEMFP
-| [#536](https://github.com/nrc-cnrc/EGSnrc/pull/536) Minor bug fixes
+| [#536](https://github.com/nrc-cnrc/EGSnrc/pull/536) Fix an infinite loop that could rarely occur during annihilation
 
 | GUIs
 |:------------------------------------------------------------
 | [#568](https://github.com/nrc-cnrc/EGSnrc/pull/568) Fix egs_view crash when viewing tracks in Windows
+| [#545](https://github.com/nrc-cnrc/EGSnrc/pull/545) Remove IPARALLEL and PARNUM options from dosxyz_gui
 
 | egs++
 |:------------------------------------------------------------
@@ -33,7 +34,6 @@ Listed below are the most notable changes introduced in the development branch s
 | [#520](https://github.com/nrc-cnrc/EGSnrc/pull/520) Fix check on WRAILBOT for TARGET leaves
 | [#514](https://github.com/nrc-cnrc/EGSnrc/pull/514) Allow odd no. of TARGET/ISOCENTER leaves in SYNCHDMLC
 | [#539](https://github.com/nrc-cnrc/EGSnrc/pull/539) Fix minor bug with SYNC CMs
-| [#545](https://github.com/nrc-cnrc/EGSnrc/pull/545) Minor bug fixes
 
 | Miscellaneous
 |:------------------------------------------------------------
