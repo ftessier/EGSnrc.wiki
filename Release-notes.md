@@ -9,8 +9,44 @@
 
 ### Since last release
 
-Listed below are the most notable changes introduced in the development branch since the [2019 release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+Listed below are the most notable changes introduced in the development branch since the [2019a release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
+| EGSnrc Core
+|:------------------------------------------------------------
+| [#503](https://github.com/nrc-cnrc/EGSnrc/pull/503) Fix search delimiters in medium data file
+| [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array defaults, decrease EPSEMFP
+| [#536](https://github.com/nrc-cnrc/EGSnrc/pull/536) Minor bug fixes
+
+| GUIs
+|:------------------------------------------------------------
+| [#568](https://github.com/nrc-cnrc/EGSnrc/pull/568) Fix egs_view crash when viewing tracks in Windows
+
+| egs++
+|:------------------------------------------------------------
+| [#550](https://github.com/nrc-cnrc/EGSnrc/pull/550) Add KERMA calculating application, egs_kerma
+| [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) More robust rotation checking in egs++ transformations
+| [#518](https://github.com/nrc-cnrc/EGSnrc/pull/518) Fix a few compiler warnings
+| [#559](https://github.com/nrc-cnrc/EGSnrc/pull/559), [#532](https://github.com/nrc-cnrc/EGSnrc/pull/532) Minor bug fixes
+
+| BEAMnrc & DOSXYZnrc
+|:------------------------------------------------------------
+| [#520](https://github.com/nrc-cnrc/EGSnrc/pull/520) Fix check on WRAILBOT for TARGET leaves
+| [#514](https://github.com/nrc-cnrc/EGSnrc/pull/514) Allow odd no. of TARGET/ISOCENTER leaves in SYNCHDMLC
+| [#539](https://github.com/nrc-cnrc/EGSnrc/pull/539) Fix minor bug with SYNC CMs
+| [#545](https://github.com/nrc-cnrc/EGSnrc/pull/545) Minor bug fixes
+
+| Miscellaneous
+|:------------------------------------------------------------
+| [#570](https://github.com/nrc-cnrc/EGSnrc/pull/570) Add Slurm support in parallel job submission script
+| [#552](https://github.com/nrc-cnrc/EGSnrc/pull/552) Update AGPL licence with most recent version
+
+
+### EGSnrc 2019a
+This release reverts a bug introduced in EGSnrc 2019, which may cause spurious geometry errors inside egs++ conestack geometries. Please see commit bce4233 for details.
+
+| egs++
+|:------------------------------------------------------------
+| [#534](https://github.com/nrc-cnrc/EGSnrc/pull/534) Revert "Avoid infinite loop in conestack geometry"
 
 ### EGSnrc 2019
 
