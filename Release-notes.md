@@ -33,6 +33,8 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 | [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) More robust rotation checking in egs++ transformations
 | [#518](https://github.com/nrc-cnrc/EGSnrc/pull/518) Fix a few compiler warnings
 | [#559](https://github.com/nrc-cnrc/EGSnrc/pull/559), [#532](https://github.com/nrc-cnrc/EGSnrc/pull/532) Minor bug fixes
+| [#557](https://github.com/nrc-cnrc/EGSnrc/pull/557) Fix errors for prism and xyz in a cd geometry
+| [#103](https://github.com/nrc-cnrc/EGSnrc/pull/103) Add new egs++ geometries and shapes (created originally for [egs_brachy](https://physics.carleton.ca/clrp/egs_brachy))
 
 | BEAMnrc & DOSXYZnrc
 |:------------------------------------------------------------
