@@ -24,7 +24,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 
 | egs++
 |:------------------------------------------------------------
-| [#550](https://github.com/nrc-cnrc/EGSnrc/pull/550) Add KERMA calculating application, egs_kerma
+| [#550](https://github.com/nrc-cnrc/EGSnrc/pull/550) Add kerma calculating application, egs_kerma
 | [#103](https://github.com/nrc-cnrc/EGSnrc/pull/103) Add new egs++ geometries and shapes (created originally for [egs_brachy](https://physics.carleton.ca/clrp/egs_brachy))
 | [#557](https://github.com/nrc-cnrc/EGSnrc/pull/557) Fix sampling bugs for the alias table and source collections
 | [#531](https://github.com/nrc-cnrc/EGSnrc/pull/531) Fix errors for prism and xyz geometries in a cd geometry
