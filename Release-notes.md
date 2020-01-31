@@ -19,28 +19,30 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 | EGSnrc Core
 |:------------------------------------------------------------
 | [#503](https://github.com/nrc-cnrc/EGSnrc/pull/503) Fix search delimiters in medium data file
-| [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array defaults, decrease EPSEMFP
-| [#536](https://github.com/nrc-cnrc/EGSnrc/pull/536) Fix an infinite loop that could rarely occur during annihilation
+| [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array size defaults, decrease EPSEMFP (minimal electron mean free path)
+| [#536](https://github.com/nrc-cnrc/EGSnrc/pull/536) Fix an infinite loop that could occur (rarely) during annihilation
+
+| egs++
+|:------------------------------------------------------------
+| [#550](https://github.com/nrc-cnrc/EGSnrc/pull/550) Add KERMA calculating application, egs_kerma
+| [#103](https://github.com/nrc-cnrc/EGSnrc/pull/103) Add new egs++ geometries and shapes (created originally for [egs_brachy](https://physics.carleton.ca/clrp/egs_brachy))
+| [#557](https://github.com/nrc-cnrc/EGSnrc/pull/557) Fix sampling bugs for the alias table and source collections
+| [#531](https://github.com/nrc-cnrc/EGSnrc/pull/531) Fix errors for prism and xyz geometries in a cd geometry
+| [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) Guard identity matrix check against floating-point errors in egs++ transformations
+| [#518](https://github.com/nrc-cnrc/EGSnrc/pull/518) Fix a few compiler warnings
+| [#532](https://github.com/nrc-cnrc/EGSnrc/pull/532), [#559](https://github.com/nrc-cnrc/EGSnrc/pull/559) Fix Windows PowerShell issue with .exe extension
+
+| BEAMnrc & DOSXYZnrc
+|:------------------------------------------------------------
+| [#520](https://github.com/nrc-cnrc/EGSnrc/pull/520) Fix check on WRAILBOT for TARGET leaves
+| [#514](https://github.com/nrc-cnrc/EGSnrc/pull/514) Allow odd number of TARGET/ISOCENTER leaves in SYNCHDMLC
+| [#565](https://github.com/nrc-cnrc/EGSnrc/pull/565) Fix compilation error when BEAMnrc is compiled with EEMF macros
+| [#539](https://github.com/nrc-cnrc/EGSnrc/pull/539) Fix string comparison for synchronized CM names
 
 | GUIs
 |:------------------------------------------------------------
 | [#568](https://github.com/nrc-cnrc/EGSnrc/pull/568) Fix egs_view crash when viewing tracks in Windows
 | [#545](https://github.com/nrc-cnrc/EGSnrc/pull/545) Remove IPARALLEL and PARNUM options from dosxyz_gui
-
-| egs++
-|:------------------------------------------------------------
-| [#550](https://github.com/nrc-cnrc/EGSnrc/pull/550) Add KERMA calculating application, egs_kerma
-| [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) More robust rotation checking in egs++ transformations
-| [#518](https://github.com/nrc-cnrc/EGSnrc/pull/518) Fix a few compiler warnings
-| [#559](https://github.com/nrc-cnrc/EGSnrc/pull/559), [#532](https://github.com/nrc-cnrc/EGSnrc/pull/532) Minor bug fixes
-| [#557](https://github.com/nrc-cnrc/EGSnrc/pull/557) Fix errors for prism and xyz in a cd geometry
-| [#103](https://github.com/nrc-cnrc/EGSnrc/pull/103) Add new egs++ geometries and shapes (created originally for [egs_brachy](https://physics.carleton.ca/clrp/egs_brachy))
-
-| BEAMnrc & DOSXYZnrc
-|:------------------------------------------------------------
-| [#520](https://github.com/nrc-cnrc/EGSnrc/pull/520) Fix check on WRAILBOT for TARGET leaves
-| [#514](https://github.com/nrc-cnrc/EGSnrc/pull/514) Allow odd no. of TARGET/ISOCENTER leaves in SYNCHDMLC
-| [#539](https://github.com/nrc-cnrc/EGSnrc/pull/539) Fix minor bug with SYNC CMs
 
 | Miscellaneous
 |:------------------------------------------------------------
