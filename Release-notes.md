@@ -1,6 +1,7 @@
 ## Releases
 
 - [Since last release](#since-last-release)
+- [EGSnrc 2020](#egsnrc-2020)
 - [EGSnrc 2019](#egsnrc-2019)
 - [EGSnrc 2018](#egsnrc-2018)
 - [EGSnrc 2017](#egsnrc-2017)
