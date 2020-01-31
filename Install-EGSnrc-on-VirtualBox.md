@@ -177,7 +177,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
     sudo apt -y install imagej kate
     ``` 
 
-2. Clone the EGSnrc repository and checkout the `develop` branch, with the following commands:
+2. Clone the EGSnrc repository and (optionally) checkout the `develop` branch, with the following commands:
 
     ```
     git clone https://github.com/nrc-cnrc/EGSnrc.git
@@ -188,10 +188,10 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 3. Configure EGSnrc on your machine, using the default options, with the command:
 
     ```
-    HEN_HOUSE/scripts/configure.expect linux.conf 1
+    ./HEN_HOUSE/scripts/configure.expect linux.conf 1
     ```
 
-    For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above, and compile any individual application you want to use later on by going to the application directory and issuing the `make` command. If you want to enter different configuration options interactively, run `HEN_HOUSE/scripts/configure` instead. 
+    For a faster installation, you can skip the compilation of all EGSnrc applications by entering a `3` instead of `1` in the command above, and compile any individual application you want to use later on by going to the application directory and issuing the `make` command. If you want to enter different configuration options interactively, run `./HEN_HOUSE/scripts/configure` instead. 
 
 4. **Important:** edit the text file `.bashrc` in your home directory to add the 3 configuration text lines specified at the end of the configuration script (for editing you can use `Application menu > Accessories > FeatherPad`, or `Kate`):
 
