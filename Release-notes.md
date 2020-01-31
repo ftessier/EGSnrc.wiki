@@ -7,14 +7,14 @@
 - [EGSnrc 2016](#egsnrc-2016)
 
 
-### Since last release
+### Since the lastest release
 
-Listed below are the most notable changes introduced in the development branch since the [2020 release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in the terminal. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
 
 ### EGSnrc 2020
 
-Listed below are the most notable changes introduced in [EGSnrc 2020](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2020). For more detailed information, see [pull request #574](https://github.com/nrc-cnrc/EGSnrc/pull/574) or browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2020). You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed), or else use the command `git log v2020` in a local clone.
+Listed below are the most notable changes introduced in [EGSnrc 2020](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2020), released on 31 January 2020. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2020), or else use the command `git log v2020` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2020-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2020-01-31) preceding this release.
 
 | EGSnrc Core
 |:------------------------------------------------------------
@@ -57,7 +57,7 @@ This release reverts a bug introduced in EGSnrc 2019, which may cause spurious g
 
 ### EGSnrc 2019
 
-Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019). For more detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2019), or else use the command `git log v2019` in a local clone. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+created%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+created%3A%3C%3D2019-04-11) preceding this release.
+Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019), released on 11 April 2019. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2019), or else use the command `git log v2019` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aupdated+created%3A%3C%3D2019-04-11) preceding this release.
 
 
 | EGSnrc Core
@@ -96,9 +96,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2019](https://gi
 
 ### EGSnrc 2018
 
-Listed below are the most notable changes introduced in [EGSnrc 2018](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2018). For more detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2018), or else use the command `git log v2018` in a local clone. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+created%3A%3C%3D2018-04-18) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+created%3A%3C%3D2018-04-18) preceding this release.
-
-For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
+Listed below are the most notable changes introduced in [EGSnrc 2018](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2018), released on 18 April 2018. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2018), or else use the command `git log v2018` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2018-04-18) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aupdated+created%3A%3C%3D2018-04-18) preceding this release.
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
@@ -122,10 +120,7 @@ For more information on a particular commit, see the corresponding issue or pull
 
 ### EGSnrc 2017
 
-Listed below are the most notable changes introduced in [EGSnrc 2017](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2017). For more detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2017), or else use the command `git log v2017` in a local clone. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+created%3A%3C%3D2017-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+created%3A%3C%3D2017-01-31) preceding this release.
-
-
-Listed below are the most notable changes introduced in EGSnrc 2017. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). 
+Listed below are the most notable changes introduced in [EGSnrc 2017](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2017), released on 31 January 2017. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2017), or else use the command `git log v2017` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2017-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2017-01-31) preceding this release.
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
@@ -150,7 +145,7 @@ Listed below are the most notable changes introduced in EGSnrc 2017. For detaile
 
 ### EGSnrc 2016
 
-Listed below are some of the changes introduced in EGSnrc 2016 (since the 2013 release V4-2.4.0). For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. To review the bugs that are fixed in this release, see the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) or filter the commit history in a local clone, for example: `git log | grep Fix`.
+Listed below are the most notable changes introduced in [EGSnrc 2016](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2016), released on 21 January 2016. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2016), or else use the command `git log v2016` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2016-01-21) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2016-01-21) preceding this release.
 
 *The commit history of this release only goes back to June 2015, when EGSnrc was ported to the git revision control system.*
 
