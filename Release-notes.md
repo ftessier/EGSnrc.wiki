@@ -1,4 +1,4 @@
-### Releases
+## Releases
 
 - [Since last release](#since-last-release)
 - [EGSnrc 2019](#egsnrc-2019)
@@ -7,7 +7,7 @@
 - [EGSnrc 2016](#egsnrc-2016)
 
 
-### Since the lastest release
+## Since the lastest release
 
 Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the `develop` branch [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) or use the terminal command `git log develop`. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
@@ -48,7 +48,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 | [#570](https://github.com/nrc-cnrc/EGSnrc/pull/570) Add Slurm support in parallel job submission script
 
 
-### EGSnrc 2019a
+## EGSnrc 2019a
 
 Below is the change introduced in [EGSnrc 2019a](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019a), released on 8 May 2019. This release reverts a bug introduced in EGSnrc 2019, which may cause spurious geometry errors inside egs++ conestack geometries. For detailed information, see the corresponding pull request.
 
@@ -57,7 +57,7 @@ Below is the change introduced in [EGSnrc 2019a](https://github.com/nrc-cnrc/EGS
 | [#534](https://github.com/nrc-cnrc/EGSnrc/pull/534) Revert "Avoid infinite loop in conestack geometry"
 
 
-### EGSnrc 2019
+## EGSnrc 2019
 
 Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019), released on 11 April 2019. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2019) or use the terminal command `git log v2019`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2019-04-11).
 
@@ -95,7 +95,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2019](https://gi
 | [#508](https://github.com/nrc-cnrc/EGSnrc/pull/508) Fix parallel runs on Windows
 
 
-### EGSnrc 2018
+## EGSnrc 2018
 
 Listed below are the most notable changes introduced in [EGSnrc 2018](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2018), released on 18 April 2018. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2018) or use the terminal command `git log v2018`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2018-04-18) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2018-04-18).
 
@@ -119,7 +119,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2018](https://gi
 | Improve cavity fluence calculation <br /> [de1717c](https://github.com/nrc-cnrc/EGSnrc/commit/de1717c)
 | Fix egs++ particle tracks crash on Windows 10 <br /> [dc5c53c](https://github.com/nrc-cnrc/EGSnrc/commit/dc5c53c)
 
-### EGSnrc 2017
+## EGSnrc 2017
 
 Listed below are the most notable changes introduced in [EGSnrc 2017](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2017), released on 31 January 2017. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2017) or use the terminal command `git log v2017`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2017-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2017-01-31).
 
@@ -144,7 +144,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2017](https://gi
 | Fix and improve pegs4 and pegsless input <br/>  [1d0f21a](https://github.com/nrc-cnrc/EGSnrc/commit/1d0f21a), [4ba117b](https://github.com/nrc-cnrc/EGSnrc/commit/4ba117b), [94f66d6](https://github.com/nrc-cnrc/EGSnrc/commit/94f66d6), [b9d473e](https://github.com/nrc-cnrc/EGSnrc/commit/b9d473e), [20ff345](https://github.com/nrc-cnrc/EGSnrc/commit/20ff345)
 
 
-### EGSnrc 2016
+## EGSnrc 2016
 
 Listed below are the most notable changes introduced in [EGSnrc 2016](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2016), released on 21 January 2016. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2016) or use the terminal command `git log v2016`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2016-01-21) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2016-01-21).
 
