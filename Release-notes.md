@@ -28,7 +28,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 | [#103](https://github.com/nrc-cnrc/EGSnrc/pull/103) Add new egs++ geometries and shapes (created originally for [egs_brachy](https://physics.carleton.ca/clrp/egs_brachy))
 | [#557](https://github.com/nrc-cnrc/EGSnrc/pull/557) Fix sampling bugs for the alias table and source collections
 | [#531](https://github.com/nrc-cnrc/EGSnrc/pull/531) Fix errors for prism and xyz geometries in a cd geometry
-| [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) Guard identity matrix check against floating-point errors in egs++ transformations
+| [#525](https://github.com/nrc-cnrc/EGSnrc/pull/525) Guard against floating-point errors in identity matrix test
 | [#532](https://github.com/nrc-cnrc/EGSnrc/pull/532), [#559](https://github.com/nrc-cnrc/EGSnrc/pull/559) Fix Windows PowerShell issue with .exe extension
 
 | BEAMnrc & DOSXYZnrc
