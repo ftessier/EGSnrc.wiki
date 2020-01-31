@@ -12,7 +12,7 @@
 Listed below are the most notable changes introduced in the development branch since the [latest release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the `develop` branch [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) or use the terminal command `git log develop`. You may also review the current list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
 
 
-### EGSnrc 2020
+## EGSnrc 2020
 
 Listed below are the most notable changes introduced in [EGSnrc 2020](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2020), released on 31 January 2020. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2020) or use the terminal command `git log v2020`. You may also review the list of preceding [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2020-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2020-01-31).
 
