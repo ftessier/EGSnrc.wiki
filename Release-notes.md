@@ -9,7 +9,12 @@
 
 ### Since last release
 
-Listed below are the most notable changes introduced in the development branch since the [2019a release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+Listed below are the most notable changes introduced in the development branch since the [2020 release](https://github.com/nrc-cnrc/EGSnrc/releases). For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+
+
+### EGSnrc 2020
+
+Listed below are the most notable changes introduced in [EGSnrc 2020](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2020). For more detailed information, see [pull request #574](https://github.com/nrc-cnrc/EGSnrc/pull/574) or browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2020). You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed), or else use the command `git log v2020` in a local clone.
 
 | EGSnrc Core
 |:------------------------------------------------------------
@@ -42,15 +47,18 @@ Listed below are the most notable changes introduced in the development branch s
 
 
 ### EGSnrc 2019a
+
 This release reverts a bug introduced in EGSnrc 2019, which may cause spurious geometry errors inside egs++ conestack geometries. Please see commit bce4233 for details.
 
 | egs++
 |:------------------------------------------------------------
 | [#534](https://github.com/nrc-cnrc/EGSnrc/pull/534) Revert "Avoid infinite loop in conestack geometry"
 
+
 ### EGSnrc 2019
 
-Listed below are the most notable changes introduced in the development branch since the 2018 release. For detailed information, browse the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/develop) of the develop branch, or use the command `git log develop` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed).
+Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019). For more detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2019), or else use the command `git log v2019` in a local clone. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+created%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+created%3A%3C%3D2019-04-11) preceding this release.
+
 
 | EGSnrc Core
 |:------------------------------------------------------------
@@ -88,7 +96,9 @@ Listed below are the most notable changes introduced in the development branch s
 
 ### EGSnrc 2018
 
-Listed below are the most notable changes introduced in EGSnrc 2018. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
+Listed below are the most notable changes introduced in [EGSnrc 2018](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2018). For more detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2018), or else use the command `git log v2018` in a local clone. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+created%3A%3C%3D2018-04-18) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+created%3A%3C%3D2018-04-18) preceding this release.
+
+For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
@@ -112,7 +122,10 @@ Listed below are the most notable changes introduced in EGSnrc 2018. For detaile
 
 ### EGSnrc 2017
 
-Listed below are the most notable changes introduced in EGSnrc 2017. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). For more information on a particular commit, see the corresponding issue or pull request! After clicking on a commit below, a link to the pull request or issue may be referenced at the top of the page as "Fix #nnn" or "Merge #nnn".
+Listed below are the most notable changes introduced in [EGSnrc 2017](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2017). For more detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/tree/v2017), or else use the command `git log v2017` in a local clone. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+created%3A%3C%3D2017-01-31) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+created%3A%3C%3D2017-01-31) preceding this release.
+
+
+Listed below are the most notable changes introduced in EGSnrc 2017. For detailed information on all changes, see the [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/master) online, or use the command `git log` in a local clone. You may also review the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?q=is%3Aissue+is%3Aclosed) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed). 
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
