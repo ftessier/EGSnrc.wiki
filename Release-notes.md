@@ -96,7 +96,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2019](https://gi
 
 ### EGSnrc 2018
 
-Listed below are the most notable changes introduced in [EGSnrc 2018](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2018), released on 18 April 2018. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2018), or else use the command `git log v2018` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2018-04-18) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aupdated%3A%3C%3D2018-04-18) preceding this release.
+Listed below are the most notable changes introduced in [EGSnrc 2018](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2018), released on 18 April 2018. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2018), or else use the command `git log v2018` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2018-04-18) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2018-04-18) preceding this release.
 
 | Changes and corresponding commits
 |:------------------------------------------------------------
