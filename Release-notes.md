@@ -47,7 +47,6 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 | Miscellaneous
 |:------------------------------------------------------------
 | [#570](https://github.com/nrc-cnrc/EGSnrc/pull/570) Add Slurm support in parallel job submission script
-| [#552](https://github.com/nrc-cnrc/EGSnrc/pull/552) Update AGPL licence with most recent version
 
 
 ### EGSnrc 2019a
