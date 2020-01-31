@@ -57,7 +57,7 @@ This release reverts a bug introduced in EGSnrc 2019, which may cause spurious g
 
 ### EGSnrc 2019
 
-Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019), released on 11 April 2019. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2019), or else use the command `git log v2019` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aupdated%3A%3C%3D2019-04-11) preceding this release.
+Listed below are the most notable changes introduced in [EGSnrc 2019](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019), released on 11 April 2019. For detailed information, browse the corresponding [commit history](https://github.com/nrc-cnrc/EGSnrc/commits/v2019), or else use the command `git log v2019` in the terminal. You may also consult the list of [closed issues](https://github.com/nrc-cnrc/EGSnrc/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+updated%3A%3C%3D2019-04-11) and [closed pull requests](https://github.com/nrc-cnrc/EGSnrc/pulls?q=is%3Apr+is%3Aclosed+updated%3A%3C%3D2019-04-11) preceding this release.
 
 
 | EGSnrc Core
