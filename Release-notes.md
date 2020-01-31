@@ -18,7 +18,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 
 | EGSnrc Core
 |:------------------------------------------------------------
-| [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array size defaults, decrease EPSEMFP and EPSGMFP
+| [#547](https://github.com/nrc-cnrc/EGSnrc/pull/547) Increase array size defaults, decrease EPSEMFP and EPSGMFP to 1e-8 cm
 | [#503](https://github.com/nrc-cnrc/EGSnrc/pull/503) Fix search delimiters in medium data file
 | [#536](https://github.com/nrc-cnrc/EGSnrc/pull/536) Fix an infinite loop that could occur (rarely) during annihilation
 
