@@ -48,7 +48,7 @@ Listed below are the most notable changes introduced in [EGSnrc 2020](https://gi
 
 ### EGSnrc 2019a
 
-Below is the change introduced in [EGSnrc 2019a], released on 8 May 2019. This release reverts a bug introduced in EGSnrc 2019, which may cause spurious geometry errors inside egs++ conestack geometries. For detailed information, see the corresponding pull request.
+Below is the change introduced in [EGSnrc 2019a](https://github.com/nrc-cnrc/EGSnrc/releases/tag/v2019a), released on 8 May 2019. This release reverts a bug introduced in EGSnrc 2019, which may cause spurious geometry errors inside egs++ conestack geometries. For detailed information, see the corresponding pull request.
 
 | egs++
 |:------------------------------------------------------------
