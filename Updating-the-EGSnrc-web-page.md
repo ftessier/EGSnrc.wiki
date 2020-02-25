@@ -30,7 +30,7 @@ For example:
 cp ../HEN_HOUSE/doc/src/*.pdf ./
 cp -r ../HEN_HOUSE/doc/src/pirs898-html ./pirs898
 rm EGSnrc-manuals.zip
-zip EGSnrc-manuals *.pdf pirs898
+zip -r EGSnrc-manuals *.pdf pirs898
 ```
 
 Finally commit and force push changes:
