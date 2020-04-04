@@ -197,7 +197,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 
     ```
     export EGS_HOME=~/EGSnrc/egs_home/
-    export EGS_CONFIG=~/HEN_HOUSE/specs/linux.conf
+    export EGS_CONFIG=~/EGSnrc/HEN_HOUSE/specs/linux.conf
     source ~/EGSnrc/HEN_HOUSE/scripts/egsnrc_bashrc_additions
     ```
 
