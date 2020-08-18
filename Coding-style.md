@@ -59,7 +59,7 @@ done
 ```
 ```fish
 # fish shell
-for f in (grep -ERl -I '\s+$' ./)
+for f in (grep -ERl -I '\s+$' .)
     echo $f
     sed -i -e 's/[[:space:]]*$//' $f
 end
