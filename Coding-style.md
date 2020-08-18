@@ -47,19 +47,19 @@ This default style is not always ideal, e.g., it adds braces and line returns to
 
 You should set your editor to remove end-of-line (EOL) whitespace upon saving, to prevent polluting the file history with irrelevant changes. All EOL whitespace was removed from the EGSnrc repository in pull request [#237](https://github.com/nrc-cnrc/EGSnrc/pull/237). To list which files contain EOL whitespace in a directory, use:
 ```bash
-grep -ERl -I '\s+$'
+grep -ERl -I '\s+$' ./
 ```
 To remove EOL whitespace in all files in a directory, use:
 ```bash
 # bash shell
-for f in $(grep -ERl -I '\s+$' *); do 
+for f in $(grep -ERl -I '\s+$' ./); do 
     echo $f;
     sed -i -e's/[[:space:]]*$//' $f; 
 done
 ```
 ```fish
 # fish shell
-for f in (grep -ERl -I '\s+$' *)
+for f in (grep -ERl -I '\s+$' ./)
     echo $f
     sed -i -e 's/[[:space:]]*$//' $f
 end
