@@ -15,7 +15,7 @@ Keeping the list of contributors up-to-date requires attention when merging pull
 
 In git, it is possible to check who modified a given file with `git log` (or `git show`, `git diff`, etc.). More comprehensively, the `git blame` command provides a line-by-line account of changes in a file, listing the commit hash, author and time stamp for each line. See `git blame -h` for output options; in particular the `--color-lines --color-by-age` are helpful visually. Thus it is possible to extract from the `git blame` output unique author names and compare it with the names listed in the file masthead. 
 
-Perhaps fixing a small typo or adding a small comment is not deemed worthy of adding the contributor name, but then `git blame` and the file content will diverge. The recommendation is to **add anyone who touches the file to the list of contributors**, as reported by `git blame`. Again, this is not a recognition section, it is meant as a manual record of who modified the file!
+Perhaps fixing a small typo or adding a small comment is not deemed worthy of adding the contributor name, but then `git blame` and the file content will diverge. The recommendation is to **add anyone who touches the file to the list of contributors**, as reported by `git blame`. Again, this is not a recognition section: it is a manual record of who modified the file!
 
 ### Example
 
