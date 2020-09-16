@@ -6,7 +6,7 @@ EGSnrc has a venerable history, with many people contributing to files over time
 
 ### Missing contributor names
 
-Keeping the list of contributors up-to-date requires attention when merging pull requests, and oversights may slip through. If you know of a contributor name missing (including your own!) from the contributor list in an EGSnrc file, _especially historical ones, _please let us know! Upon porting to git in 2015, we combed through different legacy version control software archives to recover all contributor names as best we could, but we expect there are a few omissions.
+Keeping the list of contributors up-to-date requires attention when merging pull requests, and oversights may slip through. If you know of a contributor name missing (including your own!) from the contributor list in an EGSnrc file, _especially historical ones,_ please let us know! Upon porting to git in 2015, we combed through different legacy version control software archives to recover all contributor names as best we could, but we expect there are a few omissions.
 
 
 ### Checking contributors with git
