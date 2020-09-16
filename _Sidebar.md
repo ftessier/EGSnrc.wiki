@@ -17,17 +17,17 @@
 
 ### **Developers**
 * [[Coding style]]
-* [[Git commit messages]]
-* [[Merging branches into develop]]
-* [[Update pull request branch|Update pull request branch on external EGSnrc fork]]
-* [[Run automated EGSnrc configuration]]
-* [[Updating the EGSnrc web page]]
-* [[Building GUIs on Linux]]
-* [[Building GUIs on macOS]]
-* [[Building static GUIs on Linux]]
-* [[Building static GUIs on macOS]]
-* [[Compiling documentation manuals]]
-* [[Adding contributors|Adding contributors and checking them with git blame]]
+* [[Commit messages|Git commit messages]]
+* [[Merge in develop|Merging branches into develop]]
+* [[Update PR branch|Update pull request branch|Update pull request branch on external EGSnrc fork]]
+* [[Automated configuration|Run automated EGSnrc configuration]]
+* [[Update web page|Updating the EGSnrc web page]]
+* [[GUIs on Linux|Building GUIs on Linux]]
+* [[GUIs on macOS|Building GUIs on macOS]]
+* [[GUIs static Linux|Building static GUIs on Linux]]
+* [[GUIs static macOS|Building static GUIs on macOS]]
+* [[Compile manuals|Compiling documentation manuals]]
+* [[Add contributors|Adding contributors and checking them with git blame]]
 
 ### **Git**
 * [[Learning git]]
