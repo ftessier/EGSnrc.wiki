@@ -18,7 +18,7 @@
 ### **Developers**
 * [[Coding style]]
 * [[Commit messages|Git commit messages]]
-* [[Merge in develop|Merging branches into develop]]
+* [[Merge in develop|Merge branches into develop]]
 * [[Update PR branch|Update pull request branch|Update pull request branch on external EGSnrc fork]]
 * [[Automated configuration|Run automated EGSnrc configuration]]
 * [[Update web page|Updating the EGSnrc web page]]
