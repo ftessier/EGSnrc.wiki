@@ -17,7 +17,7 @@ In git, it is possible to check who modified a given file with `git log` (or `gi
 
 Perhaps fixing a small typo or adding a small comment is not deemed worthy of adding the contributor name, but then `git blame` and the file content will diverge. The recommendation is to **add anyone who touches the file to the list of contributors**, as reported by `git blame`. Again, this is not a recognition section, it is meant as a manual record of who modified the file!
 
-### Example
+#### Example
 
 For example, let's look at the core EGSnrc mortran source file in `HEN_HOUSE/src/egsnrc.mortran`:
 ```
