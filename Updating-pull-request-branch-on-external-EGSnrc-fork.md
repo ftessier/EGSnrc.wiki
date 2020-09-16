@@ -14,4 +14,4 @@ git checkout --track ellie/feature-dose-viewer          # checkout the PR branch
 # ...                                                   # make changes at will, rebase, add or edit commits, etc.
 git push                                                # update branch on ellieb's fork! If using the --force-with-lease, warn owner!
 ```
-The PR in the EGSnrc repo will then be updated accordingly. If you need to modify previous commits, use `git push --force-with-lease`, and never just `--force`. That way, if the fork owner has pushed new commits in the mean time, you will not erase them! If `--force-with-lease` is declined, then it is best to contact the PR author to coordinate.
+The PR in the EGSnrc repository will then be updated accordingly. If you need to modify previous commits, use `git push --force-with-lease`, and never just `--force`. That way, if the fork owner has pushed new commits in the mean time, you will not erase them! If `--force-with-lease` is declined, then it is best to contact the PR author to coordinate.
