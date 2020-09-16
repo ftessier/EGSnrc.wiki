@@ -13,7 +13,7 @@
 * [[Install on Windows|Install EGSnrc on Windows]]
 
 ### **External Resources**
-* [[ESTAR density corrections|Generating density correction files with ESTAR]]
+* [[ESTAR density corrections|Generating density effect correction files with ESTAR]]
 
 ### **Developers**
 * [[Coding style]]
