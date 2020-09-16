@@ -4,11 +4,13 @@ When developers submit a pull request (PR) against EGSnrc from their personal EG
 
 However, it is also possible for the maintainers of the PR target repository to `push`, even `push --force-with-lease`, directly to the PR branch _on the developer's fork!_ This may seem odd, as you are writing to someone else's repository, yet this is enabled on github for exactly this purpose (it can be disabled by the fork owner, of course). By default, **submitting a pull request gives the target repository maintainers write access to the PR branch.**
 
-### Best practice
+### Best practices
 
-It is good practice to warn the fork owner about such branch update in advance, and to suggest they create a backup branch (with `git branch`), and suggest they continue working on a separate branch after the PR is submitted. For example, some developers submit PRs from their own `develop` or `master` branches, which they may be using for production runs of EGSnrc on their system! The fork owner should be encouraged in this case to reopen the PR from a dedicated branch. Personnally, I also always keep a backup of the original branch so it is easy to restore if needed. 
+Warn the fork owner about branch update in advance, and suggest they create a backup branch (with `git branch`). Suggest they continue working on a separate branch after the PR is submitted. For example, some developers submit PRs from their own `develop` or `master` branches, which they may be using for production runs of EGSnrc on their system! The fork owner should be encouraged in this case to reopen the PR from a dedicated branch. Personnally, I also always keep a backup of the original branch to restore the original branch if needed. 
 
-If you need to rewrite the original PR branch commit history, use `git push --force-with-lease`, and never just `--force`. That way, if the fork owner has pushed new commits in the mean time, you will not erase them! If `--force-with-lease` is declined, then it is best to contact the PR author to coordinate. It is best to add commits on top of the branch, at least temporarily, then seek the PR author approval for your changes, and finally reorganize or squash the commits as needed.
+If you need to rewrite the original PR branch commit history, use `git push --force-with-lease`, and **never** just `--force`. That way, if the fork owner has pushed new commits in the mean time, you will not erase them! If `--force-with-lease` is declined, then it is best to coordinate with the PR author.
+
+Add commits on top of the branch, at least temporarily, then seek the PR author approval for your changes, and finally reorganize or squash the commits as needed.
 
 ### Example
 
