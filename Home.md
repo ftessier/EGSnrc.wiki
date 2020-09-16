@@ -27,7 +27,7 @@
 * [[Build static GUIs on macOS]]
 * [[Compile documentation manuals]]
 * [[Update pull request branch on external EGSnrc fork]]
-* [[Add contributors and checking them with git blame]]
+* [[Add contributors and check them with git blame]]
 
 ### **Git**
 * [[Learn git]]
