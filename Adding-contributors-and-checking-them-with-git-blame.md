@@ -2,11 +2,11 @@ In EGSnrc files, there is a list contributors in each file's masthead, under `Co
  
 There is perhaps some ambiguity as to what changes are worthy of having one's name added to the contributor list. But keep in mind that this is _not an acknowledgment section_ (though one can be added to the masthead to acknowledge people who contributed otherwise). **At the very least, contributors should _have in fact modified the content of the file_.**
 
-EGSnrc has a venerable history, with many people contributing to files over time, well before EGSnrc was ported to git in 2015, and indeed well before the advent of the personal computer! Moreover, EGSnrc might not be versioned under git _forever_, so at any rate the list of contributors ought to be spelled out explicitly in the file and updated. This requires attention when merging pull requests, and undoubtedly some oversights will slip through.
+EGSnrc has a venerable history, with many people contributing to files over time, well before EGSnrc was ported to git in 2015, and indeed well before the advent of the personal computer! Moreover, EGSnrc might not be versioned under git _forever_, so at any rate the list of contributors ought to be spelled out explicitly in the file and updated. 
 
 ### Missing contributor names
 
-If you know of a contributor name missing (including your own!) from the contributor list in an EGSnrc file, especially historical ones, please let us know! Upon porting to git in 2015, we combed through different legacy version control software archives to recover all contributor names as best we could, but we expect there are a few omissions.
+Keeping the list of contributors up-to-date requires attention when merging pull requests, and oversights may slip through. If you know of a contributor name missing (including your own!) from the contributor list in an EGSnrc file, _especially historical ones, _please let us know! Upon porting to git in 2015, we combed through different legacy version control software archives to recover all contributor names as best we could, but we expect there are a few omissions.
 
 
 ### Checking contributors with git
