@@ -1,23 +1,23 @@
 In EGSnrc files, there is a list contributors in each file's masthead, under `Contributors:`, below the `Author:` section.
 
-### Adding contributors
+## Adding contributors
 
 There is perhaps some ambiguity as to what changes are worthy of having one's name added to the contributor list. But keep in mind that this is _not an acknowledgment section_ (though one can be added to the masthead to acknowledge people who contributed otherwise). **At the very least, contributors should _have in fact modified the content of the file_.**
 
 EGSnrc has a venerable history, with many people contributing to files over time, well before EGSnrc was ported to git in 2015, and indeed well before the advent of the personal computer! Moreover, EGSnrc might not be versioned under git _forever_, so at any rate the list of contributors ought to be spelled out explicitly in the file and updated. 
 
-### Missing contributors
+## Missing contributors
 
 Keeping the list of contributors up-to-date requires attention when merging pull requests, and oversights may slip through. If you know of a contributor name missing (including your own!) from the contributor list in an EGSnrc file, _especially historical ones,_ please let us know! Upon porting to git in 2015, we combed through different legacy version control software archives to recover all contributor names as best we could, but we expect there are a few omissions.
 
 
-### Checking contributors with git
+## Checking contributors with git
 
 In git, it is possible to check who modified a given file with `git log` (or `git show`, `git diff`, etc.). More comprehensively, the `git blame` command provides a line-by-line account of changes in a file, listing the commit hash, author and time stamp for each line. See `git blame -h` for output options; in particular the `--color-lines --color-by-age` are helpful visually. Thus it is possible to extract from the `git blame` output unique author names and compare it with the names listed in the file masthead. 
 
 Perhaps fixing a small typo or adding a small comment is not deemed worthy of adding the contributor name, but then `git blame` and the file content will diverge. The recommendation is to **add anyone who touches the file to the list of contributors**, as reported by `git blame`. Again, this is not a recognition section, it is meant as a manual record of who modified the file!
 
-#### Example
+### Example
 
 For example, let's look at the core EGSnrc mortran source file in `HEN_HOUSE/src/egsnrc.mortran`:
 ```
