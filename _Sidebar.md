@@ -27,6 +27,7 @@
 * [[Building static GUIs on Linux]]
 * [[Building static GUIs on macOS]]
 * [[Compiling documentation manuals]]
+* [[Adding contributors|Adding contributors and checking them with git blame]]
 
 ### **Git**
 * [[Learning git]]
