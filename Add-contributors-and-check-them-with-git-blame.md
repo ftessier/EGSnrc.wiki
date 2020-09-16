@@ -4,9 +4,9 @@ In EGSnrc files, there is a list contributors in each file's masthead, under `Co
 
 EGSnrc has a venerable history, with many people contributing to files over time, well before EGSnrc was ported to git in 2015, and indeed well before the advent of the personal computer! Moreover, EGSnrc might not be versioned under git _forever_, so at any rate the list of contributors ought to be spelled out explicitly in the file and updated. 
 
-There is perhaps some ambiguity as to what constitutes a contribution. But keep in mind that this is _not an acknowledgment section_ (though one can be added to the masthead to acknowledge people who contributed otherwise). **At the very least, contributors should _have in fact modified the content of the file_.** Conversely, fixing a small typo in a comment or adjusting white space is probably not worthy of adding a name to the contributor list.
+There is some ambiguity as to what constitutes a contribution. But keep in mind that this is _not an acknowledgment section_ (though one can be added to the masthead to acknowledge people who contributed otherwise). **At the very least, contributors should _have in fact modified the content of the file_.** Conversely, fixing a small typo in a comment or adjusting white space is not worthy of adding a name to the contributor list.
 
-Adding a contributor name remains a judgment call. The overarching recommendation is to **add anyone who modifies the file to the list of contributors**, even for small changes, so as to not diverge from `git blame` (see [below](#checking-contributors-with-git)). Again, this is _not a recognition section:_ it serves as a manual record of who modified the file.
+Adding a contributor name remains a judgment call. The overarching recommendation is to **add anyone who modifies the file to the list of contributors**, even for small functional changes, so as to not diverge from `git blame` (see [below](#checking-contributors-with-git)). Again, this is _not a recognition section:_ it serves as a manual record of who modified the file.
 
 ## Missing contributors
 
