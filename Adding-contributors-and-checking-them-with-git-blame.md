@@ -1,6 +1,6 @@
 In EGSnrc files, there is a list contributors in each file's masthead, under `Contributors:`, below the `Author:` section.
  
-There is perhaps some ambiguity as to what changes are worthy of having one's name added to the contributor list. But keep in mind that this is _not_ an _acknowledgment_ section: one can be added to the masthead to acknowledge people who contributed, apart from code modifications. **At a minimum contributors should _have in fact modified the content of the file_.**
+There is perhaps some ambiguity as to what changes are worthy of having one's name added to the contributor list. But keep in mind that this is _not an acknowledgment section:_ one can be added to the masthead to acknowledge people who contributed, apart from code modifications. **At a minimum contributors should _have in fact modified the content of the file_.**
 
 EGSnrc has a venerable history, with many people contributing to files over time, well before EGSnrc was ported to git in 2015, and indeed well before the advent of the personal computer! Moreover, EGSnrc might not be versioned under git _forever_, so at any rate the list of contributors ought to be spelled out explicitly in the file and updated. This requires attention when merging pull requests, and undoubtedly some oversights will slip through, which can be detected with git.
 
