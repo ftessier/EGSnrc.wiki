@@ -8,9 +8,9 @@ To set things concretely, let's look at PR [#630](https://github.com/nrc-cnrc/EG
 
 In this case the EGSnrc maintainers may push to **@ellieb**'s branch with the following commands, in a local EGSnrc clone:
 ```
-git remote add ellie git@github.com:ellieb/EGSnrc.git   # add a remote, here called ellie, pointing to the the ellieb fork
+git remote add ellie git@github.com:ellieb/EGSnrc.git   # add a remote, here called "ellie", pointing to the the ellieb fork
 git fetch ellie                                         # fetch the ellie/* branches (confirm with git branch -avv)
-git checkout --track ellie/feature-dose-viewer          # checkout the PR branch, here named feature-dose-viewer.
+git checkout --track ellie/feature-dose-viewer          # checkout the PR branch, named feature-dose-viewer in this case
 # ...                                                   # make changes at will, rebase, add or edit commits, etc.
 git push                                                # update branch on ellieb's fork! If using the --force-with-lease, warn owner!
 ```
