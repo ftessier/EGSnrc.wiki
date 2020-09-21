@@ -90,6 +90,8 @@ To use the EGSnrc toolkit you must copy the entire EGSnrc directory tree to your
 
 Make sure to install EGSnrc in a short path (e.g. C:/EGSnrc), due to 80 character limits on file paths in Mortran.
 
+**Do not** try to install in C:/Program Files/ - the space in the path will result in the installation failing.
+
 #### Option 1: Clone the git repository (strongly recommended)
 
 1. Open a terminal shell
