@@ -172,7 +172,7 @@ At this point you have a basic Lubuntu Linux system, and you can follow the inst
 1. Open a terminal (`Ctrl`+`Alt`+`T`) and issue the following commands to install the pre-requisite software, and some optional ones:
 
     ```
-    sudo apt -y install git gcc gfortran make tk expect
+    sudo apt -y install git gcc g++ gfortran make tk expect
     sudo apt -y install libmotif-dev qt5-default 
     sudo apt -y install imagej kate
     ``` 
