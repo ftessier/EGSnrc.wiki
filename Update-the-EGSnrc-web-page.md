@@ -2,42 +2,10 @@ There is a single EGSnrc web page hosted via github pages at http://nrc-cnrc.git
 
 #### Update documentation
 
-The content of the `gh-pages` branch is downloaded in every clone the EGSnrc repository, hence committing new binary files for the manuals will rapidly bloat the whole project. Removing the files is not sufficient because they remain in the git history. When updating the documentation, first prune the previous binary files from the repository history (starting from the first commit `e400c8d` on the `gh-pages` branch):
-```shell
-git clone git@github.com:nrc-cnrc/EGSnrc.git
-cd EGSnrc
-git checkout gh-pages
-git filter-branch --index-filter 'git rm -r --cached --ignore-unmatch doc/pirs\*' -- e400c8d..gh-pages
-rm -rf .git/refs/original/
-git reflog expire --expire=now --all
-git gc --aggressive --prune=now
-```
-Then create a new `doc` directory and copy the new pdfs there so it contains:
-```shell
-pirs509a-beamnrc.pdf
-pirs509c-beamdp.pdf
-pirs509e-beamdp-utility.pdf
-pirs509f-statdose.pdf
-pirs624-dosxyzshow.pdf
-pirs701-egsnrc.pdf
-pirs702-egsnrc-codes.pdf
-pirs794-dosxyznrc.pdf
-pirs801-egsinprz.pdf
-pirs898/
-```
-For example:
-```
-cp ../HEN_HOUSE/doc/src/*.pdf ./
-cp -r ../HEN_HOUSE/doc/src/pirs898-html ./pirs898
-rm EGSnrc-manuals.zip
-zip -r EGSnrc-manuals *.pdf pirs898
-```
+The content of the `gh-pages` branch is downloaded in every clone the EGSnrc repository, hence committing new binary files for the manuals will rapidly bloat the whole project. Update to binary files might require storage of the entire new version of the binary, compared to text files which can be stored as small diffs.
 
-Finally commit and force push changes:
-```shell
-git add doc
-git commit -a
-git push --force origin gh-pages
-```
+To prevent bloating, we resort to git LFS (Large File Storage), which simply records links to binary documents, which are hosted on a file storage backend outside the repository itself. Filtering those links to recover or store the file upon pulling and pushing changes is transparent and integrated in the git workflow. However, one must install `git lfs` for git to filter LFS links, see https://git-lfs.github.com/ for installation details.
 
-Ideally, in the future the documents URLs on the EGSnrc web page would simply link to PDFs added to the release page (like the installers), but unfortunately for the moment github forces a download-only mime-type for anything on the release page, including PDFs, which is inconvenient as it prevents browsing the PDF files online. 
+Most linux distribution offer `git-lfs` as a package, for example on CentOS it can be installed with `yum install git-lfs`. Then, each user should perform a one-time initialization with `git lfs install`. Note that without git LFS, the file links are uploaded and downloaded, instead of the files, but this is not harmful to the repository (as long as the link files are not modified or deleted, of course). So one could work temporarily without git LFS installed, as long as access to the binary files is not necessary.
+
+The files that are filtered out to be stored on git LFS are set per directory via filter instructions in a `.gitattributes` file.
