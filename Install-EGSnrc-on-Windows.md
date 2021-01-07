@@ -126,4 +126,4 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 11. **Before you click Install**, it is recommended to check both `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. These shortcuts are the easiest way to get the GUIs! Now click 'Install'
 [[/images/egs_win_install_12.png]]
 [[/images/egs_win_install_13.png]]
-11. Congratulations! You have successfully installed EGSnrc.
+12. Congratulations! You have successfully installed EGSnrc.
