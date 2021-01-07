@@ -122,8 +122,8 @@ Once you have the EGSnrc source code on your computer, you must configure EGSnrc
 8. Choose your personal EGSnrc user directory. We recommend you call it `egs_home`, inside your `EGSnrc` top-level directory. If this directory does not exist, it will be created
 [[/images/egs_win_install_11.png]]
 9. If you come to the next page and compilers are not automatically selected but you did install them already (and set your PATH environment variable), then you may just need to reboot your computer. 
-9. Click `Next`, review the License notice, and click `Next`
-10. **Before you click Install**, it is recommended to check both `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. These shortcuts are the easiest way to get the GUIs! Now click 'Install'
+10. If compilers are correctly selected, click `Next`, review the License notice, and click `Next` again.
+11. **Before you click Install**, it is recommended to check both `Set environment` and `Desktop shortcuts`. This will try to automatically set your environment variables, and create shortcuts to the GUIs on your desktop. These shortcuts are the easiest way to get the GUIs! Now click 'Install'
 [[/images/egs_win_install_12.png]]
 [[/images/egs_win_install_13.png]]
 11. Congratulations! You have successfully installed EGSnrc.
